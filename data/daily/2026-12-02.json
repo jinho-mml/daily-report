@@ -13,39 +13,7 @@
     "insurtech"
    ],
    "category": "insurance",
-   "summary": "미래에셋생명에 이어 한화생명도 해킹으로 고객·설계사 288명 정보 유출.",
-   "groups": [
-    "me"
-   ]
-  },
-  {
-   "id": "392a6c4503",
-   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110759",
-   "title": "신한라이프, 고객 의견 반영해 보험금·투자위험 안내 강화",
-   "source": "fins",
-   "kind": "news",
-   "topics": [
-    "insurance",
-    "insurtech"
-   ],
-   "category": "insurance",
-   "summary": "신한라이프가 고객 의견을 반영해 보험금·투자위험 안내를 강화.",
-   "groups": [
-    "me"
-   ]
-  },
-  {
-   "id": "325ea3b158",
-   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110783",
-   "title": "삼성생명·화재, 조직개편…수익성 중심 경영체계 강화",
-   "source": "fins",
-   "kind": "news",
-   "topics": [
-    "insurance",
-    "insurtech"
-   ],
-   "category": "insurance",
-   "summary": "삼성생명·삼성화재가 수익성 중심으로 조직개편을 단행.",
+   "summary": "미래에셋생명 이어 한화생명도 해킹으로 고객·설계사 288명 개인정보 유출",
    "groups": [
     "me"
    ]
@@ -61,7 +29,39 @@
     "economy"
    ],
    "category": "insurance",
-   "summary": "자회사 외부 주주 몫이 줄어 한화생명 기본자본 부담이 완화.",
+   "summary": "자회사 외부주주 몫 기본자본 부담 완화로 한화생명 기본자본 여력 개선",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "325ea3b158",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110783",
+   "title": "삼성생명·화재, 조직개편…수익성 중심 경영체계 강화",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "삼성생명·삼성화재, 보험 본업 수익성 강화 위한 조직개편 단행",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "392a6c4503",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110759",
+   "title": "신한라이프, 고객 의견 반영해 보험금·투자위험 안내 강화",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "신한라이프, 고객 의견 반영해 보험금 지급조건·변액 투자위험 안내 개선",
    "groups": [
     "me"
    ]
@@ -77,23 +77,23 @@
     "economy"
    ],
    "category": "insurance",
-   "summary": "교보생명이 올해 우수 퇴직연금 사업자로 선정.",
+   "summary": "교보생명·하나은행·NH투자증권·아이엠증권, 올해 우수 퇴직연금 사업자 선정",
    "groups": [
     "me"
    ]
   },
   {
-   "id": "51d5760ab1",
-   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73196",
-   "title": "DB손해보험, ‘보행자사고 변호사자문 특약’ 누적가입 100만건 돌파",
-   "source": "insweek",
+   "id": "2741c4763f",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110792",
+   "title": "삼성화재 고객 18명 전화번호 유출…상담 위탁업체 해킹",
+   "source": "fins",
    "kind": "news",
    "topics": [
     "insurance",
     "insurtech"
    ],
    "category": "insurance",
-   "summary": "DB손해보험 보행자사고 변호사자문 특약 누적가입 100만건 돌파.",
+   "summary": "삼성화재 상담 위탁업체 메타엠 해킹으로 고객 18명 전화번호 유출",
    "groups": [
     "me"
    ]
@@ -109,7 +109,7 @@
     "insurtech"
    ],
    "category": "insurance",
-   "summary": "삼성화재가 간·폐·신장질환 투석·천자 반복치료 보장을 강화.",
+   "summary": "삼성화재, 간·폐·신장 투석·천자 반복치료 보장 강화로 배타적 사용권 획득",
    "groups": [
     "me"
    ]
@@ -125,71 +125,23 @@
     "insurtech"
    ],
    "category": "insurance",
-   "summary": "메리츠화재가 수술비 가입한도와 순환계·암 치료비 보장을 상향.",
+   "summary": "메리츠화재, 2·3종 수술비 가입한도 추가 상향 등 건강보험 보장 강화",
    "groups": [
     "me"
    ]
   },
   {
-   "id": "4d776ec28e",
-   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34206",
-   "title": "GA협회, \"판매수수료 추가 규제 저지ㆍ설계사 생존권 확보를 위한 비상대책위원회\" 확대 개편 추진",
-   "source": "insjournal",
+   "id": "51d5760ab1",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73196",
+   "title": "DB손해보험, ‘보행자사고 변호사자문 특약’ 누적가입 100만건 돌파",
+   "source": "insweek",
    "kind": "news",
    "topics": [
     "insurance",
     "insurtech"
    ],
    "category": "insurance",
-   "summary": "GA협회가 수수료 지급한도 강화에 맞서 비상대책위를 확대 개편.",
-   "groups": [
-    "me"
-   ]
-  },
-  {
-   "id": "e69475b7bb",
-   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110774",
-   "title": "연말 결산 앞둔 보험사…계리가정 완화에 숨통 트이나",
-   "source": "fins",
-   "kind": "news",
-   "topics": [
-    "insurance",
-    "insurtech"
-   ],
-   "category": "insurance",
-   "summary": "금융당국의 계리가정 기준 보완으로 보험사 연말 결산 부담이 완화될지 주목.",
-   "groups": [
-    "me"
-   ]
-  },
-  {
-   "id": "1ba4d48666",
-   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110784",
-   "title": "“AI시대 보험산업 발전 위해 보험계약법 제정해야”",
-   "source": "fins",
-   "kind": "news",
-   "topics": [
-    "insurance",
-    "insurtech"
-   ],
-   "category": "insurance",
-   "summary": "AI 시대 소비자 보호를 위해 독립적인 보험계약법을 제정해야 한다는 주장.",
-   "groups": [
-    "me"
-   ]
-  },
-  {
-   "id": "b9e2e98155",
-   "url": "https://www.kiri.or.kr/report/reportList.do?docId=908989&catId=4",
-   "title": "보험상품 판매전문회사 도입 논의와 운영방안",
-   "source": "kiri",
-   "kind": "doc",
-   "topics": [
-    "insurance",
-    "insurtech"
-   ],
-   "category": "insurance",
-   "summary": "보험상품 판매전문회사 도입 논의와 운영방안을 다룬 보험연구원 자료.",
+   "summary": "DB손해보험 보행자사고 변호사자문비용 특약 누적가입 100만건 돌파",
    "groups": [
     "me"
    ]
@@ -205,7 +157,71 @@
     "insurtech"
    ],
    "category": "insurance",
-   "summary": "11월 생보사 GA채널 판매실적이 466.4억원으로 전월보다 6.0% 증가.",
+   "summary": "11월 생보 GA채널 실적 466.4억원, 전월 대비 6.0% 반등",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "b9e2e98155",
+   "url": "https://www.kiri.or.kr/report/reportList.do?docId=908989&catId=4",
+   "title": "보험상품 판매전문회사 도입 논의와 운영방안",
+   "source": "kiri",
+   "kind": "doc",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험연구원, 보험상품 판매전문회사 도입 논의와 운영방안 보고서",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "1ba4d48666",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110784",
+   "title": "“AI시대 보험산업 발전 위해 보험계약법 제정해야”",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "AI시대 보험산업 발전·소비자 보호 위해 독립 보험계약법 제정 필요 제기",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "a1b14d5337",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34195",
+   "title": "[기자의 눈] ‘신계약비’에서 ‘계약체결비용’으로… 보험사 영업비가 ‘소비자와 설계사의 거래 비용’ 됐다",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "신계약비가 계약체결비용으로 바뀌며 소비자·설계사 거래비용이 된 현실 조명",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "d8aaa2ebd1",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34203",
+   "title": "[26년 11월 손보 GA채널] ‘간편건강’ 흔들리자 장기인보험 340억대까지 밀려…KB손보 2위 올라",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "11월 손보 GA채널 장기인보험 340억원대로 하락, KB손보 2위",
    "groups": [
     "me"
    ]
@@ -221,7 +237,7 @@
     "insurtech"
    ],
    "category": "ai",
-   "summary": "보험사 IT 예산은 제자리인데 AI 투자 예산은 전년 대비 165% 증가.",
+   "summary": "보험사 IT 예산은 제자리인데 AI 투자 예산은 전년 대비 165% 증가",
    "groups": [
     "me"
    ]
@@ -237,7 +253,7 @@
     "insurtech"
    ],
    "category": "ai",
-   "summary": "금융당국이 AI의 금융상품 추천·가입 시대에 맞춰 규율체계를 재설계.",
+   "summary": "금융당국, AI 금융상품 추천·가입 대비 망분리·데이터·판매규제 재설계",
    "groups": [
     "me"
    ]
@@ -254,7 +270,7 @@
     "insurtech"
    ],
    "category": "ai",
-   "summary": "금융위가 AI와 금융의 선순환을 위한 간담회를 개최.",
+   "summary": "금융위, AI와 금융의 선순환 구조 위한 간담회 개최",
    "groups": [
     "me"
    ]
@@ -270,7 +286,7 @@
     "economy"
    ],
    "category": "ai",
-   "summary": "카카오페이가 금융결제원 주관 AI 에이전트 결제 실증에 참여.",
+   "summary": "카카오페이, 금융결제원 주관 AI 에이전트 결제 기술 실증 참여",
    "groups": [
     "me"
    ]
@@ -285,7 +301,39 @@
     "ai"
    ],
    "category": "ai",
-   "summary": "전국민 인공지능 서비스가 「모두의 AI」로 확정.",
+   "summary": "전국민 인공지능 서비스 명칭 「모두의 AI」로 확정",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "58d854d33f",
+   "url": "https://www.etnews.com/20261201000322",
+   "title": "AI 에이전트 확산 시대, 기업 운영부터 SW 구독 모델까지 바뀐다",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AI 에이전트 확산으로 기업 운영 방식과 SW 구독 모델 변화 전망",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "ed099eb424",
+   "url": "https://www.etnews.com/20261202000008",
+   "title": "[속보] '오마하의 현인' 워런 버핏 별세…향년 96세",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "econsoc",
+   "summary": "'오마하의 현인' 워런 버핏 버크셔해서웨이 명예회장 96세로 별세",
    "groups": [
     "me"
    ]
@@ -301,7 +349,7 @@
     "insurtech"
    ],
    "category": "econsoc",
-   "summary": "여야가 내년 예산안을 정부안보다 약 4조1000억원 늘리기로 합의.",
+   "summary": "여야, 2027년도 예산안 합의…2일 오후 본회의 처리",
    "groups": [
     "me"
    ]
@@ -317,48 +365,16 @@
     "economy"
    ],
    "category": "econsoc",
-   "summary": "11월 소비자물가 2.7% 상승, 근원물가는 2.9% 상승.",
-   "groups": [
-    "me"
-   ]
-  },
-  {
-   "id": "ed099eb424",
-   "url": "https://www.etnews.com/20261202000008",
-   "title": "[속보] '오마하의 현인' 워런 버핏 별세…향년 96세",
-   "source": "etnews",
-   "kind": "news",
-   "topics": [
-    "ai",
-    "insurtech"
-   ],
-   "category": "hot",
-   "summary": "워런 버핏 버크셔해서웨이 명예회장이 96세로 별세.",
-   "groups": [
-    "me"
-   ]
-  },
-  {
-   "id": "f4c67757bf",
-   "url": "https://www.youtube.com/watch?v=ZtjxmanRouY",
-   "title": "이 대통령 \"흉악범 영구 격리 '가석방 없는 무기형' 신속 추진\" / 연합뉴스TV (YonhapnewsTV)",
-   "source": "yt-yonhaptv",
-   "kind": "youtube",
-   "topics": [
-    "society",
-    "economy"
-   ],
-   "category": "hot",
-   "summary": "이 대통령이 가석방 없는 무기형 등 흉악범 영구 격리를 신속 추진하겠다고 언급.",
+   "summary": "11월 소비자물가 2.7% 상승, 근원물가는 2.9% 올라",
    "groups": [
     "me"
    ]
   }
  ],
  "metrics": {
-  "collected": 4308,
+  "collected": 4456,
   "aiInput": 80,
-  "selected": 22,
+  "selected": 23,
   "tokensIn": null,
   "tokensOut": null
  }
