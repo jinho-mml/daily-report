@@ -2,6 +2,4 @@
 .env
 *.token
 node_modules/
-data/candidates/ai-input.json
-data/candidates/ai-input.txt
-data/candidates/ai-output.json
+data/candidates/

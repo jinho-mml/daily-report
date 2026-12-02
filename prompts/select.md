@@ -1,12 +1,12 @@
 # 매일 AI 선별 지시문
 
-프로젝트 폴더에서 아래 순서대로만 실행한다. 웹 검색, 기사 본문 열기, 다른 파일 읽기는 하지 않는다(토큰 절약).
+프로젝트 폴더(`C:\Web\뉴스 자료 Report`)에서 아래 순서대로만 실행한다. 웹 검색, 기사 본문 열기, 다른 파일 읽기는 하지 않는다(토큰 절약).
 
-1. `node scripts/select.mjs` 실행
-2. `data/candidates/ai-input.txt` **한 번만** 읽기
-3. `data/candidates/ai-output.json` 작성
-4. `node scripts/publish.mjs` 실행. 오류가 나오면 한 번만 고쳐 다시 실행하고, 또 실패하면 `node scripts/publish.mjs --fallback` 실행
-5. 게시 결과 줄과 '주의' 줄만 보고
+1. `node scripts/daily.mjs start` 실행. 출력에 `SKIP`이 있으면 아무것도 더 하지 않고 종료한다(주말·공휴일).
+2. 출력에 `READY`가 나오면 `data/candidates/ai-input.txt`를 **한 번만** 읽는다.
+3. `data/candidates/ai-output.json`을 작성한다.
+4. `node scripts/daily.mjs finish` 실행(게시 + GitHub 업로드). `FAIL`이 나오면 원인을 한 번만 고쳐 다시 실행하고, 또 실패하면 `node scripts/daily.mjs finish --fallback`을 실행한다.
+5. 게시 결과 줄, '주의' 줄, `UPLOADED`/`FAIL` 줄만 보고한다.
 
 ## 중요
 
