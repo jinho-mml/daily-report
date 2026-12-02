@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-26",
+  "sample": true,
+  "mode": "ai",
+  "items": [
+    { "id": "s01", "url": "https://example.com/sample/1", "title": "[예시] 기준금리 관련 발표 제목이 들어갈 자리", "source": "bok", "kind": "news", "topics": ["economy"], "category": "econsoc", "summary": "화면 확인용 가짜 요약입니다.", "groups": ["me", "family"] },
+    { "id": "s02", "url": "https://example.com/sample/2", "title": "[예시] 보험 제도 개선 보도자료 제목 자리", "source": "fsc", "kind": "doc", "topics": ["insurance"], "category": "insurance", "summary": "화면 확인용 가짜 요약입니다.", "groups": ["me", "work"] },
+    { "id": "s03", "url": "https://example.com/sample/3", "title": "[예시] AI 정책 보고서 제목 자리", "source": "spri", "kind": "doc", "topics": ["ai"], "category": "ai", "summary":"화면 확인용 가짜 요약입니다.", "groups": ["me", "work"] },
+    { "id": "s04", "url": "https://example.com/sample/4", "title": "[예시] 생활 관련 방송 영상 제목 자리", "source": "kbs", "kind": "youtube", "topics": ["society"], "category": "etc", "summary": "화면 확인용 가짜 요약입니다.", "groups": ["me", "family"] },
+    { "id": "s05", "url": "https://example.com/sample/5", "title": "[예시] 인슈테크 서비스 동향 기사 제목 자리", "source": "etnews", "kind": "news", "topics": ["insurtech"], "category": "insurance", "summary":"화면 확인용 가짜 요약입니다.", "groups": ["me", "work"] }
+  ],
+  "metrics": { "collected": 0, "afterRules": 0, "aiInput": 0, "selected": 5, "tokensIn": null, "tokensOut": null, "seconds": 0 }
+}

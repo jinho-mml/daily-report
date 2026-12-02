@@ -1,0 +1,63 @@
+// 공용 도구: 데이터 읽기, 임시 저장, 영업일 판정, 카톡 붙여넣기 글 만들기
+
+export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+export const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : '#');
+
+export async function getJson(path) {
+  const res = await fetch(path, { cache: 'no-store' });
+  if (!res.ok) throw new Error(`${path} 읽기 실패 (${res.status})`);
+  return res.json();
+}
+
+// 관리 화면에서 고친 내용은 이 브라우저에만 임시 저장 (GitHub 저장 연동 전)
+export const draft = {
+  get(key) { try { return JSON.parse(localStorage.getItem(`draft:${key}`)); } catch { return null; } },
+  set(key, value) { try { localStorage.setItem(`draft:${key}`, JSON.stringify(value)); return true; } catch { return false; } },
+  clear(key) { try { localStorage.removeItem(`draft:${key}`); } catch { /* 저장소 사용 불가 */ } },
+};
+
+export function download(name, data) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+export const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+export const parseDate = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+export const dateLabel = (s) => { const d = parseDate(s); return `${d.getMonth() + 1}/${d.getDate()}(${'일월화수목금토'[d.getDay()]})`; };
+
+export const isBusinessDay = (date, holidays) => date.getDay() !== 0 && date.getDay() !== 6 && !holidays.some((h) => h.date === ymd(date));
+
+export function nextBusinessDay(from, holidays) {
+  const d = new Date(from.getFullYear(), from.getMonth(), from.getDate() + 1);
+  while (!isBusinessDay(d, holidays)) d.setDate(d.getDate() + 1);
+  return d;
+}
+
+// 추적용 파라미터 제거
+export function cleanUrl(url) {
+  try {
+    const u = new URL(url);
+    [...u.searchParams.keys()].filter((k) => /^(utm_|fbclid$|gclid$)/i.test(k)).forEach((k) => u.searchParams.delete(k));
+    return u.toString();
+  } catch { return url; }
+}
+
+// 정해진 카테고리 순서로 묶는다. 빈 카테고리는 빼고, 분류가 없거나 모르는 값은 마지막(기타)에 넣는다.
+export function byCategory(categories, items) {
+  const last = categories.at(-1)?.id;
+  const known = new Set(categories.map((c) => c.id));
+  return categories
+    .map((c) => ({ ...c, items: items.filter((it) => (known.has(it.category) ? it.category : last) === c.id) }))
+    .filter((c) => c.items.length);
+}
+
+export function kakaoText(group, date, items, categories) {
+  let n = 0;
+  const body = byCategory(categories, items)
+    .map((c) => `■ ${c.name}\n\n${c.items.map((it) => `${++n}. ${it.title}\n${cleanUrl(it.url)}`).join('\n\n')}`)
+    .join('\n\n\n');
+  return `[${group.name}] ${dateLabel(date)} 오늘의 자료\n\n${body}`;
+}

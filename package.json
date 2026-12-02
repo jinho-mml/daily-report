@@ -1,0 +1,11 @@
+{
+  "name": "daily-report",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "select": "node scripts/select.mjs",
+    "publish": "node scripts/publish.mjs",
+    "test":"node --test scripts/rules.test.mjs"
+  }
+}

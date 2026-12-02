@@ -1,0 +1,31 @@
+/* 기존 내부 프로젝트의 토큰 기반.라이트 기본, 다크 선택. 색·간격은 여기 변수만 사용 */
+:root {
+  color-scheme: light;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+  --fs-sm: 12px; --fs-md: 14px; --fs-lg: 16px; --fs-xl: 20px;
+  --fw-medium: 510; --fw-bold: 600;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px;
+  --radius: 6px; --radius-lg: 10px; --radius-pill: 999px;
+  --content-max: 960px;
+  --accent: #5e6ad2; --accent-hover: #7a85e0; --accent-fg: #ffffff;
+
+  --bg: #f4f5f9; --bg-bar: #eceef4;
+  --surface-1: #ffffff; --surface-2: #f0f2f7;
+  --border: #d6dbe5; --border-strong: #b9c0cd;
+  --text: #14161c; --text-2: #2c303a; --text-3: #555b68;
+  --hover: rgb(20 24 40 / 0.06); --selected: rgb(94 106 210 / 0.16);
+  --shadow-1: 0 1px 2px rgb(20 24 40 / 0.10);
+  --focus-ring: 0 0 0 2px rgb(94 106 210 / 0.45);
+  --ok: #28a46c; --warn: #b68220; --bad: #d84b41;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #08090b; --bg-bar: #0d0f13;
+  --surface-1: #13151b; --surface-2: #1b1e26;
+  --border: #2b303b; --border-strong: #3f4553;
+  --text: #f7f8fa; --text-2: #d3d7e0; --text-3: #9ca3b0;
+  --hover: rgb(255 255 255 / 0.07); --selected: rgb(94 106 210 / 0.24);
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.45);
+  --focus-ring: 0 0 0 2px rgb(94 106 210 / 0.6);
+  --ok: #36c98b; --warn: #e4a73f; --bad: #e96a63;
+}
