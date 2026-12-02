@@ -1,4 +1,4 @@
-import { esc, safeUrl, getJson, draft, download, ymd, dateLabel, isBusinessDay, nextBusinessDay, kakaoText, byCategory } from './lib.js';
+import { esc, safeUrl, getJson, draft, download, ymd, dateLabel, isBusinessDay, nextBusinessDay, kakaoText, byCategory, titleOf } from './lib.js';
 
 const STEPS = [['setup', '① 그룹 설정'], ['sources', '② 출처 협의'], ['cost', '③ 비용 계산'], ['test', '④ 테스트'], ['active', '⑤ 확정']];
 const view = document.getElementById('view');
@@ -27,7 +27,7 @@ function itemCard(it) {
   const topics = it.topics.map((t) => `<span class="badge">${esc(byId(state.config.topics, t)?.name ?? t)}</span>`).join('');
   return `<article class="card">
     <div class="row muted"><span class="badge">${esc(kind?.icon)} ${esc(kind?.name ?? it.kind)}</span>${topics}<span>${esc(sourceName(it.source))}</span></div>
-    <a class="item-title" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a>
+    <a class="item-title" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener noreferrer">${esc(titleOf(it))}</a>
     <div>${esc(it.summary)}</div></article>`;
 }
 
@@ -52,7 +52,7 @@ async function copyView(group, date) {
     <button class="btn btn-primary btn-big" id="copyBtn" type="button">전체 복사</button>
     <p class="muted">복사가 안 되면 아래 글상자를 길게 눌러 전체 선택 후 복사하세요.</p>
     <textarea id="copyText" readonly aria-label="복사할 글"></textarea>
-    <div class="card field"><b>보낼 항목</b>${items.map((it, i) => `<div><label class="check"><input type="checkbox" data-i="${i}" checked> ${esc(it.title)}</label></div>`).join('') || '<div>결과가 없습니다.</div>'}</div>
+    <div class="card field"><b>보낼 항목</b>${items.map((it, i) => `<div><label class="check"><input type="checkbox" data-i="${i}" checked> ${esc(titleOf(it))}</label></div>`).join('') || '<div>결과가 없습니다.</div>'}</div>
     <p><a href="#/g/${esc(next.key)}/copy/${esc(date)}">다음 그룹: ${esc(next.name)} →</a></p>`;
   const area = view.querySelector('#copyText');
   const refresh = () => {

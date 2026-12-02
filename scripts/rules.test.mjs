@@ -77,6 +77,18 @@ test('카톡 글: 카테고리 순서, 빈 카테고리 생략, 분류 없으면
   ], cats);
   assert.equal(text, '[나] 11/30(월) 오늘의 자료\n\n■ 보험업계\n\n1. 보험 글\nhttps://a.kr/1\n\n\n■ AI\n\n2. AI 글\nhttps://a.kr/2\n\n\n■ 기타\n\n3. 분류 없음\nhttps://a.kr/3');
 });
+test('카톡 글: 자료는 [자료] 표시, 유튜브 주소는 짧게', () => {
+  const text = kakaoText({ name: '나' }, '2026-11-30', [
+    { title: '보고서', url: 'https://a.kr/r?id=1', kind: 'doc', category: 'ai' },
+    { title: '[자료] 이미 붙음', url: 'https://a.kr/r?id=2', kind: 'doc', category: 'ai' },
+    { title: '영상', url: 'https://www.youtube.com/watch?v=abc123', kind: 'youtube', category: 'ai' },
+    { title: '재생목록 영상', url: 'https://www.youtube.com/watch?v=abc123&list=PL1', kind: 'youtube', category: 'ai' },
+  ], [{ id: 'ai', name: 'AI' }]);
+  assert.match(text, /1\. \[자료\] 보고서\nhttps:\/\/a\.kr\/r\?id=1/);
+  assert.match(text, /2\. \[자료\] 이미 붙음\n/);
+  assert.match(text, /3\. 영상\nhttps:\/\/youtu\.be\/abc123\n/);
+  assert.match(text, /4\. 재생목록 영상\nhttps:\/\/www\.youtube\.com\/watch\?v=abc123&list=PL1$/);
+});
 import { robotsAllows, parseRss, BOARD_PARSERS } from './lib/sources.mjs';
 
 const group = { sources: ['a', 'official'], kinds: ['news'], topics: ['ai'], passSources: ['official'], keywords: { include: [], exclude: ['특징주'], byTopic: { ai: ['AX', 'LLM'], economy: ['환율'] }, demote: ['MOU'] } };

@@ -54,10 +54,24 @@ export function byCategory(categories, items) {
     .filter((c) => c.items.length);
 }
 
+// 카톡에 붙일 주소: 추적 파라미터를 지우고, 유튜브는 짧은 주소(youtu.be)로 바꾼다
+export function shortUrl(url) {
+  const clean = cleanUrl(url);
+  try {
+    const u = new URL(clean);
+    const id = u.hostname.replace(/^www\.|^m\./, '') === 'youtube.com' && u.pathname === '/watch' && u.searchParams.get('v');
+    if (id && [...u.searchParams.keys()].length === 1) return `https://youtu.be/${id}`;
+  } catch { /* 그대로 둔다 */ }
+  return clean;
+}
+
+// 뉴스가 아닌 자료(보고서·보도자료 등)는 제목 앞에 [자료]를 붙인다
+export const titleOf = (it) => (it.kind === 'doc' && !it.title.startsWith('[자료]') ? `[자료] ${it.title}` : it.title);
+
 export function kakaoText(group, date, items, categories) {
   let n = 0;
   const body = byCategory(categories, items)
-    .map((c) => `■ ${c.name}\n\n${c.items.map((it) => `${++n}. ${it.title}\n${cleanUrl(it.url)}`).join('\n\n')}`)
+    .map((c) => `■ ${c.name}\n\n${c.items.map((it) => `${++n}. ${titleOf(it)}\n${shortUrl(it.url)}`).join('\n\n')}`)
     .join('\n\n\n');
   return `[${group.name}] ${dateLabel(date)} 오늘의 자료\n\n${body}`;
 }
