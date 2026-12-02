@@ -75,8 +75,22 @@ test('카톡 글: 카테고리 순서, 빈 카테고리 생략, 분류 없으면
     { title: 'AI 글', url: 'https://a.kr/2', category: 'ai' },
     { title: '보험 글', url: 'https://a.kr/1?utm_source=x', category: 'insurance' },
   ], cats);
-  assert.equal(text, '[나] 11/30(월) 오늘의 자료\n\n■ 보험업계\n\n1. 보험 글\nhttps://a.kr/1\n\n\n■ AI\n\n2. AI 글\nhttps://a.kr/2\n\n\n■ 기타\n\n3. 분류 없음\nhttps://a.kr/3');
+  assert.equal(text, '11. 30(월) 오늘의 뉴스/자료\n\n■ 보험업계\n\n1. 보험 글\nhttps://a.kr/1\n\n\n■ AI\n\n2. AI 글\nhttps://a.kr/2\n\n\n■ 기타\n\n3. 분류 없음\nhttps://a.kr/3');
 });
+test('카톡 글: 가족은 카테고리 표시 없이 "뉴스"만 쓴다', () => {
+  const cats = [{ id: 'econsoc', name: '국내외 경제/사회 등' }];
+  const text = kakaoText({ name: '가족', showCategories: false, kakao: { label: '뉴스' } }, '2026-12-02', [
+    { title: 'A', url: 'https://a.kr/1', category: 'econsoc' }, { title: 'B', url: 'https://a.kr/2', category: 'econsoc' }], cats);
+  assert.equal(text, '12. 2(수) 오늘의 뉴스\n\n1. A\nhttps://a.kr/1\n\n2. B\nhttps://a.kr/2');
+});
+
+test('게시: 한 카테고리만 받는 그룹은 다른 카테고리를 거절·제외', () => {
+  const input = { ...pubInput, limits: { ...pubInput.limits, work: { target: 3, onlyCategory: 'hot' } } };
+  const out = { inputId: 'abc', summaries: { 1: ['hot', ''], 4: ['ai', ''] }, picks: { work: [1, 4] } };
+  assert.equal(validate(input, out).length, 1);
+  assert.deepEqual(build(input, { ...out, picks: { work: [1] } }, [{ id: 'work', name: '회사', target: 3 }], []).items.map((i) => i.id), ['i1']);
+});
+
 test('카톡 글: 자료는 [자료] 표시, 유튜브 주소는 짧게', () => {
   const text = kakaoText({ name: '나' }, '2026-11-30', [
     { title: '보고서', url: 'https://a.kr/r?id=1', kind: 'doc', category: 'ai' },

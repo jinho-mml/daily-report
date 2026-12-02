@@ -68,10 +68,15 @@ export function shortUrl(url) {
 // 뉴스가 아닌 자료(보고서·보도자료 등)는 제목 앞에 [자료]를 붙인다
 export const titleOf = (it) => (it.kind === 'doc' && !it.title.startsWith('[자료]') ? `[자료] ${it.title}` : it.title);
 
+// 카톡 첫 줄 날짜: "12. 2(수)"
+const kakaoDate = (s) => dateLabel(s).replace('/', '. ');
+
 export function kakaoText(group, date, items, categories) {
   let n = 0;
-  const body = byCategory(categories, items)
-    .map((c) => `■ ${c.name}\n\n${c.items.map((it) => `${++n}. ${titleOf(it)}\n${shortUrl(it.url)}`).join('\n\n')}`)
-    .join('\n\n\n');
-  return `[${group.name}] ${dateLabel(date)} 오늘의 자료\n\n${body}`;
+  const line = (it) => `${++n}. ${titleOf(it)}\n${shortUrl(it.url)}`;
+  // 가족처럼 카테고리를 보이지 않는 그룹은 제목 없이 번호만 이어서 쓴다
+  const body = group.showCategories === false
+    ? byCategory(categories, items).flatMap((c) => c.items).map(line).join('\n\n')
+    : byCategory(categories, items).map((c) => `■ ${c.name}\n\n${c.items.map(line).join('\n\n')}`).join('\n\n\n');
+  return `${kakaoDate(date)} 오늘의 ${group.kakao?.label ?? '뉴스/자료'}\n\n${body}`;
 }

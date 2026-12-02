@@ -40,7 +40,10 @@ async function dayView(date, group, shared) {
   view.innerHTML = `<h1>${shared ? `${esc(group.icon)} ${esc(group.name)} · ` : ''}${dateLabel(date)} 자료 ${items.length}건</h1>
     ${sampleNotice(day)}${tabs}
     <p><a class="btn btn-primary" href="#/g/${esc(group.key)}/copy/${esc(date)}">카톡용 전체 복사</a></p>
-    ${byCategory(state.config.categories, items).map((c) => `<h2>${esc(c.name)} ${c.items.length}건</h2>${c.items.map(itemCard).join('')}`).join('') || '<div class="card">이 날짜에는 결과가 없습니다.</div>'}`;
+    ${group.showCategories === false
+    ? items.map(itemCard).join('')
+    : byCategory(state.config.categories, items).map((c) => `<h2>${esc(c.name)} ${c.items.length}건</h2>${c.items.map(itemCard).join('')}`).join('')}
+    ${items.length ? '' : '<div class="card">이 날짜에는 결과가 없습니다.</div>'}`;
 }
 
 async function copyView(group, date) {

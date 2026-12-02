@@ -26,7 +26,7 @@
         { "name": "손해보험사", "weight": 4, "words": ["삼성화재", "메리츠화재", "현대해상", "DB손보", "DB손해보험"] }
       ],
       "protect": ["중기부", "할인율", "보험료 할인", "할인특약", "전환할인", "날씨보험"],
-      "exclude": ["[부고]", "[부음]","[인사]", "[동정]", "[포토]", "[사진]", "운세", "날씨", "이벤트","쿠폰", "프로모션", "경품", "사전예약", "특징주", "테마주", "급등주", "마감시황", "봉사활동", "기부", "후원", "연예", "아이돌", "LIVE", "🔴생중계", "실시간 라이브", "#shorts", "M/S]", "보험 인사", "생명 인사", "화재 인사", "프로농구"],
+      "exclude": ["[부고]", "[부음]","[인사]", "[동정]", "[포토]", "[사진]", "운세", "날씨", "이벤트","쿠폰", "프로모션", "경품", "사전예약", "특징주", "테마주", "급등주", "마감시황", "봉사활동", "기부", "후원", "연예", "아이돌", "LIVE", "🔴생중계", "실시간 라이브", "#shorts", "M/S]", "보험 인사", "생명 인사", "화재 인사", "프로농구", "퇴직연금"],
       "byTopic": {
         "insurance": ["보험", "생보", "생명보험", "손보", "손해보험", "보험사", "보험업계", "실손", "보험료", "보험금", "설계사", "GA", "방카슈랑스", "IFRS17", "K-ICS", "킥스", "CSM"],
         "economy":["기준금리", "통화정책", "물가", "성장률", "GDP", "환율", "가계부채", "부동산 정책", "세제"],
@@ -42,12 +42,49 @@
       { "id": "insurance", "quota": 35, "topics": ["insurance"], "sources": ["fins", "insnews", "insweek", "insjournal", "kiri", "fsc"] },
       { "id": "ai", "quota": 30, "topics": ["ai"], "sources": ["msit", "yt-msit"] }
     ], "categoryRules": {
-      "insurance": { "guide": "빠짐없이 충실히 찾아 넣는다. 생명보험사 소식을 먼저 둔다. 사회공헌·협약 같은 홍보성 소식은 회사와 관계없이 넣지 않는다." },
+      "insurance": { "guide": "빠짐없이 충실히 찾아 넣는다. 생명보험사 소식을 먼저 둔다. 사회공헌·협약 같은 홍보성 소식은 회사와 관계없이 넣지 않는다. 퇴직연금 소식은 넣지 않는다." },
       "ai": { "guide": "빠짐없이 충실히 찾아 넣는다. 보험사의 AI 도입 기사를 맨 먼저 두고, 생명보험 > 손해보험 순으로 한다." },
       "econsoc": { "max": 3, "guide": "대화에 필요한 아주 중요한 것만. 없으면 비운다." },
       "hot": { "max": 2, "guide": "사회적으로 크게 화제인 것만. 없으면 비운다." }
-    }, "sources": ["yonhap", "hankyung", "bok", "etnews", "zdnet", "fsc", "msit", "kdi", "kiri", "yt-kbs", "yt-sbs", "yt-yonhaptv", "yt-ytn", "yt-msit", "yt-mbc", "yt-jtbc", "jtbc", "fins", "insnews", "insweek", "insjournal", "kbanker"], "status": "cost", "kakao": { "enabled": true }, "history": [{ "step": "sources", "by": "me", "at": "2026-11-30", "note": "추천 9곳 확정. 유튜브는 API 방식, 채널 선택 전" }, { "step": "test", "by": "me", "at": "2026-11-30", "note": "우선 키워드 조정: AI·인공지능 추가, 수출·고용 제거" }, { "step": "sources", "by": "me", "at": "2026-11-30", "note": "유튜브 5곳 추가, 생중계(LIVE)·#shorts 제외" }, { "step": "sources", "by": "me", "at": "2026-11-30", "note": "MBC·JTBC 유튜브, JTBC 경제 추가" }, { "step": "test", "by": "me", "at": "2026-11-30", "note": "최종 결과의 유튜브는 2건 이내" }, { "step": "setup", "by": "me", "at": "2026-11-30", "note": "나 = 회사·가족 합집합 + 고유 영역, 10~20건. 카테고리 5개 순서 확정" }, { "step": "sources", "by": "me", "at": "2026-11-30", "note": "보험 전문지 4곳·보험사 키워드(생보 우선) 추가, 최대 25건, 경제·사회·핫이슈는 아주 중요한 것만" }, { "step": "sources", "by": "me", "at": "2026-11-30", "note": "대한금융신문 추가, 신한생명→신한라이프, 보험사 AI 도입 기사 우선(생보>손보)" }] },
-    { "id": "work", "key": "wk-m4p8rt", "name": "회사", "icon": "🏢", "kinds": ["news", "doc"], "topics": ["insurance", "ai", "insurtech"], "keywords": { "include": [], "exclude": [] }, "target": 10, "sources": [], "status": "setup", "kakao": { "enabled": true } },
-    { "id": "family", "key": "fm-3hd6vn", "name": "가족", "icon": "🏠", "kinds": ["news", "youtube"], "topics": ["society", "economy"], "keywords": { "include": [], "exclude": [] }, "target": 10, "sources": [], "status": "setup", "kakao": { "enabled": true } }
+    }, "sources": ["yonhap", "hankyung", "bok", "etnews", "zdnet", "fsc", "msit", "kdi", "kiri", "yt-kbs", "yt-sbs", "yt-yonhaptv", "yt-ytn", "yt-msit", "yt-mbc", "yt-jtbc", "jtbc", "fins", "insnews", "insweek", "insjournal", "kbanker"], "status": "cost", "kakao": { "enabled": true, "label": "뉴스/자료" }, "history": [{ "step": "sources", "by": "me", "at": "2026-11-30", "note": "추천 9곳 확정. 유튜브는 API 방식, 채널 선택 전" }, { "step": "test", "by": "me", "at": "2026-11-30", "note": "우선 키워드 조정: AI·인공지능 추가, 수출·고용 제거" }, { "step": "sources", "by": "me", "at": "2026-11-30", "note": "유튜브 5곳 추가, 생중계(LIVE)·#shorts 제외" }, { "step": "sources", "by": "me", "at": "2026-11-30", "note": "MBC·JTBC 유튜브, JTBC 경제 추가" }, { "step": "test", "by": "me", "at": "2026-11-30", "note": "최종 결과의 유튜브는 2건 이내" }, { "step": "setup", "by": "me", "at": "2026-11-30", "note": "나 = 회사·가족 합집합 + 고유 영역, 10~20건. 카테고리 5개 순서 확정" }, { "step": "sources", "by": "me", "at": "2026-11-30", "note": "보험 전문지 4곳·보험사 키워드(생보 우선) 추가, 최대 25건, 경제·사회·핫이슈는 아주 중요한 것만" }, { "step": "sources", "by": "me", "at": "2026-11-30", "note": "대한금융신문 추가, 신한생명→신한라이프, 보험사 AI 도입 기사 우선(생보>손보)" }] },
+    { "id": "work", "key": "wk-m4p8rt", "name": "회사", "icon": "🏢", "kinds": ["news", "doc"], "topics": ["insurance", "ai", "insurtech"], "keywords": {
+      "include": [],
+      "priority": [
+        { "name": "생명보험사", "weight": 6, "words": ["삼성생명", "한화생명", "교보생명", "신한라이프"] },
+        { "name": "손해보험사", "weight": 4, "words": ["삼성화재", "메리츠화재", "현대해상", "DB손보", "DB손해보험"] }
+      ],
+      "protect": ["중기부", "할인율", "보험료 할인", "할인특약", "전환할인", "날씨보험"],
+      "exclude": ["[부고]", "[부음]", "[인사]", "[동정]", "[포토]", "[사진]", "운세", "날씨", "이벤트", "쿠폰", "프로모션", "경품", "사전예약", "특징주", "테마주", "급등주", "마감시황", "봉사활동", "기부", "후원", "연예", "아이돌", "LIVE", "🔴생중계", "실시간 라이브", "#shorts", "M/S]", "보험 인사", "생명 인사", "화재 인사", "프로농구", "퇴직연금"],
+      "byTopic": {
+        "insurance": ["보험", "생보", "생명보험", "손보", "손해보험", "보험사", "보험업계", "실손", "보험료", "보험금", "설계사", "GA", "방카슈랑스", "IFRS17", "K-ICS", "킥스", "CSM"],
+        "ai": ["AI", "인공지능", "생성형 AI", "AI 에이전트", "LLM", "파운데이션 모델", "AI 기본법", "AI 반도체", "AI 거버넌스", "AX"],
+        "insurtech": ["인슈테크", "보험", "헬스케어", "마이데이터", "금융 AI", "전자금융", "오픈API", "망분리", "보험사기 탐지"]
+      },
+      "demote": ["MOU", "업무협약", "채용", "수상", "출시 기념", "세미나 개최", "분양", "할인", "행사", "캠페인", "공모전", "동참", "잡고", "꺾고"]
+    }, "passSources": ["bok", "fsc", "msit", "kdi", "kiri"], "target": 10, "targetMin": 6, "aiCap": 80, "focus": { "bucket": "ai", "topic": "ai", "ignore": ["건강보험", "고용보험", "산재보험", "4대 보험"], "tiers": [
+      { "name": "생명보험", "weight": 20, "words": ["삼성생명", "한화생명", "교보생명", "신한라이프", "생보", "생명보험"] },
+      { "name": "손해보험", "weight": 12, "words": ["삼성화재", "메리츠화재", "현대해상", "DB손보", "DB손해보험", "손보", "손해보험"] },
+      { "name": "보험업계", "weight": 6, "words": ["보험"] }
+    ] }, "buckets": [
+      { "id": "insurance", "quota": 35, "topics": ["insurance"], "sources": ["fins", "insnews", "insweek", "insjournal", "kiri", "fsc"] },
+      { "id": "ai", "quota": 30, "topics": ["ai"], "sources": ["msit"] }
+    ], "categoryRules": {
+      "insurance": { "max": 6, "guide": "나 그룹과 같은 기준으로 가장 중요한 순서부터. 생명보험사 소식을 먼저 둔다. 사회공헌·협약 같은 홍보성 소식과 퇴직연금 소식은 넣지 않는다." },
+      "ai": { "max": 3, "guide": "나 그룹과 같은 기준으로 가장 중요한 순서부터. 보험사의 AI 도입 기사를 맨 먼저 둔다(생명보험 > 손해보험)." },
+      "econsoc": { "max": 1, "guide": "대화에 필요한 아주 중요한 것만. 없으면 비운다." },
+      "hot": { "max": 1, "guide": "사회적으로 크게 화제인 것만. 없으면 비운다." }
+    }, "sources": ["yonhap", "hankyung", "bok", "etnews", "zdnet", "fsc", "msit", "kdi", "kiri", "jtbc", "fins", "insnews", "insweek", "insjournal", "kbanker"], "status": "cost", "kakao": { "enabled": true, "label": "뉴스/자료" }, "history": [{ "step": "setup", "by": "me", "at": "2026-12-02", "note": "나 그룹과 같은 출처·키워드, 10건 내외(나에 비례: 보험6·AI3·경제/사회1·핫이슈1), 유튜브 제외" }] },
+    { "id": "family", "key": "fm-3hd6vn", "name": "가족", "icon": "🏠", "kinds": ["news", "youtube"], "topics": ["society", "economy"], "keywords": {
+      "include": [],
+      "protect": [],
+      "exclude": ["[부고]", "[부음]", "[인사]", "[동정]", "[포토]", "[사진]", "운세", "날씨", "이벤트", "쿠폰", "프로모션", "경품", "사전예약", "특징주", "테마주", "급등주", "마감시황", "연예", "아이돌", "LIVE", "🔴생중계", "실시간 라이브", "#shorts", "프로농구", "프로야구", "프로배구", "K리그", "손흥민"],
+      "byTopic": {
+        "economy": ["기준금리", "통화정책", "물가", "성장률", "GDP", "환율", "가계부채", "부동산", "세제", "예산", "연금", "대출"],
+        "society": ["복지", "교육", "의료", "주거", "안전", "재난", "대통령", "국회"]
+      },
+      "demote": ["MOU", "업무협약", "채용", "수상", "분양", "행사", "캠페인", "공모전"]
+    }, "target": 5, "targetMin": 3, "youtubeMax": 1, "aiCap": 30, "onlyCategory": "econsoc", "showCategories": false, "categoryRules": {
+      "econsoc": { "guide": "가정과 생활에 영향이 큰 경제·사회 소식만. 여러 매체가 함께 다룬 큰 소식을 먼저. 보험·AI 업계 소식, 연예·스포츠·개별 사건 사고는 넣지 않는다." }
+    }, "sources": ["yonhap", "hankyung", "jtbc", "yt-yonhaptv", "yt-kbs", "yt-sbs", "yt-ytn", "yt-mbc", "yt-jtbc"], "status": "cost", "kakao": { "enabled": true, "label": "뉴스" }, "history": [{ "step": "setup", "by": "me", "at": "2026-12-02", "note": "경제/사회 카테고리만, 카테고리 표시 없음, 카톡 제목은 '오늘의 뉴스'" }] }
   ]
 }

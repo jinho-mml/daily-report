@@ -77,14 +77,12 @@ export function pick(pool, group, { since, now = Date.now(), cap = AI_CAP, sourc
     if (result.excluded) excluded.push({ title: item.title, word: result.excluded });
     else ranked.push({ ...item, ...result });
   }
-  // 묶음이 있는 그룹은 '그 밖' 자료를 화제성(함께 다룬 출처 수)으로도 평가한다
-  if (group.buckets) {
-    const outlets = countOutlets(ranked);
-    ranked.forEach((item, i) => {
-      item.outlets = outlets[i];
-      if (item.bucket === 'other') item.score += Math.min(item.outlets - 1, 4) * 2;
-    });
-  }
+  // '그 밖' 자료는 화제성(함께 다룬 출처 수)으로도 평가한다. 묶음이 없는 그룹은 모두 '그 밖'이다.
+  const outlets = countOutlets(ranked);
+  ranked.forEach((item, i) => {
+    item.outlets = outlets[i];
+    if (item.bucket === 'other') item.score += Math.min(item.outlets - 1, 4) * 2;
+  });
   ranked.sort((a, b) => b.focus - a.focus || b.pass - a.pass ||b.score - a.score || String(b.publishedAt).localeCompare(String(a.publishedAt)));
   const chosen = [];
   const perSource = {};

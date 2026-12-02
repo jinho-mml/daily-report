@@ -5,19 +5,12 @@ import { createHash } from 'node:crypto';
 import { pick } from './lib/rules.mjs';
 import { promptText } from './lib/publish.mjs';
 import { ROOT, DIR, read, write, loadPool, kstDate } from './lib/store.mjs';
-import { isBusinessDay, ymd, parseDate } from '../js/lib.js';
 
 const arg = (name) => { const i = process.argv.indexOf(`--${name}`); return i > -1 ? process.argv[i + 1] : null; };
 const { groups, categories } = read('config/groups.json');
-const { holidays } = read('config/holidays.json');
 
-// 직전 영업일 05:00(KST) 이후
-function lastCutoff() {
-  const d = parseDate(kstDate());
-  do d.setDate(d.getDate() - 1); while (!isBusinessDay(d, holidays));
-  return Date.parse(`${ymd(d)}T05:00:00+09:00`);
-}
-const since = arg('hours') ? Date.now() - Number(arg('hours')) * 36e5 : lastCutoff();
+// 기간은 항상 최근 24시간 (월요일이나 휴일 다음 날도 같다)
+const since = Date.now() - Number(arg('hours') ?? 24) * 36e5;
 
 // 이미 게시한 주소는 제외 (예시 데이터와 오늘 결과는 제외 대상이 아님)
 const dailyDir = path.join(ROOT, 'data', 'daily');
@@ -32,8 +25,8 @@ for (const group of groups.filter((g) => g.status !== 'archived' && g.sources.le
   const result = pick(pool, group, { since, sent, cap: group.aiCap });
   summary[group.id] = result.stats;
   // AI 선별 단계가 지켜야 하는 최종 결과 조건
-  const { target, targetMin, youtubeMax, includes, categoryRules } = group;
-  limits[group.id] = { target, targetMin, youtubeMax, includes, categoryRules };
+  const { target, targetMin, youtubeMax, includes, categoryRules, onlyCategory } = group;
+  limits[group.id] = { target, targetMin, youtubeMax, includes, categoryRules, onlyCategory };
   for (const c of result.chosen) {
     const entry = unique.get(c.url) ?? { id: c.id, url: c.url, title: c.title, lead: c.lead, source: c.source, kind: c.kind, publishedAt: c.publishedAt, groups: [], score: c.score };
     entry.groups.push(group.id);
