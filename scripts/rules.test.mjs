@@ -85,7 +85,7 @@ test('카톡 글: 가족은 카테고리 표시 없이 "뉴스"만 쓴다', () =
 });
 
 test('게시: 한 카테고리만 받는 그룹은 다른 카테고리를 거절·제외', () => {
-  const input = { ...pubInput, limits: { ...pubInput.limits, work: { target: 3, onlyCategory: 'hot' } } };
+  const input = { ...pubInput, limits: { ...pubInput.limits, work: { target: 3, onlyCategories: ['hot'] } } };
   const out = { inputId: 'abc', summaries: { 1: ['hot', ''], 4: ['ai', ''] }, picks: { work: [1, 4] } };
   assert.equal(validate(input, out).length, 1);
   assert.deepEqual(build(input, { ...out, picks: { work: [1] } }, [{ id: 'work', name: '회사', target: 3 }], []).items.map((i) => i.id), ['i1']);

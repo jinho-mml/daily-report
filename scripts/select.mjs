@@ -25,8 +25,8 @@ for (const group of groups.filter((g) => g.status !== 'archived' && g.sources.le
   const result = pick(pool, group, { since, sent, cap: group.aiCap });
   summary[group.id] = result.stats;
   // AI 선별 단계가 지켜야 하는 최종 결과 조건
-  const { target, targetMin, youtubeMax, includes, categoryRules, onlyCategory } = group;
-  limits[group.id] = { target, targetMin, youtubeMax, includes, categoryRules, onlyCategory };
+  const { target, targetMin, youtubeMax, includes, categoryRules, onlyCategories } = group;
+  limits[group.id] = { target, targetMin, youtubeMax, includes, categoryRules, onlyCategories };
   for (const c of result.chosen) {
     const entry = unique.get(c.url) ?? { id: c.id, url: c.url, title: c.title, lead: c.lead, source: c.source, kind: c.kind, publishedAt: c.publishedAt, groups: [], score: c.score };
     entry.groups.push(group.id);

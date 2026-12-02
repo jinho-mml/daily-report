@@ -14,7 +14,7 @@ export function promptText(input, groups) {
       '',
       `[그룹 ${id} = ${names.get(id)}]`,
       `최대 ${l.target}건${l.targetMin ? `, 최소 ${l.targetMin}건` : ''}${l.youtubeMax !== undefined ? `, 유튜브(v) ${l.youtubeMax}건 이내` : ''}`,
-      ...(l.onlyCategory ? [`이 그룹은 카테고리 ${l.onlyCategory} 자료만 고른다.`] : []),
+      ...(l.onlyCategories ? [`이 그룹은 카테고리 ${l.onlyCategories.join('·')} 자료만 고른다.`] : []),
       ...Object.entries(l.categoryRules ?? {}).map(([c, r]) => `${c}: ${r.max !== undefined ? `${r.max}건 이내. ` : ''}${r.guide}`),
     ]),
     '',
@@ -43,7 +43,7 @@ export function validate(input, output) {
       if (!item) errors.push(`${id}: 없는 번호 ${n}`);
       else if (!item.groups.includes(id)) errors.push(`${id}: ${n}번은 이 그룹의 후보가 아님`);
       else if (!categories.has(output.summaries?.[n]?.[0])) errors.push(`${n}번: 카테고리가 없거나 잘못됨`);
-      else if (input.limits[id].onlyCategory && output.summaries[n][0] !== input.limits[id].onlyCategory) errors.push(`${id}: ${n}번은 ${input.limits[id].onlyCategory} 카테고리만 고를 수 있음`);
+      else if (input.limits[id].onlyCategories && !input.limits[id].onlyCategories.includes(output.summaries[n][0])) errors.push(`${id}: ${n}번은 ${input.limits[id].onlyCategories.join('·')} 카테고리만 고를 수 있음`);
     }
   }
   // 포함 그룹만 있는 그룹은 직접 고른 것이 없어도 된다
@@ -77,7 +77,7 @@ export function build(input, output, groups, sources) {
     for (const n of output.picks?.[group.id] ?? []) {
       if (list.includes(n)) continue;
       if (list.length >= limit.target) break;
-      if (limit.onlyCategory && category(n) !== limit.onlyCategory) continue;
+      if (limit.onlyCategories && !limit.onlyCategories.includes(category(n))) continue;
       if (isVideo(n) && limit.youtubeMax !== undefined && list.filter(isVideo).length >= limit.youtubeMax) continue;
       const max = limit.categoryRules?.[category(n)]?.max;
       if (max !== undefined && list.filter((m) => category(m) === category(n)).length >= max) continue;
@@ -117,7 +117,7 @@ export function fallbackOutput(input) {
     input.items.forEach((it, i) => {
       if (!it.groups.includes(id)) return;
       // 묶음이 없는 그룹은 분류하지 않고 '기타'로 순서대로 담는다
-      const cat = limit.onlyCategory ?? (!it.bucket ? 'etc' : it.bucket !== 'other' ? it.bucket : it.outlets >= 3 ? 'hot' : null);
+      const cat = limit.onlyCategories?.[0] ?? (!it.bucket ? 'etc' : it.bucket !== 'other' ? it.bucket : it.outlets >= 3 ? 'hot' : null);
       if (!cat || (share[cat] !== undefined && (used[cat] ?? 0) >= share[cat])) return;
       const max = limit.categoryRules?.[cat]?.max;
       if (max !== undefined && (used[cat] ?? 0) >= max) return;

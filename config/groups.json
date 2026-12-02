@@ -83,8 +83,9 @@
         "society": ["복지", "교육", "의료", "주거", "안전", "재난", "대통령", "국회"]
       },
       "demote": ["MOU", "업무협약", "채용", "수상", "분양", "행사", "캠페인", "공모전"]
-    }, "target": 5, "targetMin": 3, "youtubeMax": 1, "aiCap": 30, "onlyCategory": "econsoc", "showCategories": false, "categoryRules": {
-      "econsoc": { "guide": "가정과 생활에 영향이 큰 경제·사회 소식만. 여러 매체가 함께 다룬 큰 소식을 먼저. 보험·AI 업계 소식, 연예·스포츠·개별 사건 사고는 넣지 않는다." }
+    }, "target": 5, "targetMin": 3, "youtubeMax": 1, "aiCap": 30, "onlyCategories": ["econsoc", "hot"], "showCategories": false, "categoryRules": {
+      "econsoc": { "guide": "가정과 생활에 영향이 큰 경제·사회 소식만. 여러 매체가 함께 다룬 큰 소식을 먼저. 보험·AI 업계 소식, 연예·스포츠·개별 사건 사고는 넣지 않는다." },
+      "hot": { "max": 1, "guide": "사회적으로 크게 화제인 소식만. 없으면 비운다. 경제/사회 뒤에 이어 붙이며 카테고리 표시는 하지 않는다." }
     }, "sources": ["yonhap", "hankyung", "jtbc", "yt-yonhaptv", "yt-kbs", "yt-sbs", "yt-ytn", "yt-mbc", "yt-jtbc"], "status": "cost", "kakao": { "enabled": true, "label": "뉴스" }, "history": [{ "step": "setup", "by": "me", "at": "2026-12-02", "note": "경제/사회 카테고리만, 카테고리 표시 없음, 카톡 제목은 '오늘의 뉴스'" }] }
   ]
 }

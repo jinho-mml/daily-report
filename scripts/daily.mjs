@@ -36,6 +36,8 @@ if (mode === 'start') {
   const push = pull.status === 0 ? git('push', 'origin', 'main') : pull;
   if (push.status !== 0) { console.log(`FAIL: GitHub 업로드 실패\n${push.stderr}`); process.exit(1); }
   console.log(`UPLOADED: ${today} 결과를 GitHub에 올렸습니다.`);
+  // 웹에 반영되는 것을 확인한 뒤 카카오톡으로 알림 (연결 전이면 건너뛴다)
+  run('kakao.mjs', ['send', '--wait']);
 } else {
   console.log('사용법: node scripts/daily.mjs start | finish [--fallback]');
   process.exit(1);

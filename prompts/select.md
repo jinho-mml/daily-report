@@ -6,7 +6,8 @@
 2. 출력에 `READY`가 나오면 `data/candidates/ai-input.txt`를 **한 번만** 읽는다.
 3. `data/candidates/ai-output.json`을 작성한다.
 4. `node scripts/daily.mjs finish` 실행(게시 + GitHub 업로드). `FAIL`이 나오면 원인을 한 번만 고쳐 다시 실행하고, 또 실패하면 `node scripts/daily.mjs finish --fallback`을 실행한다.
-5. 게시 결과 줄, '주의' 줄, `UPLOADED`/`FAIL` 줄만 보고한다.
+   `finish`는 업로드 뒤 웹 반영을 확인하고 카카오톡 알림까지 보낸다(몇 분 걸릴 수 있으니 기다린다).
+5. 게시 결과 줄, '주의' 줄, `UPLOADED`/`FAIL` 줄, `KAKAO` 줄만 보고한다.
 
 ## 중요
 
