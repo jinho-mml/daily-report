@@ -6,6 +6,7 @@ import { ROOT } from './store.mjs';
 export const TOKEN_FILE = path.join(ROOT, 'kakao.token');
 export const REDIRECT_URI = 'http://localhost:8080/callback';
 const TEXT_MAX = 200;
+const PREVIEW = 3;
 
 const form = (obj) => new URLSearchParams(Object.entries(obj).filter(([, v]) => v !== undefined && v !== '')).toString();
 
@@ -58,8 +59,20 @@ export function messageFor(group, day, categories, siteUrl) {
   const counts = group.showCategories === false ? `${items.length}건`
     : categories.map((c) => [c.name.replace(/^국내외 /, '').replace(/ 등$/, ''), items.filter((it) => it.category === c.id).length]).filter(([, n]) => n).map(([n, k]) => `${n} ${k}`).join(' · ');
   const url = `${siteUrl.replace(/\/?$/, '/')}#/g/${group.key}/copy/${day.date}`;
-  const text = `${title}\n${items.length}건${group.showCategories === false ? '' : ` (${counts})`}\n아래 버튼으로 열어 전체 복사하세요.`.slice(0, TEXT_MAX);
-  return { group: group.id, text, url };
+  // 위쪽(중요한 순) 제목 3건을 미리 보여 준다. 200자를 넘지 않게 제목을 줄인다.
+  const head = `${title}\n${items.length}건${group.showCategories === false ? '' : ` (${counts})`}`;
+  const shown = items.slice(0, PREVIEW);
+  const room = Math.floor((TEXT_MAX - head.length - 1 - shown.length * 3) / Math.max(shown.length, 1));
+  const clip = (s) => (s.length > room ? `${s.slice(0, Math.max(room - 1, 1))}…` : s);
+  const lines = shown.map((it) => `· ${clip(previewTitle(it))}`);
+  return { group: group.id, text: [head, ...lines].join('\n').slice(0, TEXT_MAX), url };
+}
+
+// 카톡 미리보기용 제목: 유튜브의 "/ 채널명" 꼬리와 [속보] 같은 앞머리 기호를 줄이고, 자료는 [자료]를 붙인다
+function previewTitle(it) {
+  let t = it.title.replace(/^\[[^\]]{0,6}\]\s*/, '').replace(/^[^\w가-힣'"“‘\[]+/, '');
+  if (it.kind === 'youtube') t = t.replace(/\s*\/\s*[^/]*$/, '');
+  return it.kind === 'doc' ? `[자료] ${t}` : t;
 }
 
 export async function sendMemo(msg, env) {
