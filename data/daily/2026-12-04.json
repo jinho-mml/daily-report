@@ -1,0 +1,425 @@
+{
+ "date": "2026-12-04",
+ "mode": "ai",
+ "items": [
+  {
+   "id": "1490040b6b",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94205",
+   "title": "삼성화재, 간·폐·신장질환 반복치료 보장… 배타적 사용권 획득",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "삼성화재가 간·폐·신장질환 반복치료비 보장 담보 2종으로 6개월 배타적사용권을 얻었다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "5ff9d7b89a",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34253",
+   "title": "[팩트체크] 월 보험료 다른 ‘투스텝 종신보험’도… 10년 유지·계약자별 합산 1억원 이하 땐 비과세",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험료를 초반에 집중 납입하는 투스텝 종신보험의 비과세 요건을 점검했다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "7ff82f2534",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110811",
+   "title": "판매수수료 추가 규제에 GA업계 비대위…공동 대응 본격화",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험 판매수수료 추가 규제에 GA업계가 비상대책위를 꾸려 공동 대응에 나선다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "1f60d61b6b",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110802",
+   "title": "수수료 규제 강화…GA 운영 형태별 경영 부담은",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "수수료 분급제 시행을 앞두고 지급 한도 산정 기준이 강화돼 GA 경영 부담이 커진다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "064b70c785",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94221",
+   "title": "실손보험 운영 성과·한계 진단… 백서 발간하고 과제 논의",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "금감원과 보험연구원이 실손보험 백서 정책토론회를 열고 운영 성과와 한계를 논의했다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "70ac32c400",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34239",
+   "title": "12월 '단기납 종신보험' 7년납 환급률…10년 시점 메트라이프 124.8%·처브 120.0%·동양 등 6개사 117.6% (영상+)",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "12월 단기납 종신보험 7년납의 10년 시점 환급률 비교 영상이다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "f8cbe5730a",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34235",
+   "title": "4세대 실손, 1세대보다 의료비 연 59만 원 덜 썼다…금감원 '제3자 리스크' 정조준",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "4세대 실손 가입자가 1세대보다 연 59만원 의료비를 덜 쓴 것으로 나타났다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "455f02d231",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34238",
+   "title": "내년 ‘비경증’까지 한도 조인다…건강보험, '금액' 경쟁 넘어 '치료·간병' 세분화 (영상+)",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년 비경증까지 한도가 조여지며 건강보험이 치료·간병 중심으로 세분화되고 있다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "2526a8c41f",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110814",
+   "title": "간병보험도 제3자 리스크 부각 ...감독 강화되나",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "간병보험에서 의료기관·간병서비스 공급자 등 제3자 개입 리스크가 부각되고 있다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "c6a77f00bd",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110809",
+   "title": "배성완 하나손보 대표 연임 성공…하나생명은?",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "하나금융 CEO 인선에서 배성완 하나손보 대표가 연임에 성공했다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "fac3cc3fa0",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110813",
+   "title": "보험사 자본관리, 사옥 팔고 후순위채 찍고",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사들이 사옥 매각과 후순위채 발행 등으로 연말 자본관리에 나섰다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "de49376546",
+   "url": "https://zdnet.co.kr/view/?no=20261204042328",
+   "title": "AWS \"AI 확산 속 소프트웨어 공급망 침해 사고 3배 늘어\"",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AWS는 AI 확산 속에 소프트웨어 공급망 침해 사고가 3배 늘었다고 밝혔다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "6b31d1fd79",
+   "url": "https://www.etnews.com/20261203000004",
+   "title": "[정보통신 미래모임] “AI 에이전트, 사람처럼 관리해야”…명령부터 실행까지 추적",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AI 에이전트를 사람처럼 관리해 명령부터 실행까지 추적해야 한다는 제언이 나왔다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "f6acb635c9",
+   "url": "https://zdnet.co.kr/view/?no=20261204033834",
+   "title": "AI가 설계하는 AI 반도체…AWS '트레이니움' 최적화 속도",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AWS가 자체 AI 반도체 개발에 AI 에이전트를 활용해 최적화 속도를 높이고 있다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "74dd4b9139",
+   "url": "https://zdnet.co.kr/view/?no=20261204075745",
+   "title": "[인터뷰] \"고객상담 AI, 비용 절감 넘어 고객 만족도 높여야\"",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "고객상담 AI는 비용 절감을 넘어 고객 만족도를 높이는 데 쓰여야 한다는 인터뷰다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "b4acebf582",
+   "url": "https://zdnet.co.kr/view/?no=20261204072820",
+   "title": "[인터뷰] AWS \"AI가 데이터 슈퍼유저 됐다…기존 분석 방식 바꿀 때\"",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AWS는 AI 에이전트가 사람보다 10~100배 많은 데이터 조회를 한다며 분석 방식 전환을 주문했다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "c88ff363da",
+   "url": "https://news.jtbc.co.kr/article/NB12331311",
+   "title": "AI가 흔드는 암호 체계…비트코인 한때 14% 폭락 [소셜픽]",
+   "source": "jtbc",
+   "kind": "news",
+   "topics": [
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "AI가 암호 체계를 흔들 수 있다는 불안에 비트코인이 하루 만에 14% 가까이 폭락했다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "cb5785be48",
+   "url": "https://www.yna.co.kr/view/AKR20261203122400008",
+   "title": "JP모건 \"AI투자로 성장혜택…韓 장기성장률 2.1%→2.4%로 상향\"",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "JP모건자산운용이 AI 투자로 한국 장기성장률 전망을 2.1%에서 2.4%로 상향했다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "2fd7d7957f",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188047",
+   "title": "인공지능･첨단과학기술 본격 투자로 ‘대체불가 대한민국’ 시동",
+   "source": "msit",
+   "kind": "doc",
+   "topics": [
+    "ai"
+   ],
+   "category": "ai",
+   "summary": "정부가 인공지능·첨단과학기술에 본격 투자하겠다는 계획을 내놓았다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "7bd7a6d934",
+   "url": "https://www.youtube.com/watch?v=Dt3nUMeY0Sg",
+   "title": "“엄마한테 돈 보내줘”…이체부터 예금까지 AI가 해준다? [잇슈 머니] / KBS 2026.12.04.",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "AI에 말만 하면 계좌이체와 금융상품 가입까지 해 주는 시대가 열리고 있다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "372b460631",
+   "url": "https://www.yna.co.kr/view/AKR20261203156000008",
+   "title": "본격 상승?…코스피, 6거래일 연속 올라 5,500선 탈환(종합)",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "코스피가 6거래일 연속 올라 5,500선을 탈환했다.",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "c342593e91",
+   "url": "https://www.yna.co.kr/view/AKR20261203170900017",
+   "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "식약처 내년 예산이 6.4% 늘어난 8천850억원으로 확정됐다.",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "947603048d",
+   "url": "https://www.yna.co.kr/view/AKR20261203119300008",
+   "title": "\"국민연금 적자 돌아서면 환율 하락 압력…외화채권 발행해야\"",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "국민연금이 적자로 돌아서면 환율 하락 압력이 생겨 외화채권 발행이 필요하다는 분석이다.",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "e210be0984",
+   "url": "https://www.yna.co.kr/view/AKR20261203159000002",
+   "title": "[2보] 차기 신한은행장에 김정남 신한펀드파트너스 대표",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "차기 신한은행장에 김정남 신한펀드파트너스 대표가 내정됐다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "69582e1985",
+   "url": "https://www.youtube.com/watch?v=4IS0Kels0OM",
+   "title": "김건희, '매관매직' 징역 5년 확정…총 징역 9년 [YTN실시간뉴스]",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "대법원이 김건희 씨의 매관매직 혐의에 징역 5년을 확정했다.",
+   "groups": [
+    "family",
+    "me"
+   ]
+  }
+ ],
+ "metrics": {
+  "collected": 15405,
+  "aiInput": 121,
+  "selected": 25,
+  "tokensIn": null,
+  "tokensOut": null
+ }
+}
