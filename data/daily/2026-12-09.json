@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-09",
+ "mode": "ai",
+ "items": [
+  {
+   "id": "fe226298d5",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226633",
+   "title": "보험사인 줄 알았는데 GA…‘오인 광고’ 막는다",
+   "source": "kbanker",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "economy"
+   ],
+   "category": "insurance",
+   "summary": "GA가 보험사나 공공기관으로 오인하게 하는 광고를 막는 조치가 추진된다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "4f828b193d",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94269",
+   "title": "동양생명 ‘우리WON하는다시온암보험’, 배타적사용권 9개월 획득",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "동양생명 암보험이 생보협회로부터 배타적사용권 9개월을 획득했다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "c013cefebe",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34307",
+   "title": "보험설계사·프리랜서도 고용보험료 최대 80% 지원…행안부, ‘정부24 혜택알리미’ 안내 강화",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험설계사·프리랜서 등 노무제공자도 고용보험료를 최대 80% 지원받을 수 있다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "2d82a37075",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94277",
+   "title": "교보라플, 보험약관 이해도 평가 1위 달성",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "교보라이프플래닛생명 치아보험이 보험약관 이해도 평가에서 1위를 했다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "fdd4063537",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34313",
+   "title": "‘업무정지 갈음 과징금 산정 기준’ 재검토해야… 선량한 설계사 보호하려다 GA 존립 위협",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "업무정지 갈음 과징금 산정 기준이 GA의 존립을 위협할 수 있다는 지적이 나왔다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "26c25eeab7",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34306",
+   "title": "4년 분급 ‘수수료 규정’ 눈치싸움에 안갯속… 내놓는 보험사도, 기다리는 GA도 ‘속앓이’",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "4년 분급제 시행이 코앞이나 보험사들이 수수료 규정을 확정하지 못하고 있다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "351101f0d0",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110858",
+   "title": "소비자보호 성적표 공개 임박…내년 보험사에 영향은",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "금감원 금융소비자보호 실태평가 결과 발표를 앞두고 보험업계가 주목하고 있다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "25f9d72419",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34303",
+   "title": "보험사 위험관리 공시 전면 개편…듀레이션갭·사업비 예실차·GA 운영위험액까지 공개",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사 위험관리 공시가 개편돼 듀레이션갭·사업비 예실차 등이 공개된다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "3a29c6e532",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110853",
+   "title": "건보공단 특사경 도입 법사위 통과…아동 사망보험금 지급도 추진",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "건보공단 특사경 도입 법안이 법사위를 통과했고 아동 사망보험금 지급도 추진된다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "620fb065b7",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110852",
+   "title": "보험설계사 권익보호 청원, 일주일 만에 5만명 돌파",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험설계사 권익보호 국민동의청원이 일주일 만에 5만명을 넘었다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "53d39c3adb",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110849",
+   "title": "보험사 위험공시 확대…금리 1%p·주가 20% 충격 공개",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "2026년 결산 공시부터 금리 1%p·주가 20% 충격 시 보험사 자산·부채 변화가 공개된다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "50eb5324ea",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110846",
+   "title": "보험사 손해율 개선 조짐…내년 보험손익 회복 기대",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "자동차보험과 일반보험 손해율이 안정세를 보여 내년 보험손익 개선 기대가 커졌다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "76118f915a",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110854",
+   "title": "제주 우박에 농작물·차량 피해…보험 보상은",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "제주 우박으로 감귤·시설·차량 피해가 이어지며 보험 보상 범위에 관심이 쏠린다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "c86d54f37f",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110851",
+   "title": "투자성 상품 설명 기준 구체화…보험 소비자보호에도 관심",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "투자성 상품 설명 기준이 구체화되면서 변액보험 등 보험업권도 영향을 받는다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "5f5f690bd2",
+   "url": "https://www.youtube.com/watch?v=2YJ1icSBe_A",
+   "title": "[이슈] 실손보험 있다니 월 600만 원은 내야?/보험료 올리는 요양병원 '입원 장사'/2026년 12월 9일(수)/KBS",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "insurance",
+   "summary": "일부 요양병원이 고액 비급여 치료를 입원 조건으로 내걸어 보험료 부담이 커진다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "a86a1d4034",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94273",
+   "title": "한화생명, 보험설계사 위한 ‘FP AI 비서’ 출시… 상담부터 계약관리까지 지원",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "한화생명이 설계사 상담부터 계약관리까지 지원하는 'FP AI 비서'를 출시했다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "0e85d10978",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94270",
+   "title": "우리은행, ‘통합 AI 거버넌스’ 가동… 위험평가부터 운영 점검까지 한 곳에서",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "우리은행이 AI 도입부터 운영까지 위험을 관리하는 통합 AI 거버넌스를 가동했다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "25d53948b6",
+   "url": "https://www.yna.co.kr/view/AKR20261208183300002",
+   "title": "정부, 16.4조원 기업투자 길 터준다…AI·반도체·배터리 지원",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "정부가 AI 데이터센터 입주 규제 완화 등 16.4조원 규모 기업투자 길을 터준다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "508b3b96d5",
+   "url": "https://www.yna.co.kr/view/AKR20261209026200005",
+   "title": "한중, AI 시대 저작권 협력 모색…상하이서 정부간 회의·포럼",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "한국과 중국이 AI 시대 저작권 협력을 모색하는 정부간 회의를 열었다.",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "30663d70cf",
+   "url": "https://www.hankyung.com/article/2026120874391",
+   "title": "LG엔솔 공장 15곳 중 13곳 재가동",
+   "source": "hankyung",
+   "kind": "news",
+   "topics": [
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "LG에너지솔루션 공장 15곳 중 13곳이 재가동됐다.",
+   "groups": [
+    "work",
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "9e44f9b81f",
+   "url": "https://www.yna.co.kr/view/AKR20261209019500002",
+   "title": "3분기 명목 GDP 29.7%↑…반도체 호황에 47년 만에 최고",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "3분기 명목 GDP가 반도체 호황에 29.7% 늘어 47년 만에 최고를 기록했다.",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "28cb6cbdd3",
+   "url": "https://www.yna.co.kr/view/AKR20261209022700003",
+   "title": "[2보] 삼성전자, 미국 냉각업체 모덱서스 지분 100% 19조원에 인수",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스를 19조원에 인수한다.",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "8ae2f35561",
+   "url": "https://www.yna.co.kr/view/AKR20261209029200002",
+   "title": "ADB, 올해 한국 성장률 전망치 3.8%로 상향…내년 3.2% 전망",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "ADB가 올해 한국 성장률 전망을 3.8%로 상향했다.",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "6bad7ee7ff",
+   "url": "https://www.youtube.com/watch?v=aTSHNtmxAfE",
+   "title": "[🔴속보] 與 \"曺 대법원장 탄핵소추안, 금주 처리\"…비공개 최고위서 결정/ 연합뉴스TV(YonhapnewsTV)",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "민주당이 조희대 대법원장 탄핵소추안을 이번주 중 처리하기로 했다.",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "f172bbaf52",
+   "url": "https://www.yna.co.kr/view/AKR20261208178900002",
+   "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "현대카드가 해킹으로 가맹점주 개인정보 약 80만건이 유출된 정황을 확인했다.",
+   "groups": [
+    "work",
+    "me"
+   ]
+  }
+ ],
+ "metrics": {
+  "collected": 21956,
+  "aiInput": 120,
+  "selected": 25,
+  "tokensIn": null,
+  "tokensOut": null
+ }
+}
