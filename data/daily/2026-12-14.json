@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-14",
+ "mode": "ai",
+ "items": [
+  {
+   "id": "d6da6068ad",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226662",
+   "title": "삼성화재, 머스크 ‘AI 데이터센터’로 북미 공략 본격화",
+   "source": "kbanker",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "economy"
+   ],
+   "category": "insurance",
+   "summary": "삼성화재, 캐노피우스 발판으로 AI 데이터센터 재보험 공략",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "c14dd435c4",
+   "url": "https://www.etnews.com/20261211000189",
+   "title": "IBK연금보험·KDB생명 합병설…관건은 '자본건전성'",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "IBK연금보험·KDB생명 합병설, 자본건전성이 변수로 부각",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "a1cff4b262",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110902",
+   "title": "보험업계, 건전성 관리에 내년 이자 부담 또 ‘눈덩이’",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험업계, 자본성증권 발행 지속에 내년 이자 부담 확대",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "5732642aa6",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94344",
+   "title": "미래에셋생명, CSM 중심 성장 지속… 보험·투자 수익원 다변화",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "미래에셋생명, 건강상해보험 중심으로 CSM 성장과 수익원 다변화",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "1715474df7",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110938",
+   "title": "보험사, 금리 높을 때 공동재보험 적극 활용해야",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사, 금리 높고 자본 여력 있을 때 공동재보험 활용해야",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "4696e25469",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94342",
+   "title": "예보, 부실 보험사 정리제도 개편… 계약 조건 변경·이전 검토",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "예보, 부실 보험사 계약 조건 변경·이전 등 정리제도 개편 추진",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "18aeb27b86",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110939",
+   "title": "노후생활비도 못 채우는 연금…보험사 공급 확대해야",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "장수위험 대비 위해 보험사의 연금보험 공급 확대 필요 분석",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "cba582c496",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110941",
+   "title": "AI가 낸 업무상 사고, 배상책임보험도 달라져야",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "전문직 AI 활용 확대에 배상책임보험의 AI 보장도 달라져야",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "7cfc3624fe",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94297",
+   "title": "중국 보험업계, AI 서비스 위험 보장 확대",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "중국 보험업계, AI 서비스 위험 보장 상품 개발에 속도",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "da9700b19f",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94329",
+   "title": "보험사 자본건전성 관리 전환점… 기본자본 확보가 관건",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사 자본건전성 관리, 기본자본 확보가 관건으로 부상",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "f4c2d3b70d",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94341",
+   "title": "보험사, 조직 재편 본격화… 미래 성장동력 확보",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사들, 2027년 사업 전략에 맞춰 조직 재편 본격화",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "d55f9d247d",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94323",
+   "title": "보험사 위험관리 공시 확대… “시장 감시 기능 높인다”",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사 위험관리 경영공시 확대로 시장 감시 기능 강화",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "88ce0ee0ad",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94318",
+   "title": "보험약관 ‘필요한 내용만 쏙’… 보험금 분쟁 줄인다",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험금 분쟁 줄이도록 필요한 내용 짚어주는 보험약관 안내",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "982a21c222",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94322",
+   "title": "겨울철 맞은 車보험, 손해율 개선 흐름 이어질까",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "10월 자동차보험 손해율 큰 폭 개선, 흐름 지속 여부 주목",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "32075ffc95",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110940",
+   "title": "동물병원 진료비 공개만으론 펫보험 손해율 개선 한계",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "펫보험 손해율 개선, 진료비 공개만으론 한계·표준화 필요",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "6ed56948d3",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73357",
+   "title": "외화보험 비대면 계약관리 서비스 고객 편의성 우선 다양한 기능 보강",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "생보사들, 외화보험 비대면 계약관리 서비스 편의성 개선",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "075150412a",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73350",
+   "title": "EU 자연재해보험 공통 정의체계 마련 국내 손보사도 영향",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "EU의 자연재해보험 정의 표준화, 국내 손보사에도 영향",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "7a5f56c178",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73355",
+   "title": "대형 손보사 AI 데이터 관리체계 구축 본격화",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "대형 손보사, AI 에이전트 확대에 맞춰 데이터 관리체계 재정비",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "d71dcf0831",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94340",
+   "title": "설계사의 새로운 업무 파트너 AI… 가입 설계부터 고객관리까지",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "보험영업 현장, 설계사 교육부터 가입설계·고객관리까지 AI 확대",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "33d3752dcb",
+   "url": "https://zdnet.co.kr/view/?no=20261213154751",
+   "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "전 국민이 함께 쓰는 '모두의 AI' 서비스 15일 출시",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "70b86dfc06",
+   "url": "https://www.etnews.com/20261213000046",
+   "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AI 에이전트 확산에 기업 부담 증가, 접근 차단·API 보안 부상",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "24d030408e",
+   "url": "https://www.hankyung.com/article/202612147236i",
+   "title": "[밤 사이 해외 뉴스] 5년 내 부도 확률 64%…AI 투자 열풍에 '빨간불'",
+   "source": "hankyung",
+   "kind": "news",
+   "topics": [
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "AI 투자 열풍 속 부도 확률 경고 등 위험 신호 제기",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "986977f963",
+   "url": "https://www.youtube.com/watch?v=2uVOWxRsaU8",
+   "title": "'집값 띄우기' 칼 빼든 이 대통령…\"처벌 넘어 이익 환수\" / JTBC 뉴스룸",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "이 대통령, 부동산 불법투기 전담기구 설치해 이익 환수 방침",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "2103addf4f",
+   "url": "https://www.yna.co.kr/view/AKR20261214021600003",
+   "title": "\"토허구역 확대해도 올해 강남 빼고 다 올라\"…재지정 유력 검토",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "서울·경기 12개 지역 토지거래허가구역 재지정 유력 검토",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "7817949822",
+   "url": "https://www.youtube.com/watch?v=0c2Vq29CRUo",
+   "title": "이 대통령, 미국 G20 참석차 출국…한미 정상회담 성사 주목 / KBS 2026.12.13.",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "이 대통령, G20 참석차 미국행…한미 정상회담 성사 주목",
+   "groups": [
+    "me"
+   ]
+  }
+ ],
+ "metrics": {
+  "collected": 20967,
+  "aiInput": 130,
+  "selected": 25,
+  "tokensIn": null,
+  "tokensOut": null
+ }
+}
