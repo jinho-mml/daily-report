@@ -2,7 +2,7 @@ import { esc, safeUrl, getJson, draft, download, ymd, dateLabel, isBusinessDay, 
 
 const STEPS = [['setup', '① 그룹 설정'], ['sources', '② 출처 협의'], ['cost', '③ 비용 계산'], ['test', '④ 테스트'], ['active', '⑤ 확정']];
 const view = document.getElementById('view');
-const state = { config: null, sources: [], holidays: [], dates: [], daily: new Map(), month: new Date() };
+const state = { config: null, sources: [], holidays: [], dates: [], daily: new Map(), month: new Date(), admin: false, versions: {}, dirty: new Set(), saved: '' };
 
 const byId = (list, id) => list.find((x) => x.id === id);
 const sourceName = (id) => byId(state.sources, id)?.name ?? id;
@@ -86,15 +86,45 @@ async function archiveView() {
 }
 
 // ---------- 관리 ----------
+// 노트북 설정 화면(scripts/admin.mjs)에서는 저장 버튼이 파일에 바로 쓴다. 공개 웹 화면의 변경은 적용되지 않는다.
 function draftBar(key, file) {
-  return `<div class="card notice row between"><span>수정 내용은 <b>이 브라우저에 임시 저장</b>됩니다. 반영하려면 파일을 내려받아 <code>config/${file}</code>에 덮어쓰세요(GitHub 저장 연동 전).</span>
-    <span class="row"><button class="btn btn-primary" data-act="download" type="button">${file} 내려받기</button><button class="btn" data-act="reset" type="button">임시 저장 지우기</button></span></div>`;
+  if (state.admin) {
+    const changed = state.dirty.has(key);
+    return `<div class="card notice savebar row between"><span role="status">${changed ? '<b>아직 저장하지 않은 변경이 있습니다.</b>' : esc(state.saved || '저장을 누르면 다음 09시 작업부터 적용되고 GitHub에도 올라갑니다.')}</span>
+      <span class="row"><button class="btn btn-primary" data-act="save" type="button" ${changed ? '' : 'disabled'}>저장</button><button class="btn" data-act="reset" type="button" ${changed ? '' : 'disabled'}>변경 취소</button></span></div>`;
+  }
+  return `<div class="card notice row between"><span><b>여기서 바꾼 값은 09시 작업과 카톡에 적용되지 않습니다.</b> 바꾸려면 노트북에서 프로젝트 폴더의 <code>설정화면.cmd</code>를 열어 저장하세요.</span>
+    <span class="row"><button class="btn" data-act="download" type="button">${file} 내려받기</button><button class="btn" data-act="reset" type="button">바꾼 값 지우기</button></span></div>`;
 }
 function bindDraftBar(key, file, data) {
-  view.querySelector('[data-act="download"]').onclick = () => download(file, data());
-  view.querySelector('[data-act="reset"]').onclick = () => { draft.clear(key); location.reload(); };
+  const on = (act, fn) => { const b = view.querySelector(`[data-act="${act}"]`); if (b) b.onclick = fn; };
+  on('download', () => download(file, data()));
+  on('reset', () => { if (!state.admin) draft.clear(key); state.dirty.clear(); location.reload(); });
+  on('save', () => saveFile(key, data()));
 }
-const saveGroups = () => { if (!draft.set('groups', state.config)) toast('이 브라우저에서는 임시 저장이 안 됩니다'); };
+// 바뀐 값 기억: 설정 화면은 저장 전까지 화면에만, 웹 화면은 이 브라우저에만 둔다
+function keep(key, value) {
+  if (state.admin) { state.dirty.add(key); state.saved = ''; }
+  else if (!draft.set(key, value)) toast('이 브라우저에서는 임시 저장이 안 됩니다');
+}
+const saveGroups = () => keep('groups', state.config);
+
+async function saveFile(key, data) {
+  const button = view.querySelector('[data-act="save"]');
+  if (button) { button.disabled = true; button.textContent = '저장 중…'; }
+  try {
+    const res = await fetch('api/save', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name: key, version: state.versions[key], data }) });
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.error);
+    state.versions[key] = body.version;
+    state.dirty.delete(key);
+    state.saved = `저장했습니다. ${body.note}`;
+  } catch (e) {
+    state.saved = '';
+    toast(`저장하지 못했습니다: ${e.message}`);
+  }
+  route();
+}
 
 const checks = (name, list, picked) => list.map((x) => `<label class="check"><input type="checkbox" data-list="${name}" value="${esc(x.id)}" ${picked.includes(x.id) ? 'checked' : ''}> ${esc(x.name)}</label>`).join('');
 
@@ -228,7 +258,7 @@ function calendarView() {
     cells.push(`<button type="button" class="day ${cls}" data-date="${ymd(d)}">${n}<br>${esc(h?.name ?? (cls ? '휴무' : '발송'))}</button>`);
   }
   view.innerHTML = `<h1>발송 달력</h1>${draftBar('holidays', 'holidays.json')}
-    <div class="card">다음 발송일: <b>${dateLabel(ymd(nextBusinessDay(new Date(), state.holidays)))} 07:00</b><div class="muted">평일을 누르면 휴무일로 추가, 휴무일을 다시 누르면 삭제합니다. 설·추석·대체·임시공휴일은 아직 자동 반영되지 않습니다.</div></div>
+    <div class="card">다음 발송일: <b>${dateLabel(ymd(nextBusinessDay(new Date(), state.holidays)))} 09:00</b><div class="muted">평일을 누르면 휴무일로 추가, 휴무일을 다시 누르면 삭제합니다. 설·추석·대체·임시공휴일은 아직 자동 반영되지 않습니다.</div></div>
     <div class="row between field"><button class="btn" data-move="-1" type="button">← 이전 달</button><b>${m.getFullYear()}년 ${m.getMonth() + 1}월</b><button class="btn" data-move="1" type="button">다음 달 →</button></div>
     <div class="cal field">${cells.join('')}</div>`;
   const data = () => ({ holidays: state.holidays });
@@ -240,7 +270,7 @@ function calendarView() {
     if (state.holidays.some((h) => h.date === date)) state.holidays = state.holidays.filter((h) => h.date !== date);
     else if (new Date(y, mo - 1, da).getDay() % 6 === 0) return toast('주말은 이미 휴무입니다');
     else state.holidays.push({ date, name: '휴무일', source: 'manual' });
-    draft.set('holidays', data());
+    keep('holidays', data());
     calendarView();
   }; });
 }
@@ -292,15 +322,21 @@ async function start() {
   initTheme();
   try {
     const [config, sources, holidays, index] = await Promise.all(['config/groups.json', 'config/sources.json', 'config/holidays.json', 'data/index.json'].map(getJson));
-    state.config = draft.get('groups') ?? config;
+    // 설정 화면인지 확인한다 (공개 웹에는 api/state가 없다)
+    const local = ['127.0.0.1', 'localhost'].includes(location.hostname) ? await getJson('api/state').catch(() => null) : null;
+    state.admin = Boolean(local?.admin);
+    state.versions = local?.versions ?? {};
+    // 설정 화면은 브라우저의 임시 저장을 쓰지 않고 항상 파일 값을 보여 준다
+    state.config = (state.admin ? null : draft.get('groups')) ?? config;
     state.sources = sources.sources;
-    state.holidays = (draft.get('holidays') ?? holidays).holidays;
+    state.holidays = ((state.admin ? null : draft.get('holidays')) ?? holidays).holidays;
     state.dates = [...index.dates].sort().reverse();
   } catch (err) {
     view.innerHTML = `<div class="card notice field">설정을 읽지 못했습니다: ${esc(err.message)}</div>`;
     return;
   }
   window.addEventListener('hashchange', route);
+  window.addEventListener('beforeunload', (e) => { if (state.dirty.size) e.preventDefault(); });
   route();
 }
 start();

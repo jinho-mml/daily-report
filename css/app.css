@@ -20,6 +20,7 @@ main.wrap { padding-bottom: var(--sp-6); }
 .btn:hover { background: var(--surface-2); }
 .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
 .btn-primary:hover { background: var(--accent-hover); }
+.btn:disabled, .btn:disabled:hover { background: var(--surface-2); border-color: var(--border); color: var(--text-3); cursor: default; }
 .btn-big { width: 100%; padding: var(--sp-3); font-size: var(--fs-lg); font-weight: var(--fw-bold); }
 input, select, textarea { font: inherit; background: var(--surface-1); color: var(--text); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: var(--sp-1) var(--sp-2); max-width: 100%; }
 textarea { width: 100%; min-height: 260px; }
@@ -27,6 +28,8 @@ input.wide { width: 100%; }
 
 .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-1); padding: var(--sp-4); margin-bottom: var(--sp-3); overflow-wrap: anywhere; }
 .notice { border-left: 3px solid var(--warn); }
+/* 설정 화면의 저장 상자는 스크롤해도 위에 남는다 */
+.savebar { position: sticky; top: var(--sp-2); z-index: 5; }
 .row { display: flex; flex-wrap: wrap; gap: var(--sp-2); align-items: center; }
 .between { justify-content: space-between; }
 .muted { color: var(--text-3); font-size: var(--fs-sm); }
