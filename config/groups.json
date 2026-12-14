@@ -73,7 +73,7 @@
       "ai": { "max": 3, "guide": "나 그룹과 같은 기준으로 가장 중요한 순서부터. 보험사의 AI 도입 기사를 맨 먼저 둔다(생명보험 > 손해보험)." },
       "econsoc": { "max": 1, "guide": "대화에 필요한 아주 중요한 것만. 없으면 비운다." },
       "hot": { "max": 1, "guide": "사회적으로 크게 화제인 것만. 없으면 비운다." }
-    }, "sources": ["yonhap", "hankyung", "bok", "etnews", "zdnet", "fsc", "msit", "kdi", "kiri", "jtbc", "fins", "insnews", "insweek", "insjournal", "kbanker"], "status": "cost", "kakao": { "enabled": true, "label": "뉴스/자료" }, "history": [{ "step": "setup", "by": "me", "at": "2026-12-02", "note": "나 그룹과 같은 출처·키워드, 10건 내외(나에 비례: 보험6·AI3·경제/사회1·핫이슈1), 유튜브 제외" }] },
+    }, "sources": ["yonhap", "hankyung", "bok", "etnews", "zdnet", "fsc", "msit", "kdi", "kiri", "jtbc", "fins", "insnews", "insweek", "insjournal", "kbanker"], "status": "cost", "kakao": { "enabled": false, "label": "뉴스/자료" }, "history": [{ "step": "setup", "by": "me", "at": "2026-12-02", "note": "나 그룹과 같은 출처·키워드, 10건 내외(나에 비례: 보험6·AI3·경제/사회1·핫이슈1), 유튜브 제외" }] },
     { "id": "family", "key": "fm-3hd6vn", "name": "가족", "icon": "🏠", "kinds": ["news", "youtube"], "topics": ["society", "economy"], "keywords": {
       "include": [],
       "protect": [],
