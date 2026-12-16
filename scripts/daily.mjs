@@ -2,6 +2,7 @@
 //   node scripts/daily.mjs start            영업일 확인 → 수집 → 규칙 선별(AI 입력 파일 만들기)
 //   node scripts/daily.mjs finish [--fallback] [--no-kakao]   게시 → GitHub 업로드 (→ 카카오톡)
 //        --no-kakao  카카오톡은 보내지 않음 (클라우드 실행: GitHub Actions의 kakao 작업이 보냄)
+// 오늘 AI 결과가 이미 게시돼 있으면(클라우드가 먼저 올림) start·finish 모두 페이지는 그대로 두고 카카오톡만 보낸다
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import { read, kstDate } from './lib/store.mjs';
@@ -15,10 +16,27 @@ const gitExe = ['git', 'C:\\Program Files\\Git\\cmd\\git.exe'].find((g) => spawn
 const git = (...args) => spawnSync(gitExe, args, { encoding: 'utf8' });
 
 const mode = process.argv[2];
+const inActions = Boolean(process.env.GITHUB_ACTIONS);
+
+// 클라우드가 먼저 올린 오늘 결과가 있을 수 있으니 최신 main을 받는다 (GitHub Actions에서는 이미 최신)
+function syncMain() {
+  if (!gitExe || inActions) return;
+  const sync = git('pull', '-q', '--rebase', '--autostash', 'origin', 'main');
+  if (sync.status !== 0) { git('rebase', '--abort'); console.log(`주의: 최신 내용을 받지 못했습니다. 그대로 진행합니다.\n${sync.stderr}`); }
+}
+// 오늘 AI 결과가 이미 게시돼 있으면(클라우드가 08시 전에 올린 경우) 페이지는 그대로 두고 카카오톡만 보낸다
+function alreadyPublished() { try { return read(`data/daily/${today}.json`).mode === 'ai'; } catch { return false; } }
+function kakaoOnly(noKakao) {
+  if (!noKakao && !inActions) run('kakao.mjs', ['send']);
+  console.log(`SKIP: ${today} 결과가 이미 게시돼 있어 페이지는 그대로 둡니다. 아무것도 더 하지 않고 종료하세요.`);
+  process.exit(0);
+}
 
 if (mode === 'start') {
   const { holidays } = read('config/holidays.json');
   if (!isBusinessDay(parseDate(today), holidays)) { console.log(`SKIP: ${today}은 영업일이 아닙니다. 아무것도 하지 않고 종료하세요.`); process.exit(0); }
+  syncMain();
+  if (alreadyPublished()) kakaoOnly(false);
   console.log(`== 1/2 수집 ${today}`);
   if (run('collect.mjs') !== 0) console.log('주의: 모든 출처 수집이 실패했습니다. 있는 자료로 계속합니다.');
   console.log('== 2/2 규칙 선별');
@@ -27,12 +45,8 @@ if (mode === 'start') {
 } else if (mode === 'finish') {
   const noKakao = process.argv.includes('--no-kakao');
   const passthrough = process.argv.slice(3).filter((a) => a !== '--no-kakao');
-  // 클라우드가 먼저 올린 오늘 결과가 있을 수 있으니 게시 전에 최신 main을 받는다 (없으면 그대로 진행)
-  // 받은 뒤 게시하면 오늘 결과는 이 실행의 선별로 바뀌고, data/index.json은 날짜가 겹치지 않게 합쳐진다
-  if (gitExe) {
-    const sync = git('pull', '-q', '--rebase', '--autostash', 'origin', 'main');
-    if (sync.status !== 0) { git('rebase', '--abort'); console.log(`주의: 게시 전 최신 내용을 받지 못했습니다. 그대로 진행합니다.\n${sync.stderr}`); }
-  }
+  syncMain();
+  if (alreadyPublished() && !process.argv.includes('--force')) kakaoOnly(noKakao);
   const code = run('publish.mjs', passthrough);
   if (code !== 0) { console.log('FAIL: 게시 실패. 오류를 한 번만 고쳐 다시 실행하고, 그래도 안 되면 --fallback 으로 실행하세요.'); process.exit(code); }
   if (!gitExe) { console.log('FAIL: Git을 찾지 못했습니다. 게시 파일은 만들어졌지만 GitHub에는 올리지 못했습니다.'); process.exit(1); }
