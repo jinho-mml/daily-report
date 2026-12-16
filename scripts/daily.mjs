@@ -27,6 +27,12 @@ if (mode === 'start') {
 } else if (mode === 'finish') {
   const noKakao = process.argv.includes('--no-kakao');
   const passthrough = process.argv.slice(3).filter((a) => a !== '--no-kakao');
+  // 클라우드가 먼저 올린 오늘 결과가 있을 수 있으니 게시 전에 최신 main을 받는다 (없으면 그대로 진행)
+  // 받은 뒤 게시하면 오늘 결과는 이 실행의 선별로 바뀌고, data/index.json은 날짜가 겹치지 않게 합쳐진다
+  if (gitExe) {
+    const sync = git('pull', '-q', '--rebase', '--autostash', 'origin', 'main');
+    if (sync.status !== 0) { git('rebase', '--abort'); console.log(`주의: 게시 전 최신 내용을 받지 못했습니다. 그대로 진행합니다.\n${sync.stderr}`); }
+  }
   const code = run('publish.mjs', passthrough);
   if (code !== 0) { console.log('FAIL: 게시 실패. 오류를 한 번만 고쳐 다시 실행하고, 그래도 안 되면 --fallback 으로 실행하세요.'); process.exit(code); }
   if (!gitExe) { console.log('FAIL: Git을 찾지 못했습니다. 게시 파일은 만들어졌지만 GitHub에는 올리지 못했습니다.'); process.exit(1); }
@@ -35,6 +41,7 @@ if (mode === 'start') {
   const commit = git('commit', '-q', '-m', `data: publish ${today}`);
   if (commit.status !== 0) { console.log(`FAIL: 커밋 실패\n${commit.stderr}`); process.exit(1); }
   const pull = git('pull', '--rebase', '--autostash', 'origin', 'main');
+  if (pull.status !== 0) git('rebase', '--abort'); // 충돌로 멈춘 채 남지 않게 되돌린다
   const push = pull.status === 0 ? git('push', 'origin', 'main') : pull;
   if (push.status !== 0) { console.log(`FAIL: GitHub 업로드 실패\n${push.stderr}`); process.exit(1); }
   console.log(`UPLOADED: ${today} 결과를 GitHub에 올렸습니다.`);

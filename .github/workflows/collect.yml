@@ -1,9 +1,10 @@
 name: collect
 on:
-  # 평일 07:41 KST (UTC 기준 전날 22:41, 일~목). Actions 예약은 늦어질 수 있어 정시를 피하고 일찍 시작한다.
+  # 평일 06:13 KST (UTC 기준 전날 21:13, 일~목). Actions 예약은 늦어질 수 있어 정시를 피하고 일찍 시작한다.
+  # Claude 예약 작업(07:13 KST)이 이어 받아 8시 전에 게시·카카오톡 발송까지 끝내는 것이 목표.
   # 결과(AI 입력 파일과 7일치 수집 기록)는 pipeline 브랜치에 저장되고, Claude 예약 작업이 그것을 읽어 선별·게시한다.
   schedule:
-    - cron: '41 22 * * 0-4'
+    - cron: '13 21 * * 0-4'
   workflow_dispatch:
 permissions:
   contents: write
