@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-17",
+ "mode": "ai",
+ "items": [
+  {
+   "id": "b03305336d",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110998",
+   "title": "건강보험 ‘상품 특허’ 경쟁 판도 역전…생보, 손보 추월",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "올해 건강보험 배타적사용권 획득 경쟁에서 생보업계가 손보업계를 앞질렀다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "91fb253209",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110986",
+   "title": "보험사 배당 빗장 푼다…사업비 통제는 과제",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "금융당국이 해약환급금준비금 적립 기준 완화를 추진해 보험사 배당 확대 길이 열린다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "47c0b2a060",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34502",
+   "title": "논란 잦던 보험사 '의료자문' 손질...상급병원 진단 시 '사전심의' 거치고 '성과평가' 연계 금지",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사 의료자문 시 상급병원 진단은 사전심의를 거치고 성과평가 연계는 금지된다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "afaa1d77bd",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34507",
+   "title": "금감원, GA 영향력 확대에 ‘보험모집감독반’ 신설…보험감독·검사국장 전원 교체, 보험감독국장에 정영락",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "금감원이 GA 불법영업 대응을 위해 보험모집감독반을 신설하고 보험 감독·검사국장을 교체했다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "d8a0c5f6eb",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34490",
+   "title": "변호사 없이 'AI'로 준비한 488만원 실손보험 '소송'....법원, 가입자 손 들어줬다",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "변호사 없이 AI로 준비한 488만원 실손보험금 소송에서 가입자가 손보사 상대로 이겼다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "107a62c4c7",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34512",
+   "title": "가격보다 '대주주 적격성'…예별손보 매각 안갯속에 5대 손보사도 '불안'",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "OK금융의 예별손보 인수가 연내 마무리에 실패하며 매각이 안갯속에 빠졌다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "b697fd6464",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110996",
+   "title": "[2026 보험업 결산] ③실손·간병보험 구조개편…손보사 수익성 관리 고심",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "올해 손보업계는 실손보험 구조개편과 자동차보험 수익성 악화 대응에 분주했다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "ff48433eec",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34489",
+   "title": "영업은 AI로 신뢰는 보안으로, GA 경쟁력의 핵심 기준이 바뀐다",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AI 시대를 맞아 GA 업계에 AI 영업과 보안이 새로운 경쟁력 기준으로 떠올랐다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "3af2917123",
+   "url": "https://www.yna.co.kr/view/AKR20261216099200002",
+   "title": "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "AI 악용 해킹이 잇따르자 금융보안원이 전자금융업자 20여곳을 24시간 무상 관제한다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "e4456bc225",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226693",
+   "title": "ELS·AI에 늘어가는 은행권 ‘중·반복 분쟁조정’ 비중",
+   "source": "kbanker",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "ELS 사태 여파에 AI로 쓴 민원까지 더해져 은행권 중·반복 분쟁조정 비중이 늘었다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "62453c9079",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188108",
+   "title": "소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다",
+   "source": "msit",
+   "kind": "doc",
+   "topics": [
+    "ai"
+   ],
+   "category": "ai",
+   "summary": "소아 건강상담부터 치료 후 회복까지 의료 AI 활용 범위가 넓어진다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "b51834f770",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188106",
+   "title": "인공지능 시대 핵심 자산 ‘데이터’, 가치 입증과 품질 신뢰로 기업 성장 견인",
+   "source": "msit",
+   "kind": "doc",
+   "topics": [
+    "ai"
+   ],
+   "category": "ai",
+   "summary": "AI 시대 핵심 자산인 데이터의 가치 입증과 품질 신뢰가 기업 성장을 이끈다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "0db16248de",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188105",
+   "title": "대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다",
+   "source": "msit",
+   "kind": "doc",
+   "topics": [
+    "ai"
+   ],
+   "category": "ai",
+   "summary": "바이오 데이터와 AI로 첨단바이오 산업의 도약을 추진한다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "62b6d35e1e",
+   "url": "https://www.etnews.com/20261216000124",
+   "title": "[경남창원 AX 대표 선도공장] 두산에너빌리티, AI로 가스터빈 제조 혁신 가속화",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "두산에너빌리티가 AI로 가스터빈 제조 혁신을 가속하며 창원 AX를 이끈다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "52472bbbf2",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226694",
+   "title": "AI도 옥석 가린다…운용사서 본 내년 투자처는",
+   "source": "kbanker",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "자산운용사들이 내년에도 AI를 성장 동력으로 꼽되 실질 수익을 따져 투자처를 가린다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "643abe7ba7",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188109",
+   "title": "국내 연구진, 인공지능 기상예측 연산 효율을 획기적으로 개선 제한된 연산자원으로 고해상도 전 지구 기상예측 구현",
+   "source": "msit",
+   "kind": "doc",
+   "topics": [
+    "ai"
+   ],
+   "category": "ai",
+   "summary": "국내 연구진이 AI 기상예측 연산 효율을 높여 고해상도 전 지구 예측을 구현했다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "10d3dbb835",
+   "url": "https://www.youtube.com/watch?v=MeiL-fEsCPI",
+   "title": "이 대통령 \"AI 독과점 대비…국가 모델 키워야\" / 연합뉴스TV (YonhapnewsTV)",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "이 대통령이 AI 독과점에 대비해 국민 AI 역량과 국가 독자 AI 모델 육성을 강조했다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "1ddc518e1c",
+   "url": "https://www.yna.co.kr/view/AKR20261216175900002",
+   "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "국내은행 대출 연체율이 0.65%로 10월 기준 10년 만에 가장 높았다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "9848d84de3",
+   "url": "https://www.yna.co.kr/view/AKR20261216143400002",
+   "title": "재정사업 평가 따라 예산 감액 차등화…AI·복지사업 심화평가",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "정부가 재정사업 평가에 따라 예산 감액 목표를 차등화하고 AI·복지사업을 심화평가한다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "a346d44080",
+   "url": "https://www.youtube.com/watch?v=3hsM7vZuE20",
+   "title": "[속보] 이 대통령, 19일 마이애미서 트럼프와 한미정상회담 [이슈PLAY] / JTBC News",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "이 대통령이 한국시간 19일 마이애미에서 트럼프 대통령과 한미정상회담을 갖는다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "2d2b030f79",
+   "url": "https://zdnet.co.kr/view/?no=20261217022111",
+   "title": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\"",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "econsoc",
+   "summary": "삼성전자가 미국 텍사스 반도체 투자를 50조원에서 최대 180조원으로 늘린다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  }
+ ],
+ "metrics": {
+  "collected": 4587,
+  "aiInput": 121,
+  "selected": 21,
+  "tokensIn": null,
+  "tokensOut": null
+ }
+}
