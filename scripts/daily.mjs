@@ -1,6 +1,7 @@
 // 매일 아침 실행 묶음 (이 노트북 전용)
 //   node scripts/daily.mjs start            영업일 확인 → 수집 → 규칙 선별(AI 입력 파일 만들기)
-//   node scripts/daily.mjs finish [--fallback]   게시 → GitHub 업로드
+//   node scripts/daily.mjs finish [--fallback] [--no-kakao]   게시 → GitHub 업로드 (→ 카카오톡)
+//        --no-kakao  카카오톡은 보내지 않음 (클라우드 실행: GitHub Actions의 kakao 작업이 보냄)
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import { read, kstDate } from './lib/store.mjs';
@@ -24,7 +25,8 @@ if (mode === 'start') {
   if (run('select.mjs') !== 0) { console.log('오류: 선별 실패. 중단하세요.'); process.exit(1); }
   console.log('\nREADY: data/candidates/ai-input.txt 를 한 번 읽고 ai-output.json 을 쓴 뒤 node scripts/daily.mjs finish 를 실행하세요.');
 } else if (mode === 'finish') {
-  const passthrough = process.argv.slice(3);
+  const noKakao = process.argv.includes('--no-kakao');
+  const passthrough = process.argv.slice(3).filter((a) => a !== '--no-kakao');
   const code = run('publish.mjs', passthrough);
   if (code !== 0) { console.log('FAIL: 게시 실패. 오류를 한 번만 고쳐 다시 실행하고, 그래도 안 되면 --fallback 으로 실행하세요.'); process.exit(code); }
   if (!gitExe) { console.log('FAIL: Git을 찾지 못했습니다. 게시 파일은 만들어졌지만 GitHub에는 올리지 못했습니다.'); process.exit(1); }
@@ -36,9 +38,10 @@ if (mode === 'start') {
   const push = pull.status === 0 ? git('push', 'origin', 'main') : pull;
   if (push.status !== 0) { console.log(`FAIL: GitHub 업로드 실패\n${push.stderr}`); process.exit(1); }
   console.log(`UPLOADED: ${today} 결과를 GitHub에 올렸습니다.`);
+  if (noKakao) { console.log('KAKAO: 이 실행에서는 보내지 않습니다(GitHub Actions kakao 작업이 보냄).'); process.exit(0); }
   // 웹에 반영되는 것을 확인한 뒤 카카오톡으로 알림 (연결 전이면 건너뛴다)
   run('kakao.mjs', ['send', '--wait']);
 } else {
-  console.log('사용법: node scripts/daily.mjs start | finish [--fallback]');
+  console.log('사용법: node scripts/daily.mjs start | finish [--fallback] [--no-kakao]');
   process.exit(1);
 }

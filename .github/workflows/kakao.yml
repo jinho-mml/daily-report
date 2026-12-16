@@ -1,0 +1,64 @@
+name: kakao
+on:
+  # Claude 예약 작업이 오늘 결과(data/daily)를 main에 올리면 카카오톡 "나에게 보내기"를 한다.
+  push:
+    branches: [main]
+    paths: ['data/daily/**']
+  workflow_dispatch:
+    inputs:
+      reseed:
+        description: 'Secrets의 KAKAO_TOKEN_SEED로 토큰을 새로 시작 (카카오 재로그인 후에만)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: kakao
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      KAKAO_TOKEN_KEY: ${{ secrets.KAKAO_TOKEN_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 키와 토큰 준비
+        id: prep
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_TOKEN_SEED: ${{ secrets.KAKAO_TOKEN_SEED }}
+          RESEED: ${{ inputs.reseed }}
+        run: |
+          [ -n "$KAKAO_TOKEN_KEY" ] || { echo "KAKAO_TOKEN_KEY Secret이 없습니다."; exit 1; }
+          umask 077
+          # kakao.mjs는 .env에 있는 카카오 키만 쓰므로 Secrets로 .env를 만든다 (이 실행 안에서만 존재)
+          printf 'KAKAO_REST_API_KEY=%s\nKAKAO_CLIENT_SECRET=%s\n' "$KAKAO_REST_API_KEY" "$KAKAO_CLIENT_SECRET" > .env
+          bash scripts/ci-state.sh load kakao-state .kakao-state
+          if [ "$RESEED" != "true" ] && [ -f .kakao-state/token.enc ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:KAKAO_TOKEN_KEY -in .kakao-state/token.enc -out kakao.token
+          elif [ -n "$KAKAO_TOKEN_SEED" ]; then
+            printf '%s' "$KAKAO_TOKEN_SEED" > kakao.token
+            echo "KAKAO_TOKEN_SEED로 토큰을 시작합니다."
+          else
+            echo "저장된 토큰도 KAKAO_TOKEN_SEED도 없습니다."; exit 1
+          fi
+          node -e "JSON.parse(require('fs').readFileSync('kakao.token','utf8')).refresh_token || process.exit(1)" \
+            || { echo "토큰 형식이 올바르지 않습니다."; rm -f kakao.token; exit 1; }
+          mkdir -p data/candidates
+          if [ -f .kakao-state/kakao-sent.json ]; then cp .kakao-state/kakao-sent.json data/candidates/; fi
+      - name: 카카오톡 보내기 (웹 반영 확인 후)
+        run: node scripts/kakao.mjs send --wait
+      - name: 토큰·발송 기록 저장 (kakao-state 브랜치, 토큰은 암호화)
+        # 보내기가 실패해도 갱신된 토큰은 저장한다. 갱신 때 새 리프레시 토큰이 오면 여기서 이어진다.
+        if: always() && steps.prep.outcome == 'success'
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('kakao.token','utf8')).refresh_token || process.exit(1)"
+          rm -rf .kakao-state && mkdir -p .kakao-state
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:KAKAO_TOKEN_KEY -in kakao.token -out .kakao-state/token.enc
+          if [ -f data/candidates/kakao-sent.json ]; then cp data/candidates/kakao-sent.json .kakao-state/; fi
+          bash scripts/ci-state.sh save kakao-state .kakao-state
+          rm -f kakao.token .env
