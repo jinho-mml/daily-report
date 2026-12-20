@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-21",
+ "mode": "ai",
+ "items": [
+  {
+   "id": "0f3c27384e",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111041",
+   "title": "생보사 연말 결산 긴장…보험수익성 추가 하락 가능성",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "건강보험 판매 경쟁과 손해율 상승으로 생보사 연말 결산에서 보험수익성 추가 하락이 우려된다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "2b01a59cad",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73470",
+   "title": "생보 대면 고객창구 ‘모습 감추나’",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "생명보험사들이 보험금 청구·계약변경을 맡던 대면 고객창구를 잇따라 줄이고 있다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "a6f1b64367",
+   "url": "https://www.yna.co.kr/view/AKR20261219036100002",
+   "title": "내년 실손보험료 8∼9% 오를 듯…업계, 자동차보험도 인상 추진",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "insurance",
+   "summary": "내년 실손보험료가 평균 8~9% 오를 전망이며 업계는 자동차보험료 인상도 추진한다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "9f28ea5f43",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73469",
+   "title": "보험금 비대면 청구 편의성 개선",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "생명보험사들이 보험금 비대면 청구 편의성을 높이도록 관련 서비스를 개선했다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "299c7bb033",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94529",
+   "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "판매수수료 분급제 시행이 임박하며 GA 계약체결비용 정보 제공 대체안이 윤곽을 드러냈다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "fe1b8403aa",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94486",
+   "title": "장수위험 커지는데 연금보험 공급은 감소… 노후소득 보장 확대 과제",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "초고령사회로 장수위험이 커지는데 연금보험 공급은 줄어 노후소득 보장이 과제로 꼽힌다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "6d338b0c54",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73467",
+   "title": "보험사 신종자본증권 콜옵션 요건 강화",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "2027년 기본자본 K-ICS비율 규제에 맞춰 보험사 신종자본증권 조기상환 요건이 강화된다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "4e99b8d30c",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111040",
+   "title": "펫보험 청구 간편해진다…동물병원 영수증 표준화 추진",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "동물병원 진료비 영수증 표준화로 펫보험 보험금 청구 절차가 간소화될 전망이다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "21a09df9ab",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73421",
+   "title": "AI 기본법 시행 보험업무별 규제 적용범위 명확화 필요",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "AI 기본법 계도기간 만료를 앞두고 보험업무별 규제 적용범위를 명확히 해야 한다는 지적이다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "4f23dcaee9",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94531",
+   "title": "상속권 잃어도 사망보험금 받을 수 있나… 수익자 지정 따라 법 해석 엇갈려",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "구하라법으로 상속권을 잃어도 사망보험금을 받을 수 있는지 수익자 지정에 따라 해석이 갈린다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "891faac992",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94465",
+   "title": "보험 상품설명서 개편… 소비자 이해·현장 활용에 초점",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "소비자가 주요 계약조건을 쉽게 찾고 이해하도록 보험 상품설명서가 바뀐다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "ca3d2e9ce9",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94458",
+   "title": "소비자보호 평가, 보험사 12곳 ‘보통’ 이상… 은행·증권과 대조",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "금융소비자보호 실태평가에서 보험사 12곳이 모두 보통 이상 등급을 받았다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "5461e6d2c5",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73473",
+   "title": "일임식 자산유보형 공동재보험제도 1년간 계약체결 사례 전무",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "일임식 자산유보형 공동재보험제도가 도입 1년간 계약 체결 사례가 없었다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "83c8b81bd4",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73464",
+   "title": "손보사 해외사업 ‘고수익화’ 가속",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "손해보험사들이 해외법인 자본 확충으로 해외사업 확대와 고수익화에 속도를 낸다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "1215c79aa1",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73471",
+   "title": "보험사 오픈뱅킹 참여 여전 주저",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "금융당국이 참여를 허용한 지 4년이 지났지만 보험사의 오픈뱅킹 참여는 여전히 저조하다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "34625875bb",
+   "url": "https://zdnet.co.kr/view/?no=20261220225039",
+   "title": "기존 검사서 놓친 위험 신호…AI는 얼굴 보고 알아챘다",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "얼굴의 미세한 변화만으로 AI가 건강 상태와 사망 위험을 파악할 수 있다는 연구가 나왔다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "6465aeeb02",
+   "url": "https://zdnet.co.kr/view/?no=20261219224921",
+   "title": "1분 동안 말하면 충분…AI로 치매 위험 신호 찾아낸다",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "미국 연구진이 1분 발화 데이터로 인지기능 저하 징후를 찾는 AI 기술을 개발했다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "40a07d1533",
+   "url": "https://www.yna.co.kr/view/AKR20261219056900002",
+   "title": "AI가 대신 쇼핑하고 결제하는 시대…카드업계 공동 대응",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "AI가 상품을 고르고 결제하는 AI 대리결제 시대에 대비해 카드업계가 공동 대응한다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "d593d69940",
+   "url": "https://zdnet.co.kr/view/?no=20261218193721",
+   "title": "불량 잡던 AI, 이젠 공장 운영까지…제조업 '자율운영' 시대 온다",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "불량 검출에 쓰이던 제조 AI가 공장 운영 전반으로 역할을 넓히고 있다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "0bea89e022",
+   "url": "https://www.youtube.com/watch?v=iuKNQXPUum0",
+   "title": "[단독] AI로 진단서 위조 수두룩...중·고교 '조작 출결' 700명 넘어 / YTN",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "생성형 AI로 진단서를 위조한 중·고교 조작 출결 사례가 700명을 넘었다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "1da1dedb25",
+   "url": "https://www.yna.co.kr/view/AKR20261220046900002",
+   "title": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "고금리와 내수 부진으로 5대 은행 개인사업자 대출 연체액이 45% 급증했다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "68ecd30b59",
+   "url": "https://www.yna.co.kr/view/AKR20261220004400003",
+   "title": "\"세제개편 반영시 5년간 종부세수 5.2조원↑\"…국회예정처 추계",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "세제개편을 반영하면 5년간 개인 주택분 종합부동산세가 5조2천억원 늘어난다는 추계가 나왔다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "74c62a4762",
+   "url": "https://www.yna.co.kr/view/AKR20261220020051001",
+   "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"(종합)",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "이 대통령이 한국은행 지방 이전 반발에 대구나 세종에서도 독립적 업무가 가능하다고 말했다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "c28f39fad2",
+   "url": "https://www.youtube.com/watch?v=zahw8TpU6aw",
+   "title": "초진 비대면진료 처방일수 제한...의사단체 \"안전장치 더 필요\" / YTN",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "비대면진료가 이달 24일 정식 시행되며 초진 처방일수가 제한된다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "9c1d7ca2df",
+   "url": "https://news.jtbc.co.kr/article/NB12333908",
+   "title": "트럼프 '적자 불만' 달래기?…미국산 LNG·원유 더 들여오나",
+   "source": "jtbc",
+   "kind": "news",
+   "topics": [
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "트럼프 대통령이 무역 적자를 문제 삼자 미국산 LNG·원유 수입 확대가 거론된다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  }
+ ],
+ "metrics": {
+  "collected": 10738,
+  "aiInput": 117,
+  "selected": 25,
+  "tokensIn": null,
+  "tokensOut": null
+ }
+}
