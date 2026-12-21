@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-22",
+ "mode": "ai",
+ "items": [
+  {
+   "id": "f4faa3ed60",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34567",
+   "title": "상품도, 설계사 효율도 밀리지 않는데…'태생적 자금력 한계'에 발목 잡힌 교보생명",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "교보생명이 상품과 설계사 효율은 밀리지 않지만 자금력 한계로 영업력이 위축됐다는 분석이다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "9b327f7230",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111056",
+   "title": "한화생명·현대해상, 올해 결산배당 재개 가능성 ‘솔솔’",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "해약환급금준비금 제도 개선 추진에 한화생명·현대해상의 올해 결산배당 재개 전망이 나온다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "96e89dcb83",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226725",
+   "title": "[단독] 가덕도신공항 보험료 1250억…현대해상 ‘난감’",
+   "source": "kbanker",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "economy"
+   ],
+   "category": "insurance",
+   "summary": "가덕도신공항 건설공사보험 입찰에서 예상보다 낮은 요율이 채택돼 현대해상이 난감해졌다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "31eda14947",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34566",
+   "title": "2027년 1월부터 닥칠 보험영업 대변화…수수료·보장한도·손익표시·GA평가까지 업셋",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "2027년 1월 수수료 분급을 시작으로 보장한도·손익표시·GA평가까지 보험영업 환경이 바뀐다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "b2d2adf3a4",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111054",
+   "title": "잇따른 보험사 상품·영업 규제…시장 자율경쟁 위축 우려",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "당국이 사업비 총량제 도입을 검토하는 등 보험 상품·영업 규제가 잇따라 자율경쟁 위축이 우려된다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "4f8703ac37",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34570",
+   "title": "\"돌아가신 부모님 보험료, 어디서 빠져나갔지\"…은행 한 곳서 자동납부 일괄 조회",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "돌아가신 부모님의 보험료 등 자동납부 내역을 은행 한 곳에서 일괄 조회할 수 있게 된다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "d191fc260c",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111050",
+   "title": "통합 부채증명서 발급 개시…보험사 19곳 참여",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "개인회생·파산용 통합 부채증명서 발급이 시작되며 생명·손해보험사 19곳이 참여한다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "96664d0460",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34575",
+   "title": "글로벌 AI 에이전트 개방형 표준 '포피(PAP)'가 여는 보험 혁신 시대…장기 파급력과 보험사의 4대 과제",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "라이나생명·메리츠 등이 논의에 참여한 AI 에이전트 개방형 표준 PAP가 보험 혁신 과제로 떠올랐다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "2b05ba194e",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111016",
+   "title": "롤러코스터 증시에 AI 변액보험도 고전",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "국내외 증시 급등락으로 AI를 활용하는 변액보험 펀드도 수익률 관리에 어려움을 겪고 있다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "094513b9ae",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111049",
+   "title": "KGA에셋, 자체 LLM 구축…전사 AX 전환 추진",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "GA KGA에셋이 자체 LLM을 구축해 영업지원·정산 시스템과 연계하는 전사 AX를 추진한다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "49ed5c9de3",
+   "url": "https://www.etnews.com/20261221000320",
+   "title": "우리은행, 전사 'AI 에이전트' 도입…기업여신 40% 빨라진다",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "우리은행이 내년부터 전사에 AI 에이전트를 도입해 기업여신 처리를 40% 단축한다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "25dd1efc98",
+   "url": "https://zdnet.co.kr/view/?no=20261221174737",
+   "title": "AI 에이전트도 '운전면허' 딴다…무단 결제 한 번이면 불합격",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AI 에이전트가 이용자 승인 없이 한 번이라도 결제하면 불합격하는 평가 기준이 나왔다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "ee2f608c9c",
+   "url": "https://www.etnews.com/20261221000292",
+   "title": "아태 AI 특구, 전국 6개 거점 선정…산업 AX·글로벌 교두보 육성",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "아시아태평양 AI 특화지구로 전국 6개 거점이 선정돼 지역 산업 AX를 육성한다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "6dc5dcfa2e",
+   "url": "https://www.youtube.com/watch?v=dtgSfd9oc1U",
+   "title": "엉뚱한 법을? 민폐에 결국…\"AI 비서 전화 안 받을래\" / JTBC 뉴스룸",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "AI 비서로 약국·병원에 전화하는 사례가 늘며 본인 확인 어려움과 오류로 민폐 논란이 인다",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "5db30912c9",
+   "url": "https://www.yna.co.kr/view/AKR20261221149700002",
+   "title": "생산자물가 4개월 만에 하락…한은 \"물가 상승 압력 여전\"",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "지난달 생산자물가가 4개월 만에 하락했지만 한은은 물가 상승 압력이 여전하다고 봤다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "5ba3fc5b26",
+   "url": "https://www.yna.co.kr/view/AKR20261221046800002",
+   "title": "대출 거절된 취약계층에 복지서비스 안내…금융사 95곳 참여",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "내년부터 대출·채무조정을 거절당한 취약계층에게 금융사 95곳이 복지서비스를 안내한다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "91acb64b03",
+   "url": "https://www.youtube.com/watch?v=hjzv3h-kFMM",
+   "title": "이 대통령 지지율 29.3%...첫 20%대 진입 [리얼미터] / YTN",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "이 대통령 국정 수행 지지율이 29.3%로 처음 20%대를 기록했다",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "f9734df0ab",
+   "url": "https://www.yna.co.kr/view/AKR20261221106000002",
+   "title": "상호금융 구조개편 본격 추진…부실조합 관리도 강화",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "금융당국이 수익성·건전성이 나빠진 상호금융권 구조개편과 부실조합 관리 강화에 나선다",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "00a0b2f80e",
+   "url": "https://news.jtbc.co.kr/article/NB12334078",
+   "title": "회삿돈으로 해외 '황제사택'에 슈퍼카까지…국세청, 2조8000억 원 역외탈세 혐의 조사",
+   "source": "jtbc",
+   "kind": "news",
+   "topics": [
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "국세청이 회삿돈으로 해외 호화주택·슈퍼카를 산 2조8천억원 역외탈세 혐의를 조사한다",
+   "groups": [
+    "work",
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "9d8d90b1cb",
+   "url": "https://news.jtbc.co.kr/article/NB12334147",
+   "title": "'철근 누락' GTX 삼성역 기둥 80개 보강…내년 무정차 통과 추진",
+   "source": "jtbc",
+   "kind": "news",
+   "topics": [
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "철근이 누락된 GTX 삼성역 기둥 80개를 보강하고 내년에는 무정차 통과를 추진한다",
+   "groups": [
+    "me"
+   ]
+  }
+ ],
+ "metrics": {
+  "collected": 14346,
+  "aiInput": 119,
+  "selected": 20,
+  "tokensIn": null,
+  "tokensOut": null
+ }
+}
