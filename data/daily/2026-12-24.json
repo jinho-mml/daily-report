@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-24",
+ "mode": "ai",
+ "items": [
+  {
+   "id": "ec1f18aee2",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34622",
+   "title": "'좋은 회사 둘'의 결합, 왜 '두 배'가 되지 못했나…신한라이프 합병 5년의 냉정한 성적표",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "신한생명·오렌지라이프 합병 5년, 신한라이프 성적표 기대에 못 미쳐",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "41465a4804",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111085",
+   "title": "삼성생명, 생산적금융 펀드 300억 출자 본격화",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "삼성생명, 삼성벤처투자 운용 생산적금융 펀드에 300억원 출자 본격화",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "17e9b401fd",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34633",
+   "title": "DB손보, 8150억원 규모 자사주 전량 소각…주주환원율 50% 목표에 속도",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "DB손해보험, 8150억원 규모 자사주 전량 소각…주주환원율 50% 목표",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "37da08ae18",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111069",
+   "title": "주인·간판 바뀌는 보험사들…내년 ‘새판짜기’",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년 금융그룹 중심으로 보험사 인수·합병과 계열 재편 본격화 전망",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "a8525daff7",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34616",
+   "title": "[단독] 최종 3차 FAQ에서 4년 분급 공통비 지급 달라졌다…보험사·GA 한도 달리 규정",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "판매수수료 4년 분급 3차 FAQ, 보험사·GA 공통비 지급 한도 달리 규정",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "d59a4374ed",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94621",
+   "title": "2027년 실손보험료 9.2% 오른다… 올해보다 1.4%p 높아",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년 1~4세대 실손보험료 평균 9.2% 인상, 올해 7.8%보다 인상 폭 확대",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "6a8432a736",
+   "url": "https://www.yna.co.kr/view/AKR20261223121300001",
+   "title": "국힘 박성훈, '보험 불완전판매 방지' 법안 발의",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "insurance",
+   "summary": "박성훈 의원, 보험 불완전판매 방지·계약 사후관리 강화 법안 발의",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "461b02c421",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34646",
+   "title": "내년 1월 보험료 인상, 담보별 차등 커진다…치료비·간병·수술비 요율 인상 폭 클 듯",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년 1월 보험료 인상 담보별 차등, 치료비·간병·수술비 요율 인상 폭 클 듯",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "03fedafc8e",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34640",
+   "title": "2차 '공공기관' 지방이전 174개 기관 확정… 금감원 서울 잔류·서울보증보험 부산·농업정책보험금융원 전북행",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "2차 공공기관 이전, 금감원 서울 잔류·서울보증보험 부산·농업정책보험금융원 전북행",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "fb8a47350a",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34632",
+   "title": "내년 장기요양보험료율 5.78% 인상…세대당 월평균 보험료 2만원 넘어선다",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년 장기요양보험료율 5.78% 인상, 세대당 월평균 보험료 2만원 넘어",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "e4201783db",
+   "url": "https://www.etnews.com/20261222000105",
+   "title": "보험사, 기본자본 규제 코앞…신종자본증권 1조1100억원 차환 '빨간불'",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "기본자본비율 규제 앞두고 보험사 신종자본증권 1조1100억원 차환에 빨간불",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "8d956bd7e1",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111098",
+   "title": "농작물보험 사각지대 해소…내년 ‘재해준보험’ 첫 도입",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "정부, 내년 농작물재해보험 사각지대 메우는 '재해준보험' 첫 도입",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "47174498dc",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226739",
+   "title": "[GA 보안 점검] ①금보원에 22억 냈는데…홈페이지 점검이 전부?",
+   "source": "kbanker",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "economy"
+   ],
+   "category": "insurance",
+   "summary": "GA 금융보안원 가입 늘었지만 22억원 내고도 점검은 홈페이지뿐이냐는 지적",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "58f486b9c1",
+   "url": "https://www.yna.co.kr/view/AKR20261223175200002",
+   "title": "하나금융 포용·생산적금융 강화…AI 전환 조직 재편",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "하나금융그룹, 포용·생산적금융 확대와 AI 전환 중심으로 조직 개편",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "d06cea0189",
+   "url": "https://www.yna.co.kr/view/AKR20261223157900002",
+   "title": "신한금융, 자본시장·AI 보안 강화…전담 조직 신설",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "신한금융지주, 자본시장 경쟁력·AI 시대 정보보호 강화 위해 전담 조직 신설",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "bf72287354",
+   "url": "https://www.etnews.com/20261223000326",
+   "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AI로 해킹 빨라지는데 한국은 보안 패치 기한·책임 명문화 시급",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "ec4effbe94",
+   "url": "https://www.etnews.com/20261223000493",
+   "title": "韓 AI 경쟁력 美·中 이어 3위…'AI 주권' 확보 과제",
+   "source": "etnews",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "한국 AI 국가 경쟁력 미국·중국 이어 세계 3위, 'AI 주권' 확보 과제",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "27c7ff720b",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94634",
+   "title": "무보, 두산에너빌리티 AI 팩토리 전환에 866억원 지원",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "무역보험공사, 두산에너빌리티 공장 AI 스마트팩토리 전환에 866억원 지원",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "1f9357c2a5",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226737",
+   "title": "[기고] AI 데이터센터 리스크 관리, 지역사회의 위험인식까지 넓혀야",
+   "source": "kbanker",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "AI 데이터센터 리스크 관리, 지역사회 위험인식까지 넓혀야 한다는 기고",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "218bc39e7a",
+   "url": "https://www.yna.co.kr/view/AKR20261223177051008",
+   "title": "피치, 한국 신용등급 'AA-' 유지…내년 성장률 3.7% 전망(종합)",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "피치, 한국 신용등급 'AA-' 유지하고 내년 성장률 3.7% 전망",
+   "groups": [
+    "work",
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "47bee10ddd",
+   "url": "https://www.yna.co.kr/view/AKR20261223172600001",
+   "title": "李대통령, '집값 띄우기·기획부동산' 불법행위 대응 상황 점검",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "이 대통령, 부동산 불법투기 대책회의 주재해 집값 띄우기·기획부동산 대응 점검",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "47bb752fb8",
+   "url": "https://www.youtube.com/watch?v=PfC5dNcbnsE",
+   "title": "공공기관 174곳 지방 이전...한국은행 세종행 확정 / YTN",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "공공기관 174곳 2차 지방 이전 확정, 한국은행 세종행·국책은행·금감원 수도권 잔류",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "f4aa939826",
+   "url": "https://www.youtube.com/watch?v=2mbt2sPeOf0",
+   "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역 전쟁 촉발할 것\" / YTN",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "트럼프, 의회 통과한 대중 반도체 수출 통제법이 대규모 무역전쟁 촉발 경고",
+   "groups": [
+    "me"
+   ]
+  }
+ ],
+ "metrics": {
+  "collected": 21688,
+  "aiInput": 120,
+  "selected": 23,
+  "tokensIn": null,
+  "tokensOut": null
+ }
+}
