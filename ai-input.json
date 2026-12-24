@@ -1,0 +1,1961 @@
+{
+ "inputId": "f39a76c4c9",
+ "date": "2026-12-24",
+ "since": "2026-12-22T21:44:22.114Z",
+ "categories": [
+  {
+   "id": "insurance",
+   "name": "보험업계",
+   "guide": "보험사·보험상품·보험제도·인슈테크"
+  },
+  {
+   "id": "ai",
+   "name": "AI",
+   "guide": "AI 기술·산업·정책"
+  },
+  {
+   "id": "econsoc",
+   "name": "국내외 경제/사회 등",
+   "guide": "경제·금융·사회, 국내 매체가 보도한 해외 소식"
+  },
+  {
+   "id": "hot",
+   "name": "핫이슈",
+   "guide": "보험·AI가 아니면서 3곳 이상 매체가 함께 다룬 이슈"
+  },
+  {
+   "id": "etc",
+   "name": "기타",
+   "guide": "위에 들지 않는 자료"
+  }
+ ],
+ "limits": {
+  "me": {
+   "target": 25,
+   "targetMin": 10,
+   "youtubeMax": 2,
+   "includes": [
+    "work",
+    "family"
+   ],
+   "categoryRules": {
+    "insurance": {
+     "guide": "빠짐없이 충실히 찾아 넣는다. 생명보험사 소식을 먼저 둔다. 사회공헌·협약 같은 홍보성 소식은 회사와 관계없이 넣지 않는다. 퇴직연금 소식은 넣지 않는다."
+    },
+    "ai": {
+     "guide": "빠짐없이 충실히 찾아 넣는다. 보험사의 AI 도입 기사를 맨 먼저 두고, 생명보험 > 손해보험 순으로 한다."
+    },
+    "econsoc": {
+     "max": 3,
+     "guide": "대화에 필요한 아주 중요한 것만. 없으면 비운다."
+    },
+    "hot": {
+     "max": 2,
+     "guide": "사회적으로 크게 화제인 것만. 없으면 비운다."
+    }
+   }
+  },
+  "work": {
+   "target": 10,
+   "targetMin": 6,
+   "categoryRules": {
+    "insurance": {
+     "max": 6,
+     "guide": "나 그룹과 같은 기준으로 가장 중요한 순서부터. 생명보험사 소식을 먼저 둔다. 사회공헌·협약 같은 홍보성 소식과 퇴직연금 소식은 넣지 않는다."
+    },
+    "ai": {
+     "max": 3,
+     "guide": "나 그룹과 같은 기준으로 가장 중요한 순서부터. 보험사의 AI 도입 기사를 맨 먼저 둔다(생명보험 > 손해보험)."
+    },
+    "econsoc": {
+     "max": 1,
+     "guide": "대화에 필요한 아주 중요한 것만. 없으면 비운다."
+    },
+    "hot": {
+     "max": 1,
+     "guide": "사회적으로 크게 화제인 것만. 없으면 비운다."
+    }
+   }
+  },
+  "family": {
+   "target": 5,
+   "targetMin": 3,
+   "youtubeMax": 1,
+   "categoryRules": {
+    "econsoc": {
+     "guide": "가정과 생활에 영향이 큰 경제·사회 소식만. 여러 매체가 함께 다룬 큰 소식을 먼저. 보험·AI 업계 소식, 연예·스포츠·개별 사건 사고는 넣지 않는다."
+    },
+    "hot": {
+     "max": 1,
+     "guide": "사회적으로 크게 화제인 소식만. 없으면 비운다. 경제/사회 뒤에 이어 붙이며 카테고리 표시는 하지 않는다."
+    }
+   },
+   "onlyCategories": [
+    "econsoc",
+    "hot"
+   ]
+  }
+ },
+ "summary": {
+  "me": {
+   "collected": 10357,
+   "fresh": 1745,
+   "excluded": 307,
+   "duplicates": 11,
+   "aiInput": 80,
+   "withKeyword": 60,
+   "perBucket": {
+    "ai": 30,
+    "other": 15,
+    "insurance": 35
+   },
+   "perSource": {
+    "msit": 10,
+    "bok": 1,
+    "fsc": 2,
+    "fins": 9,
+    "insjournal": 10,
+    "insnews": 5,
+    "insweek": 4,
+    "yt-ytn": 3,
+    "yt-mbc": 1,
+    "yt-sbs": 3,
+    "yt-yonhaptv": 6,
+    "yonhap": 3,
+    "hankyung": 4,
+    "etnews": 3,
+    "yt-kbs": 5,
+    "kbanker": 3,
+    "yt-jtbc": 5,
+    "zdnet": 3
+   }
+  },
+  "work": {
+   "collected": 2240,
+   "fresh": 348,
+   "excluded": 17,
+   "duplicates": 11,
+   "aiInput": 80,
+   "withKeyword": 58,
+   "perBucket": {
+    "ai": 30,
+    "other": 15,
+    "insurance": 35
+   },
+   "perSource": {
+    "msit": 10,
+    "bok": 1,
+    "fsc": 2,
+    "fins": 9,
+    "insjournal": 11,
+    "insnews": 5,
+    "insweek": 4,
+    "hankyung": 10,
+    "etnews": 8,
+    "kbanker": 3,
+    "yonhap": 10,
+    "zdnet": 6,
+    "jtbc": 1
+   }
+  },
+  "family": {
+   "collected": 9091,
+   "fresh": 1575,
+   "excluded": 294,
+   "duplicates": 6,
+   "aiInput": 30,
+   "withKeyword": 18,
+   "perSource": {
+    "yt-sbs": 6,
+    "yt-ytn": 7,
+    "yonhap": 2,
+    "yt-mbc": 1,
+    "yt-yonhaptv": 5,
+    "yt-kbs": 5,
+    "hankyung": 1,
+    "yt-jtbc": 3
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "36864e7c2a",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188144",
+   "title": "국산 AI 반도체와 피지컬 AI로 국민의 생명을 구한다",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.573062638888889,
+   "bucket": "ai"
+  },
+  {
+   "id": "eeae5d827e",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188147",
+   "title": "AI 기반으로 연구 전주기를 지원하는 과학 AI-Lab 첫 선 보인다",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5730626388888886,
+   "bucket": "ai"
+  },
+  {
+   "id": "7f76031d1c",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188145",
+   "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5730626388888886,
+   "bucket": "ai"
+  },
+  {
+   "id": "d05dcaf001",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188140",
+   "title": "과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5730626388888886,
+   "bucket": "ai"
+  },
+  {
+   "id": "40d488ddfa",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188137",
+   "title": "인공지능 대전환기, 생존의 길 정부와 학계가 함께 모색",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5730626388888886,
+   "bucket": "ai"
+  },
+  {
+   "id": "b845d2920c",
+   "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690",
+   "title": "「금융안정보고서」(2026년 12월)",
+   "lead": "□ 한국은행은 한국은행법 제96조 제1항에 의거 「금융안정보고서」(2026년 12월)를 작성하였음. ※ 자세한 내용은 아래 링크를 참고하시기 바",
+   "source": "bok",
+   "kind": "news",
+   "publishedAt": "2026-12-23T02:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.7258404166666667,
+   "bucket": "other"
+  },
+  {
+   "id": "9657675db5",
+   "url": "https://www.fsc.go.kr/no010101/88459",
+   "title": "부실징후기업의 신속하고 효율적인 정상화를 지원하는 워크아웃 제도가 공백기간 없이 운영됩니다.",
+   "lead": "",
+   "source": "fsc",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5730626388888889,
+   "bucket": "insurance"
+  },
+  {
+   "id": "826d9d7297",
+   "url": "https://www.fsc.go.kr/no010101/88458",
+   "title": "“세계적 수준의 자금세탁방지 체계를 구축하고, 민생침해범죄에 대한 대응 역량을 강화해 나가겠습니다“",
+   "lead": "",
+   "source": "fsc",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5730626388888889,
+   "bucket": "insurance"
+  },
+  {
+   "id": "fa5dee9863",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188150",
+   "title": "국립과천과학관, 국가 연구성과 담은 ‘NST-출연(연) 로봇연구실’ 개관",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5730626388888889,
+   "bucket": "ai"
+  },
+  {
+   "id": "456b26fb5c",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188148",
+   "title": "민간 첨단기술을 미래국방의 핵심전력으로! 과기정통부, 국방부, 방사청이 힘을 모은다.",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5730626388888889,
+   "bucket": "ai"
+  },
+  {
+   "id": "dcb99ddbf4",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188146",
+   "title": "과기정통부, 2025 정보보호산업 실태조사 결과 발표",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5730626388888889,
+   "bucket": "ai"
+  },
+  {
+   "id": "872b9acb52",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188143",
+   "title": "제13차 원자력진흥위원회, ‘제3차 고준위 방사성폐기물 관리 기본계획’ 심의‧의결",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5730626388888889,
+   "bucket": "ai"
+  },
+  {
+   "id": "b8a5441892",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188136",
+   "title": "『2026 과학 영재 교육 축제』 개최",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-22T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5730626388888889,
+   "bucket": "ai"
+  },
+  {
+   "id": "3efc2896fd",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111081",
+   "title": "DB손보, 수출 중소기업 해외 기술분쟁 소송보험 지원",
+   "lead": "DB손해보험은 대한무역투자진흥공사(KOTRA·코트라)와 협력해 해외 특허·상표권을 보유한 수출 중소기업 5개사를 대상으로 기술분쟁 소송보험 보험",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-23T10:35:15.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 10.84511125,
+   "outlets": 3,
+   "prio": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "4108f4ddfd",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34621",
+   "title": "보험료 0원·최대 3천만원 보장… DB손보·코트라, 수출 中企 해외 기술분쟁 막는다",
+   "lead": "DB손해보험(대표 정종표)은 대한무역투자진흥공사(KOTRA·코트라)와 협력해 해외 진출 중소기업 5개사를 대상으로 '중소기업 기술분쟁 소송보험'",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T09:00:42.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 10.823224675925927,
+   "prio": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "e0e0fd0819",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111094",
+   "title": "신한라이프 베트남법인, 내년 경영계획 확정…조직 정비",
+   "lead": "신한라이프 베트남법인이 내년도 경영계획을 확정하고 경영진 정비와 내부통제 체계 개선에 나섰다.23일 보험업계에 따르면 신한라이프는 지난 21일 ",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-23T16:14:45.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.923699212962964,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "41465a4804",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111085",
+   "title": "삼성생명, 생산적금융 펀드 300억 출자 본격화",
+   "lead": "삼성생명이 삼성벤처투자가 운용하는 생산적금융 펀드에 대한 출자를 본격화했다. 지난 9월 이사회에서 출자를 결정한 이후 약 3개월 만이다.23일 ",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-23T12:22:28.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.869929922839507,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "17e9b401fd",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34633",
+   "title": "DB손보, 8150억원 규모 자사주 전량 소각…주주환원율 50% 목표에 속도",
+   "lead": "DB손해보험이 8150억원 규모의 보유 자사주를 전량 소각한다. 지난 8월 중장기 주주환원율 목표를 상향한 데 이어 대규모 자사주 소각을 결정하",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T10:22:28.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.842152145061728,
+   "prio": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "52249d5116",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94604",
+   "title": "DB손보, KOTRA와 수출 중소기업 기술분쟁 대응 지원한다",
+   "lead": "DB손해보험이 대한무역투자진흥공사(KOTRA)와 협력해 해외 진출 중소기업의 지식재산권 분쟁 대응을 지원한다.DB손해보험은 KOTRA와 함께 해",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T09:01:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.82329412037037,
+   "outlets": 2,
+   "prio": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "ec1f18aee2",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34622",
+   "title": "'좋은 회사 둘'의 결합, 왜 '두 배'가 되지 못했나…신한라이프 합병 5년의 냉정한 성적표",
+   "lead": "2021년 7월 신한생명과 오렌지라이프가 합병해 신한라이프가 출범했을 때, 금융권의 기대는 컸다. 탄탄한 은행계 기반과 TM 채널에 강점이 있던",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:55:31.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.822024830246914,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "1a17c347a6",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73493",
+   "title": "한화생명, 군 장병 금융·경제교육 나선다",
+   "lead": "[보험신보 오윤환 기자] 한화생명은 국군 장병의 금융범죄 피해를 예방하고 건전한 자산형성을 지원하기 위해 국방홍보원, 이브로드캐스팅과 업무협약을",
+   "source": "insweek",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:36:53.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.817711558641975,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "3dde508e4b",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34612",
+   "title": "“내 나라, 내 월급은 내가 지킨다”...한화생명, 군 장병 금융교육 나서",
+   "lead": "한화생명이 '내 나라, 내 월급은 내가 지킨다'는 슬로건을 내걸고 군 복무 기간 청년들의 금융범죄 피해를 예방하고 건전한 자산 형성을 돕기 위해",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:25:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.814960787037037,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "47bb752fb8",
+   "url": "https://www.youtube.com/watch?v=PfC5dNcbnsE",
+   "title": "공공기관 174곳 지방 이전...한국은행 세종행 확정 / YTN",
+   "lead": "한국은행 세종행 확정…농협중앙회는 전북으로 이전 3대 국책은행·금융감독원, 수도권 잔류 결정 \"기존 이전 기관·산업과의 연계성 고려해 결정\" \"",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T07:42:38.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 8.805153688271606,
+   "outlets": 4,
+   "bucket": "other"
+  },
+  {
+   "id": "854523d43e",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111074",
+   "title": "DB손보, 8150억 자사주 소각…이사회 독립성도 강화",
+   "lead": "DB손해보험이 8150억원 규모의 자기주식 소각과 이사회 지배구조 개편을 동시에 추진한다.발행주식 총수의 7%가 넘는 자기주식을 소각해 주주환원",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-23T07:34:33.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.803282546296296,
+   "prio": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "905a2b6df6",
+   "url": "https://www.youtube.com/watch?v=mvhmey1kzfs",
+   "title": "공공기관 174곳 지방 이전‥한국은행 세종행 (2026.12.23/12MBC뉴스)",
+   "lead": "정부가 수도권 공공기관 174곳을 지방으로 옮기는 2차 이전 계획을 발표했습니다. 발표 전부터 거세게 반발해온 한국은행은 결국 세종행이 결정됐는",
+   "source": "yt-mbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T03:14:07.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 8.742997052469136,
+   "outlets": 5,
+   "bucket": "other"
+  },
+  {
+   "id": "e57792a8c4",
+   "url": "https://www.youtube.com/watch?v=l--W4kAwuxk",
+   "title": "한국은행, 세종으로 간다..공공기관 174개 지방 이전 / SBS 12시뉴스",
+   "lead": "〈앵커〉 정부가 오늘(23일) 제2차 공공기관 지방 이전 계획을 발표했습니다. 한국은행과 농협 중앙회, 코트라 등 174개 공공기관이 서울을 떠",
+   "source": "yt-sbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T03:08:46.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 8.74175862654321,
+   "outlets": 5,
+   "bucket": "other"
+  },
+  {
+   "id": "c116fb2436",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111096",
+   "title": "실손보험료 1·2세대 부담 커진다(종합)",
+   "lead": "내년 실손의료보험 보험료 인상의 무게중심이 3·4세대에서 1·2세대로 이동한다.올해 두 자릿수 인상률을 기록했던 3·4세대 실손보험은 내년 인상",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-23T16:45:28.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 6.930809552469135,
+   "bucket": "insurance"
+  },
+  {
+   "id": "8e0d843083",
+   "url": "https://www.youtube.com/watch?v=4Yi8ZipMRb4",
+   "title": "헌재 재판소원 첫 인용...\"대법 확정판결 취소\" / YTN",
+   "lead": "헌재, 녹십자 과징금 취소소송 관련 대법 판결 취소 \"대법, 상고심법 자의적 해석\"…형사재판 무죄 언급 헌재 '참고인 영장사본 미교부' 재판소원",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T16:12:21.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 6.923143657407407,
+   "outlets": 4,
+   "bucket": "other"
+  },
+  {
+   "id": "b9b59d9848",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73507",
+   "title": "2027년 실손의보 보험료 평균 9.2% 인상",
+   "lead": "[보험신보 박동우 기자] 생명·손해보험협회는 2027년도 실손의료보험 보험료 인상률이 평균 9.2% 수준으로 산출됐다고 23일 밝혔다.이는 올해",
+   "source": "insweek",
+   "kind": "news",
+   "publishedAt": "2026-12-23T14:37:54.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 6.901280231481482,
+   "outlets": 2,
+   "bucket": "insurance"
+  },
+  {
+   "id": "d59a4374ed",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94621",
+   "title": "2027년 실손보험료 9.2% 오른다… 올해보다 1.4%p 높아",
+   "lead": "내년 1~4세대 실손의료보험료가 평균 9.2% 오른다. 올해 평균 인상률인 7.8%보다 인상 폭이 확대된 가운데, 1세대는 평균 8%대, 2~4",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T14:37:29.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 6.901183780864198,
+   "outlets": 2,
+   "bucket": "insurance"
+  },
+  {
+   "id": "cb69e3b929",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111090",
+   "title": "내년 실손보험료 평균 9.2% 인상…2~4세대 9%대",
+   "lead": "내년 실손의료보험 보험료가 평균 9.2% 인상된다. 1세대 실손보험은 8%대, 2~4세대 실손보험은 9%대의 인상률이 적용될 예정이다.생명보험협",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-23T14:20:52.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 6.897337330246914,
+   "outlets": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "ac4043687f",
+   "url": "https://www.youtube.com/watch?v=i1zdQeF2umA",
+   "title": "내년 실손보험료 평균 9.2% 인상 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "내년 실손의료보험료가 평균 9.2% 인상됩니다. 손해보험협회는 오늘(23일) 설명자료를 통해 내년도 실손의료보험 평균 인상률이 약 9.2% 수준",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T14:06:34.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 6.894027145061728,
+   "bucket": "insurance"
+  },
+  {
+   "id": "218bc39e7a",
+   "url": "https://www.yna.co.kr/view/AKR20261223177051008",
+   "title": "피치, 한국 신용등급 'AA-' 유지…내년 성장률 3.7% 전망(종합)",
+   "lead": "(서울=연합뉴스) 정회인 이미령 기자 = 국제 신용평가사 피치(Fitch)는 23일 한국의 국가신용등급(장기 외화표시 발행자등급·IDR)을 'A",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T11:52:48.000Z",
+   "groups": [
+    "me",
+    "work",
+    "family"
+   ],
+   "score": 6.863062638888889,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "a8525daff7",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34616",
+   "title": "[단독] 최종 3차 FAQ에서 4년 분급 공통비 지급 달라졌다…보험사·GA 한도 달리 규정",
+   "lead": "보험 판매수수료 4년 분급을 앞두고 3차 FAQ의 공통비(간접적인 지원경비) 산정 기준을 놓고 현장 해석이 엇갈리고 있다. 보험사와 법인보험대리",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:23:40.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 6.814652145061729,
+   "bucket": "insurance"
+  },
+  {
+   "id": "aed3ba376e",
+   "url": "https://www.youtube.com/watch?v=IkHTR8VW6T8",
+   "title": "[경제읽기] 한국은행 세종으로…공공기관 174곳 지방 이전 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "[출연 : 김대호 글로벌이코노믹연구소장] 경제 현안을 보다 쉽게 풀어보는 '경제읽기' 시간입니다. 오늘도 다양한 경제 이슈들, 김대호 글로벌이코",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T04:06:15.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 6.7550649537037035,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "ef74758ba0",
+   "url": "https://www.youtube.com/watch?v=NKMKLgvDErk",
+   "title": "피치, 한국 신용등급 'AA-' 유지..전망 '안정적' / SBS 모닝와이드",
+   "lead": "국제 신용평가사 피치가 어제(23일) 우리나라의 국가신용등급을 'AA-'로, 등급 전망은 '안정적'으로 유지했습니다. 피치는 또 한국 경제가 A",
+   "source": "yt-sbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T21:24:49.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.9954739043209875,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "fff740f2c6",
+   "url": "https://www.youtube.com/watch?v=phx4R2t84Qg",
+   "title": "트럼프 \"반도체 수출 통제법, 무역전쟁 촉발할 것\" / SBS 모닝와이드",
+   "lead": "〈앵커〉 트럼프 미국 대통령이 의회를 통과한 대중 반도체 수출 통제법이 시행된다면, 큰 무역전쟁을 촉발할 거라며 부정적 입장을 드러냈습니다. 다",
+   "source": "yt-sbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T21:24:46.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.995462330246913,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "f4aa939826",
+   "url": "https://www.youtube.com/watch?v=2mbt2sPeOf0",
+   "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역 전쟁 촉발할 것\" / YTN",
+   "lead": "[앵커] 트럼프 미국 대통령이 대중국 반도체 수출 통제 강화법이 시행되면 대규모 무역 전쟁을 촉발할 수 있다며 강한 거부감을 드러냈습니다. 중국",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T21:08:05.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.991600447530864,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "dce49f663e",
+   "url": "https://www.youtube.com/watch?v=43MJJAFFDDE",
+   "title": "트럼프 \"대중 반도체 수출 통제법, 무역전쟁 촉발할 것\" / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "도널드 트럼프 미국 대통령이 대중 반도체 수출 통제 강화법 시행에 부정적 입장을 드러냈다고 월스트리트저널이 현지시간 23일 보도했습니다. 트럼프",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T15:43:19.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.916422978395062,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "461b02c421",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34646",
+   "title": "내년 1월 보험료 인상, 담보별 차등 커진다…치료비·간병·수술비 요율 인상 폭 클 듯",
+   "lead": "내년 1월 보험료 인상은 담보별로 차등화될 전망이다. 삼성화재·DB손해보험과 흥국생명·삼성생명 등은 비급여 통합치료비와 암·뇌·심 주요치료비, ",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T14:30:31.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.89957112654321,
+   "bucket": "insurance"
+  },
+  {
+   "id": "b7ced0ff74",
+   "url": "https://www.hankyung.com/article/202612239203i",
+   "title": "기름값 떨어져도 안잡히는 美물가…AI발 인플레 경고 늘어",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T14:20:18.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.897206157407408,
+   "bucket": "ai"
+  },
+  {
+   "id": "e0030c0ffe",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73503",
+   "title": "보험개발원, 신임 부원장에 임주혁 손해보험부문 부문장 선임",
+   "lead": "[보험신보 박동우 기자] 보험개발원은 임시총회를 개최해 임주혁 개발원 손해보험부문 부문장을 부원장으로 선임했다고 23일 밝혔다. 임기는 오는 2",
+   "source": "insweek",
+   "kind": "news",
+   "publishedAt": "2026-12-23T13:08:22.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.880554922839506,
+   "outlets": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "03fedafc8e",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34640",
+   "title": "2차 '공공기관' 지방이전 174개 기관 확정… 금감원 서울 잔류·서울보증보험 부산·농업정책보험금융원 전북행",
+   "lead": "정부가 23일 174개 기관의 지방 이전을 담은 제2차 공공기관 지방이전 계획을 발표하면서 보험·금융·공제 유관기관의 거취가 윤곽을 드러냈다. ",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T12:01:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.864960787037037,
+   "bucket": "insurance"
+  },
+  {
+   "id": "fbf18d9927",
+   "url": "https://www.hankyung.com/article/202612239110i",
+   "title": "피치, 한국 국가신용등급 'AA-' 유지…등급 전망 '안정적'",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T11:52:51.000Z",
+   "groups": [
+    "me",
+    "work",
+    "family"
+   ],
+   "score": 4.863074212962963,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "c1515585dc",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111083",
+   "title": "장기요양보험료 월 2만원 시대…세대당 1,100원 인상",
+   "lead": "내년도 장기요양보험료율이 소득 대비 0.9994%로 확정됐다.가입자 세대당 월평균 보험료는 올해보다 1,100원 오른 2만129원이 될 전망이다",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-23T10:59:12.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.850655231481482,
+   "bucket": "insurance"
+  },
+  {
+   "id": "781c3373df",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34636",
+   "title": "보험금 청구권 담보 잡혀도 ‘보험금 소송’ 가능…수령·담보권은 별개",
+   "lead": "대규모 건설공사나 민간투자사업에서 보험은 사업 위험을 보장하는 수단이며, 보험금 청구권은 자금 조달을 위한 담보로도 활용된다. 이 과정에서 보험",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T10:48:07.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.848089645061728,
+   "bucket": "insurance"
+  },
+  {
+   "id": "fb8a47350a",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34632",
+   "title": "내년 장기요양보험료율 5.78% 인상…세대당 월평균 보험료 2만원 넘어선다",
+   "lead": "내년부터 장기요양보험료율이 올해보다 5.78% 인상된다. 이에 따라 가입자 세대당 월평균 장기요양보험료는 1100원 오른 2만129원으로 2만원",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T10:18:06.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.841141342592593,
+   "bucket": "insurance"
+  },
+  {
+   "id": "de9f4bb19e",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73497",
+   "title": "악사손해보험, 보육 아동 지원 ‘크리스마스 온기 소원우체국’ 진행",
+   "lead": "[보험신보 박동우 기자] 악사손해보험은 다가오는 크리스마스를 맞아 사단법인 온기와 함께 보육원 아동 100명에 손편지와 크리스마스 선물을 전하는",
+   "source": "insweek",
+   "kind": "news",
+   "publishedAt": "2026-12-23T09:20:41.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.827850447530865,
+   "bucket": "insurance"
+  },
+  {
+   "id": "d43d806cb7",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34620",
+   "title": "손편지 100통에 선물까지…AXA손해보험, 보육원 아동 100명에 화답",
+   "lead": "AXA손해보험(이하 악사손보)이 다가오는 크리스마스를 맞아 사단법인 온기와 함께 보육원 아동 100명에게 손편지와 크리스마스 선물을 전하는 '크",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T09:01:11.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.823336558641976,
+   "bucket": "insurance"
+  },
+  {
+   "id": "dc3f811986",
+   "url": "https://www.hankyung.com/article/2026122387681",
+   "title": "60대 여성, 17년간 보험료 냈는데…'年 18만원 더' 날벼락",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:59:40.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.822985478395061,
+   "bucket": "insurance"
+  },
+  {
+   "id": "37da08ae18",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111069",
+   "title": "주인·간판 바뀌는 보험사들…내년 ‘새판짜기’",
+   "lead": "내년 금융그룹을 중심으로 보험사 인수·합병과 계열 재편이 본격화하면서 보험업계 판도에도 변화가 예상된다.업계에서는 외형 확대뿐 아니라 인수 이후",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-23T07:22:39.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.800527916666667,
+   "bucket": "insurance"
+  },
+  {
+   "id": "e4201783db",
+   "url": "https://www.etnews.com/20261222000105",
+   "title": "보험사, 기본자본 규제 코앞…신종자본증권 1조1100억원 차환 '빨간불'",
+   "lead": "보험업계에 기본자본비율 규제가 도입이 코앞으로 다가왔다. 자본건전성이 취약한 보험사는 기존에 보유하고 있던 채권(신종자본증권)의 상환과 신규 발",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T06:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.781395972222223,
+   "bucket": "insurance"
+  },
+  {
+   "id": "6f065e3510",
+   "url": "https://www.youtube.com/watch?v=Gs-LrKJVzgU",
+   "title": "[풀영상] 뉴스12 : “한국은행, 세종으로”…174개 공공기관 이전 – 2026년 12월 23일(수) / KBS",
+   "lead": "[2026년 12월 23일(수) 주요뉴스] · “한국은행, 세종으로”…174개 공공기관 이전 · 신촌에서 국회로…대학가 탄핵 규탄 ‘들불’ · ",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T04:05:28.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.75488362654321,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "95655e9486",
+   "url": "https://www.youtube.com/watch?v=1kpXdc8QnSs",
+   "title": "[풀영상] 2차 공공기관 지방이전 발표…“한국은행 세종 이전” / KBS 2026.12.23.",
+   "lead": "▶ 주요 내용 - \"공공기관 이전, 균형 성장 정책 핵심 동력\" - \"174개 기관 3만 5천 명 규모 지방이전 추진\" - \"2005년 1차 이",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T01:47:11.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.722873595679013,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "65c7bdaac5",
+   "url": "https://www.youtube.com/watch?v=D6ijMxBx0E4",
+   "title": "[글로벌K] 베트남, 인공지능(AI)이 고용시장 ‘다이아몬드형’으로 재편 / KBS 2026.12.23.",
+   "lead": "오랜 세월 베트남 기업들의 인력 구조는 신입 직원이 많고, 꼭대기에는 소수의 리더가 자리한 '피라미드' 형태를 유지해 왔는데요. 최근 AI가 업",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T01:05:36.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 4.713247824074074,
+   "bucket": "ai"
+  },
+  {
+   "id": "1db4f8cad1",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226741",
+   "title": "[GA 보안 점검] ②가입만 해도 가점…보안관제 이용은 네 곳뿐",
+   "lead": "금융당국의 독려로 법인보험대리점(GA)의 금융보안원 가입이 확대되고 있다. 그러나 최근 금보원 사원사의 해킹 사고가 발생하면서 보안 지원의 실효",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-24T06:05:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 3,
+   "bucket": "insurance"
+  },
+  {
+   "id": "47174498dc",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226739",
+   "title": "[GA 보안 점검] ①금보원에 22억 냈는데…홈페이지 점검이 전부?",
+   "lead": "금융당국의 독려로 법인보험대리점(GA)의 금융보안원 가입이 확대되고 있다. 그러나 최근 금보원 사원사의 해킹 사고가 발생하면서 보안 지원의 실효",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-24T06:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 3,
+   "bucket": "insurance"
+  },
+  {
+   "id": "1f9357c2a5",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226737",
+   "title": "[기고] AI 데이터센터 리스크 관리, 지역사회의 위험인식까지 넓혀야",
+   "lead": "지난달 18일 삼성화재가 개최한 ‘Global AIDC Forum 2026’에서 국제 시험인증기관 UL Solutions의 연사는 ‘리스크에 대",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-24T06:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 3,
+   "bucket": "ai"
+  },
+  {
+   "id": "da4e0831da",
+   "url": "https://www.youtube.com/watch?v=OQvPFSSZuPU",
+   "title": "미 PCE물가 3.8% 상승…내년 1월 금리 인상에 무게 / KBS 2026.12.24.",
+   "lead": "[앵커] 지난달 미국 물가 상승률이 시장 예상치를 웃돈 것으로 나타났습니다. 이런 결과 때문에 미국 연방준비제도가 내년 1월 기준금리를 한 차례",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T21:39:39.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 2.998907546296296,
+   "bucket": "other"
+  },
+  {
+   "id": "27c7ff720b",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94634",
+   "title": "무보, 두산에너빌리티 AI 팩토리 전환에 866억원 지원",
+   "lead": "한국무역보험공사가 두산에너빌리티의 경남 창원 가스터빈 공장을 인공지능(AI) 기반 스마트팩토리로 전환하는 데 6000만 유로 규모의 금융을 지원",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T21:30:05.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.996693040123457,
+   "bucket": "ai"
+  },
+  {
+   "id": "ece4960a6e",
+   "url": "https://www.youtube.com/watch?v=jUj4qyf7SLk",
+   "title": "조작기소 특검, 수사기록 'AI 요약' 기술 활용 검토 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "윤석열 정부 당시 검찰 수사를 겨냥한 조작기소 특검팀이 사건 기록을 전자화하기 위한 인공지능(AI) 문자인식 기술 활용을 검토하고 있습니다. 특",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T21:23:27.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.995157546296296,
+   "bucket": "ai"
+  },
+  {
+   "id": "6a8432a736",
+   "url": "https://www.yna.co.kr/view/AKR20261223121300001",
+   "title": "국힘 박성훈, '보험 불완전판매 방지' 법안 발의",
+   "lead": "(서울=연합뉴스) 이정현 기자 = 국민의힘 박성훈 의원은 24일 보험상품의 불완전판매를 방지하고, 보험계약 체결부터 사후관리까지 금융소비자의 권",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T21:00:10.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.989767885802469,
+   "bucket": "insurance"
+  },
+  {
+   "id": "bf72287354",
+   "url": "https://www.etnews.com/20261223000326",
+   "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
+   "lead": "미국과 대만이 공공부문을 중심으로 보안 취약점 위험도별 조치 기한을 명문화했다. 일본·영국은 민간기업의 보안 수준을 평가하는 과정에서 패치 기한",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T20:01:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.976071898148148,
+   "bucket": "ai"
+  },
+  {
+   "id": "8d956bd7e1",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111098",
+   "title": "농작물보험 사각지대 해소…내년 ‘재해준보험’ 첫 도입",
+   "lead": "정부가 통계 부족 등으로 기존 농작물재해보험에 편입되지 못했던 작물의 피해를 보전하기 위해 내년부터 농작물재해준보험을 도입한다.기존 농작물재해보",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-23T19:52:39.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.9741390277777775,
+   "outlets": 2,
+   "bucket": "insurance"
+  },
+  {
+   "id": "3e127c9fac",
+   "url": "https://www.youtube.com/watch?v=fOBz54d6XoY",
+   "title": "미군 공격한 이란 드론 뜯어보니…뜻밖에 발견된 엔비디아 AI 칩 [뉴스쏙] / 연합뉴스TV(YonhapnewsTV)",
+   "lead": "중동에서 미군 기지를 공격한 이란산 드론에서 미국 엔비디아의 인공지능(AI) 칩이 발견됐다고 뉴욕타임스(NYT)가 보도했습니다. 미국은 1995",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T18:48:00.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.95917375,
+   "bucket": "ai"
+  },
+  {
+   "id": "f1c4067a76",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94626",
+   "title": "카카오페이손보, 임직원 유기동물 돌봄 봉사… “받은 사랑 나눔으로”",
+   "lead": "카카오페이손해보험이 연말을 맞아 경기도 여주시 반려마루에서 임직원 20여 명과 함께 유기동물 돌봄 봉사활동을 진행했다고 23일 밝혔다.이번 봉사",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T18:34:04.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.9559484413580246,
+   "bucket": "insurance"
+  },
+  {
+   "id": "f306e6d5ac",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94632",
+   "title": "예금보험공사 부서장 일동, 세종 이전 결정 철회 촉구",
+   "lead": "예금보험공사(이하 예보) 부서장들이 정부의 세종 이전 결정에 반대하는 공동성명을 발표했다. 금융시장과의 물리적 접근성이 떨어지면 금융위기 대응 ",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T18:26:09.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.9541158796296294,
+   "bucket": "insurance"
+  },
+  {
+   "id": "7430996806",
+   "url": "https://www.hankyung.com/article/202612239223i",
+   "title": "AI와 소비로 질주한 美 경제…3년 만에 최고의 분기 '4.3% 성장'",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T14:46:17.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.9032208179012344,
+   "bucket": "ai"
+  },
+  {
+   "id": "d9a9a836ab",
+   "url": "https://www.youtube.com/watch?v=1r8zZlhVme4",
+   "title": "미국 기업의 AI 칩이 미군을 겨눈 드론에?…대이란 반도체 금수 조치의 허점 [이슈ZIP] / 연합뉴스TV(YonhapnewsTV)",
+   "lead": "미군 기지를 공격한 이란산 드론에서 미국 엔비디아의 AI 칩이 발견됐습니다. 30년 넘게 이어진 미국의 대이란 반도체 금수 조치에도 미국 기업의",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T12:30:26.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.871774058641975,
+   "bucket": "ai"
+  },
+  {
+   "id": "c84b271de5",
+   "url": "https://www.youtube.com/watch?v=dkV_3nuBoos",
+   "title": "[단독｜풀버전] 조작기소 특검, 수사기록 200만쪽 '민간 AI업체' 넘긴다 / JTBC 뉴스룸",
+   "lead": "막 출범한 조작기소 특검이 민간 AI업체를 통해 수사자료를 분석하려는 것으로 확인됐습니다. 검찰 단계에서 수사했던 기록들을 비롯해 약 200만 ",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T12:22:49.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.8700109413580246,
+   "bucket": "ai"
+  },
+  {
+   "id": "1c1b29ecfe",
+   "url": "https://www.youtube.com/watch?v=ngqq3eRPJLs",
+   "title": "'대통령 정보까지' 국가기밀 수두룩…'민간 AI' 굳이 왜? / JTBC 뉴스룸",
+   "lead": "이 사안을 취재한 법조팀 연지환 기자가 나와 있습니다. 조작기소 특검이 민간 AI 업체에 수사기록을 맡기려는 이유가 뭡니까? ▶ 기사 전문 ht",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T11:34:38.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.8588573919753086,
+   "bucket": "ai"
+  },
+  {
+   "id": "6973596f33",
+   "url": "https://www.youtube.com/watch?v=R2KtXgcLAXs",
+   "title": "[단독] 특검이 수사기록 맡기려는 'AI 업체' 기자가 찾아가봤다 / JTBC 뉴스룸",
+   "lead": "특검이 수사기록을 맡기려는 민간 AI 업체가 어떤 곳인지 저희가 찾아가 봤습니다. 구글의 '제미나이'를 쓰는 AI 법률 분석 업체였습니다. 그런",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T11:31:30.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.8581320833333335,
+   "bucket": "ai"
+  },
+  {
+   "id": "ec4effbe94",
+   "url": "https://www.etnews.com/20261223000493",
+   "title": "韓 AI 경쟁력 美·中 이어 3위…'AI 주권' 확보 과제",
+   "lead": "한국이 인공지능(AI) 국가 경쟁력 평가에서 미국과 중국에 이어 세계 3위에 올랐다. AI 특허와 생성형 AI 활용 속도, 독자 모델 개발 등에",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T11:28:45.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.8574955092592593,
+   "bucket": "ai"
+  },
+  {
+   "id": "58f486b9c1",
+   "url": "https://www.yna.co.kr/view/AKR20261223175200002",
+   "title": "하나금융 포용·생산적금융 강화…AI 전환 조직 재편",
+   "lead": "(서울=연합뉴스) 채새롬 기자 = 하나금융그룹이 포용금융과 생산적 금융 확대, 인공지능(AI) 전환에 중점을 둔 조직개편을 단행했다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T10:56:05.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.8499337808641974,
+   "bucket": "ai"
+  },
+  {
+   "id": "dff79d0345",
+   "url": "https://www.youtube.com/watch?v=KohpZy2IhGg",
+   "title": "[다시보기] 뉴스룸｜'탄핵 규탄' 국회로…24개 대학서 모인다 /세종행 한은 \"전면전\" /[단독] 200만쪽 수사기록 '민간AI' 분석 계획(26.12.23) / JTBC News",
+   "lead": "0:00 [뉴스룸 오프닝] '탄핵 규탄' 곧 국회로 / 2차 '지방 이전' 발표 / '수사기록' AI분석 계획 0:48 대학생들 신촌 집결 \"국",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T10:48:28.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.848170663580247,
+   "bucket": "ai"
+  },
+  {
+   "id": "5d4ef7eade",
+   "url": "https://zdnet.co.kr/view/?no=20261223194450",
+   "title": "KAIST, AI 시대 평가위한 커리큘럼 개편 착수",
+   "lead": "[지디넷코리아]KAIST가 인공지능(AI) 시대에 맞는 커러큘럼 개편에 나섰다. 유연한 '렌즈형 사고'도 강조됐다.KAIST는 제1회 KAIST",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-23T10:44:50.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.847329614197531,
+   "bucket": "ai"
+  },
+  {
+   "id": "371bb21d7c",
+   "url": "https://www.youtube.com/watch?v=Yig12UKl0-k",
+   "title": "[뉴스룸 오프닝] '탄핵 규탄' 곧 국회로 / 2차 '지방 이전' 발표 / '수사기록' AI분석 계획 / JTBC 뉴스룸",
+   "lead": "시청자 여러분, 반갑습니다. JTBC 뉴스룸을 시작합니다. 1. '탄핵 규탄' 곧 국회로 민주당 등 여권의 탄핵 소추를 비판하는 대학생들이 잠시",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T10:24:36.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.8426459722222224,
+   "bucket": "ai"
+  },
+  {
+   "id": "95275aaa41",
+   "url": "https://www.youtube.com/watch?v=iGG-eTWH8l4",
+   "title": "[이슈] '딸' 만들고 시키지 않은 '해킹'까지 AI, 인간의 통제 벗어나나?/2026년 12월 23일(수)/KBS",
+   "lead": "인공지능, AI 기술의 발전 속도가 빨라지면서 AI가 인간의 통제를 벗어날 수 있다는 우려도 커지고 있습니다. 사람이 지시하지 않았는데도 해킹을",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T09:39:03.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.8321019907407408,
+   "bucket": "ai"
+  },
+  {
+   "id": "fa5accbd48",
+   "url": "https://zdnet.co.kr/view/?no=20261223183120",
+   "title": "장애인용 TV 대신 유료방송·AI 이용권 바우처 나눈다",
+   "lead": "[지디넷코리아]시청각장애인에게 동일한 규격의 TV를 보급하던 정부 지원사업이 이용자가 원하는 TV나 유료방송, AI 서비스 이용권 등을 직접 선",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-23T09:31:20.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.830315725308642,
+   "bucket": "ai"
+  },
+  {
+   "id": "e1ca9fbf98",
+   "url": "https://zdnet.co.kr/view/?no=20261223102155",
+   "title": "[써보고서] 스마트폰 있는데 굳이…AI 녹음기 '플라우드 노트 프로' 써보니",
+   "lead": "[지디넷코리아]스마트폰 하나면 녹음부터 텍스트 변환까지 해결되는 시대다. 하지만 찰나의 발언을 놓치면 안 되는 취재 현장이나 잦은 회의에서는 단",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-23T09:24:51.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.828814953703704,
+   "bucket": "ai"
+  },
+  {
+   "id": "e893ac4218",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34653",
+   "title": "보험저널 뉴스레터 [2026년 12월 23일]",
+   "lead": "'카톡'으로 받아보려면 아래↓링크로 무료 회원 가입https://www.insjournal.co.kr/member/index.html 오늘자 전",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-23T18:22:34.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.9532798302469137,
+   "bucket": "insurance"
+  },
+  {
+   "id": "1829bca9df",
+   "url": "https://www.hankyung.com/article/2026122391831",
+   "title": "농협금융 차기 회장에 이세훈 금감원 부원장",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T16:21:24.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.9252319907407407,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "c90ee73740",
+   "url": "https://www.hankyung.com/article/2026122391791",
+   "title": "공정위, 쿠팡 '조사방해' 제재 착수",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T15:42:19.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.916184922839506,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "6d16370d66",
+   "url": "https://www.hankyung.com/article/2026122390927",
+   "title": "[속보] 피치, 韓 신용등급 'AA-' 유지…내년 금리 3.75% 전망",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T11:16:38.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8546841512345678,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "59ed38d005",
+   "url": "https://www.hankyung.com/article/2026122390341",
+   "title": "IPTV '점유율 3분의 1' 제한 규제 폐지",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T10:25:12.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.842778287037037,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "554be44845",
+   "url": "https://zdnet.co.kr/view/?no=20261223182503",
+   "title": "IPTV·케이블TV 점유율 3분의1 규제 사라진다",
+   "lead": "[지디넷코리아]정부가 IPTV와 케이블TV에 각각 적용하는 유료방송 시장점유율 3분의 1 제한 규제를 폐지한다. 유료방송 요금 승인제도 신고제로",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-23T09:25:03.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8288546759259257,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "06ac1bc2b9",
+   "url": "https://zdnet.co.kr/view/?no=20261223180619",
+   "title": "AI기본법 계도기간 종료 눈앞...코딧, 기업 맞춤형 '규제 체크 서비스' 출시",
+   "lead": "[지디넷코리아]AI 기반 법·규제·정책 분석 플랫폼 기업 코딧(CODIT, 대표 정지은)이 AI기본법 과태료 계도기간 종료를 앞두고 기업들의 규",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-23T09:06:19.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8245182561728397,
+   "bucket": "ai"
+  },
+  {
+   "id": "4bdb22ac3d",
+   "url": "https://zdnet.co.kr/view/?no=20261223175453",
+   "title": "새만금청, 현대차그룹 AI 데이터센터 건축허가…새해 3월 착공 가능",
+   "lead": "[지디넷코리아]새만금개발청은 23일 현대차그룹 HMG AI 데이터센터의 인공지능(AI) 데이터센터 건축을 허가했다고 밝혔다.새만금청의 이날 허가",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:54:53.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.821871651234568,
+   "bucket": "ai"
+  },
+  {
+   "id": "b6025abb05",
+   "url": "https://news.jtbc.co.kr/article/NB12334545",
+   "title": "공무원이 직접 만든 업무 서비스 범정부로 확산…행안부·NIA 'AX 혁신스토어' 시범 운영",
+   "lead": "국민 행정서비스 이용 편의를 높이고 공무원 업무 효율성을 개선하기 위해 공공부문 AI 활용이 확대되고 있습니다. 공무원이 AI로 업무에 필요한 ",
+   "source": "jtbc",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:53:18.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.821505138888889,
+   "bucket": "ai"
+  },
+  {
+   "id": "5881057ec6",
+   "url": "https://www.hankyung.com/article/2026122387751",
+   "title": "\"AI시대 금융 플랫폼 수익 구조 바꿔야\"",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:46:50.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.820008225308642,
+   "bucket": "ai"
+  },
+  {
+   "id": "0bca02d8b9",
+   "url": "https://www.hankyung.com/article/2026122387611",
+   "title": "'AI 최적화' 망고부스트, 유니콘 눈앞",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:36:57.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.817720416666667,
+   "bucket": "ai"
+  },
+  {
+   "id": "cdffddaf5a",
+   "url": "https://www.etnews.com/20261223000251",
+   "title": "[제조 AX, 무엇을 믿고 도입할 것인가]재계약·사후관리까지 봐야",
+   "lead": "제조 인공지능 전환(AX) 공급기업을 검증할 제도가 필요하다는 데 수요기업과 공급기업, 시험인증기관, 지원기관이 의견을 같이한다. 기업 규모나 ",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:35:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.817269027777778,
+   "bucket": "ai"
+  },
+  {
+   "id": "d06cea0189",
+   "url": "https://www.yna.co.kr/view/AKR20261223157900002",
+   "title": "신한금융, 자본시장·AI 보안 강화…전담 조직 신설",
+   "lead": "(서울=연합뉴스) 채새롬 기자 = 신한금융지주가 자본시장 경쟁력과 인공지능(AI) 시대 정보보호 역량 강화에 초점을 맞춘 조직개편을 단행했다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T08:33:42.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.816968101851852,
+   "outlets": 2,
+   "bucket": "ai"
+  },
+  {
+   "id": "f17dcc6e75",
+   "url": "https://www.yna.co.kr/view/AKR20261223130900530",
+   "title": "노동부 양성평등위 \"AI인사평가, 사람 개입 없으면 성차별 위험\"",
+   "lead": "(서울=연합뉴스) 옥성구 기자 = 고용노동부 양성평등위원회가 생성형 인공지능(AI)을 활용한 인사평가에서 사람의 개입 없이는 성차별 가능성이 존",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T07:00:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.795278287037037,
+   "bucket": "ai"
+  },
+  {
+   "id": "11f4a81d4b",
+   "url": "https://www.etnews.com/20261223000284",
+   "title": "누리호 성공·AI 3강 시동·R&D 혁신…올해의 과학기술뉴스에",
+   "lead": "누리호 발사 성공, 국가 인공지능(AI) 육성 본격화, 연구개발(R&D) 제도 혁신 등이 올해의 주요 과학기술 뉴스에 선정됐다. 기초과학, 바이",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T07:00:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.795278287037037,
+   "bucket": "ai"
+  },
+  {
+   "id": "f4736d7c5e",
+   "url": "https://www.etnews.com/20261223000280",
+   "title": "카카오, 카나나 상담 매니저에 '오픈AI' 두뇌 더한다",
+   "lead": "카카오가 사업자용 서비스 '카나나 상담매니저' 에 오픈AI의 인공지능(AI) 모델을 접목한다. 자체 AI 모델 '카나나' 활용 범위를 유지하면서",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T07:00:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.795278287037037,
+   "bucket": "ai"
+  },
+  {
+   "id": "ffac7aa871",
+   "url": "https://www.yna.co.kr/view/AKR20261223160200518",
+   "title": "[팩트체크] \"무료샘플\" 믿었다가 수십만원…개봉하면 무조건 돈내야한다?",
+   "lead": "(서울=연합뉴스) 권혜진 기자 = \"무료 샘플 보내드리니 부담 없이 한번 먼저 사용해보세요.\"",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T21:30:01.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9966710339506173,
+   "bucket": "other"
+  },
+  {
+   "id": "1f14b56165",
+   "url": "https://www.yna.co.kr/view/AKR20261223161000002",
+   "title": "작년 '매출 0원' 사업자 35만7천명…1년 새 4만6천명 늘어",
+   "lead": "(세종=연합뉴스) 안채원 기자 = 작년 매출이 전혀 없다고 신고한 사업자가 36만명에 육박한 것으로 나타났다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T21:13:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9927319907407407,
+   "bucket": "other"
+  },
+  {
+   "id": "54dc5a439b",
+   "url": "https://www.yna.co.kr/view/AKR20261223113700051",
+   "title": "해수부, 내년 운항결손금 지원 대상 15개 항로 선정",
+   "lead": "(부산=연합뉴스) 이영재 기자 = 해양수산부는 2027년도 '연안 여객 항로 안정화 지원사업' 대상으로 15개 항로를 선정했다고 24일 밝혔다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T21:00:10.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9897613117283951,
+   "bucket": "other"
+  },
+  {
+   "id": "2ebed42281",
+   "url": "https://www.yna.co.kr/view/AKR20261223156000003",
+   "title": "3분기 건설공사 계약액 77조원…민간 반도체·주택사업 증가세",
+   "lead": "(세종=연합뉴스) 오진송 기자 = 올해 3분기 민간의 반도체 생산시설 건설과 주택 사업 등에 힘입어 건설공사 계약액이 작년 같은 기간보다 30%",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T21:00:05.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9897420216049383,
+   "bucket": "other"
+  },
+  {
+   "id": "f76394b030",
+   "url": "https://www.yna.co.kr/view/AKR20261223156900002",
+   "title": "소비심리 석달째 후퇴…집값 상승 기대 9개월만에 최대폭 하락",
+   "lead": "(서울=연합뉴스) 이도흔 기자 = 국내외 증시 조정과 반도체 업황 불확실성 등으로 소비심리가 석 달 연속 후퇴하며 8개월 만에 가장 낮은 수준을",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T21:00:04.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9897381635802469,
+   "bucket": "other"
+  },
+  {
+   "id": "3b133fc989",
+   "url": "https://www.etnews.com/20261223000490",
+   "title": "한국인들, 후쿠오카 가면 찾는데…“폐암 걸린다” 일본인도 말리는 그 식당",
+   "lead": "일본 후쿠오카의 유명 생선구이 전문점이 조리 과정에서 산업용 규사를 사용했다는 의혹에 휩싸였다. 화로에 깔린 모래의 정체를 두고 일본 현지 누리",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T21:00:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9897227314814815,
+   "bucket": "other"
+  },
+  {
+   "id": "47bf15b53f",
+   "url": "https://www.etnews.com/20261223000385",
+   "title": "로봇 400대가 함께 배운다…24시간 설거지하는 '훈련시설'",
+   "lead": "수백 대의 휴머노이드 로봇이 한곳에 모여 설거지를 배우는 시설이 공개됐습니다. 미국 로봇 스타트업 피규어 AI는 지난 22일(현지시간) 로봇들이",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-23T21:00:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9897227314814815,
+   "bucket": "other"
+  },
+  {
+   "id": "b6151087a8",
+   "url": "https://www.youtube.com/watch?v=SMrFDfH8BgE",
+   "title": "공공기관 174곳 지방 이전‥한국은행은 세종으로 (2026.12.23/뉴스외전/MBC)",
+   "lead": "정부가 수도권 공공기관 174곳을 지방으로 옮기는 2차 이전 계획을 발표했습니다. 발표 전부터 거세게 반발해온 한국은행은 결국 세종행이 결정됐는",
+   "source": "yt-mbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T06:27:20.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 6.787716107253086,
+   "outlets": 4
+  },
+  {
+   "id": "b0e1dfd958",
+   "url": "https://www.youtube.com/watch?v=sm2-iVXmxmM",
+   "title": "이 대통령, 연말 전방 대비태세 점검…\"장병 안전 최우선\" / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "[앵커] 이재명 대통령이 연말을 맞아 전방부대를 깜짝 방문했습니다. GOP에서 군사대비태세를 점검하고 장병들을 격려했는데요. 훈련병들과 부모들을",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T15:27:41.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.912797125771605
+  },
+  {
+   "id": "5119bdaf39",
+   "url": "https://www.youtube.com/watch?v=-fzdXKhoQ3w",
+   "title": "\"마라도나 사망에 책임\"..의료진 전원 유죄 / SBS 특집 8뉴스",
+   "lead": "아르헨티나 축구 전설 마라도나의 사망과 관련해 기소된 의료진 6명이 모두 유죄 판결을 받고 최대 징역 10년 형을 선고받았습니다. 미필적 고의에",
+   "source": "yt-sbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T12:31:05.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.871917496141975,
+   "outlets": 2
+  },
+  {
+   "id": "eeec2f3822",
+   "url": "https://www.youtube.com/watch?v=8CnMZ8tqXmQ",
+   "title": "대학생 집결 앞둔 국회…긴장 속 예의주시 [9시 뉴스] / KBS 2026.12.23.",
+   "lead": "학생들의 대규모 움직임이 어떻게 전개될지, 정치권은 긴장 속에 관심을 집중하고 있습니다. 이번엔 국회 연결합니다. 이지윤 기자, 곧 학생들이 국",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T12:21:43.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.869749286265432,
+   "outlets": 2
+  },
+  {
+   "id": "5898017019",
+   "url": "https://www.youtube.com/watch?v=Ts77Nl4YOQs",
+   "title": "신촌에서 국회로... 기동대 500여 명으로 안전 유지 / YTN",
+   "lead": "[앵커] 조희대 대법원장 탄핵소추를 규탄하는 전국 대학생 총궐기 집회에 참여한 학생들이 서울 신촌에서 집회를 열고 거리 행진을 준비하고 있습니다",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T10:51:50.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.848942959104939
+  },
+  {
+   "id": "47bee10ddd",
+   "url": "https://www.yna.co.kr/view/AKR20261223172600001",
+   "title": "李대통령, '집값 띄우기·기획부동산' 불법행위 대응 상황 점검",
+   "lead": "(서울=연합뉴스) 고동욱 기자 = 이재명 대통령은 23일 오후 청와대에서 '부동산 불법투기 대책회의'를 주재했다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-23T10:49:04.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.848302527006172
+  },
+  {
+   "id": "ee80c935f8",
+   "url": "https://www.youtube.com/watch?v=O6kSB_Wo3rE",
+   "title": "국회 측, 증인 32명 신청…절반 이상 '이 대통령 선거법' 관련 / JTBC 뉴스룸",
+   "lead": "국회 측이 조희대 대법원장 탄핵심판의 증인으로 전현직 대법관 6명을 포함해 32명을 신청했습니다. 이 가운데 절반 이상이 이재명 대통령 공직선거",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T10:39:01.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.845976138117284
+  },
+  {
+   "id": "d87646b367",
+   "url": "https://www.youtube.com/watch?v=I2_XCPKdqyU",
+   "title": "'대학생 집결' 앞둔 국회...긴장감 속 예의주시 / YTN",
+   "lead": "[앵커] 여의도 국회 앞 대학생들의 대규모 집결에, 정치권도 촉각을 곤두세우고 있습니다. 자칫 역풍을 부를까 여야 모두 직접적인 참여는 삼간 채",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T10:02:50.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.837600366512346,
+   "outlets": 2
+  },
+  {
+   "id": "2ab3546811",
+   "url": "https://www.youtube.com/watch?v=jQnJnhaBN80",
+   "title": "이재명 대통령, 신병 교육 수료식 및 GOP 군사대비태세 점검 / SBS 실시간 속보 라이브",
+   "lead": "이재명 대통령이 오늘 신병 교육 수료식 행사에 참석하고 전방 GOP를 방문해 군사대비 태세를 점검했습니다. #이재명대통령 #신병교육 #gop #",
+   "source": "yt-sbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T09:18:14.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.827276292438271
+  },
+  {
+   "id": "7d3268a2e9",
+   "url": "https://www.youtube.com/watch?v=4Bz5IjQS0bc",
+   "title": "'신촌에서 국회로' 행진..대학생들은 왜 거리로 나오나 / SBS / 모아보는 뉴스",
+   "lead": "00:00 총학생회장 후보도 없었는데…'대법원장 탄핵'에 모여든 이유? 02:15 서울대도 '탄핵 규탄' 결의…오늘 총궐기 행진 (기획: 정다은",
+   "source": "yt-sbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T09:00:12.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.823101909722222,
+   "outlets": 2
+  },
+  {
+   "id": "be9fb26f28",
+   "url": "https://www.youtube.com/watch?v=v6PDukOrKoM",
+   "title": "\"안전한 원자력 선박 개발에 속도\"…해수부-원안위 손잡아｜지금 이 뉴스",
+   "lead": "원자력으로 움직이는 대형 컨테이너선 개발을 위해 해양수산부와 원자력안전위원회가 손을 잡았습니다. 기술 개발에 맞춰 안전 규제 체계도 함께 마련하",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T08:08:14.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.811072588734568,
+   "outlets": 2
+  },
+  {
+   "id": "8386342e58",
+   "url": "https://www.youtube.com/watch?v=smTbzkujhMs",
+   "title": "[현장] 이재명 대통령, 육군 5사단 신병교육대 수료식 참석 현장/2026년 12월 23일(수)/KBS",
+   "lead": "이재명 대통령이 오늘(23일) 경기도 연천의 육군 5사단 신병교육대에서 열린 신병 교육 수료식에 참석했습니다. 수료식 현장, 영상으로 전해 드립",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T06:04:11.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.78235731095679
+  },
+  {
+   "id": "eb5b69a638",
+   "url": "https://www.youtube.com/watch?v=And5kCZYnkE",
+   "title": "[현장연결] 이 대통령, 전방 부대 방문…신병 교육 수료 격려 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "[발표자 : 이재명 대통령] \"강인하고 늠름한 군인 모습으로 이 자리에\" \"6주 훈련 이겨내고 용맹한 국군으로 첫걸음\" \"정성 다한 5사단 장병",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T05:27:38.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.773896662808642
+  },
+  {
+   "id": "7aaadecd02",
+   "url": "https://www.youtube.com/watch?v=b_Xm6twvDO0",
+   "title": "'신촌에서 국회로'…학생들은 왜 거리로 나오나 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "[전화연결 : 나민석 한국대학총학생회공동포럼 사무처장] 오늘 행사에 나서는 대학생과 연결해 간단히 이야기 나눠보겠습니다. 한국대학총학생회공동포럼",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T05:18:29.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.771778607253086,
+   "outlets": 2
+  },
+  {
+   "id": "ee060a00b4",
+   "url": "https://www.youtube.com/watch?v=KyV-v0rltFU",
+   "title": "'의료 사고' 인정받은 마라도나 사망…책임 의료진 전원 유죄 [지금이뉴스] / YTN",
+   "lead": "아르헨티나의 전설적인 축구 스타 디에고 마라도나의 사망과 관련해 기소된 의료진 6명 전원에게 유죄 판결이 내려졌습니다. 현지 시간 22일 아르헨",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-23T02:52:08.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.737901292438272,
+   "outlets": 2
+  },
+  {
+   "id": "7f81c79a26",
+   "url": "https://www.youtube.com/watch?v=JjXFoGBUJBk",
+   "title": "일자리·금융·주거에 집중…정부, 3대 민생 프로젝트 가동 / JTBC 아침&",
+   "lead": "정부가 내놓은 내년 경제 정책의 핵심은 내수를 진작하고, 양극화를 해소하겠다는 것입니다. 경제가 성장한 만큼 삶이 나아졌는가 돌아보겠다며, 역대",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-22T23:59:17.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.697889718364197,
+   "outlets": 2
+  },
+  {
+   "id": "f9662cdc39",
+   "url": "https://www.youtube.com/watch?v=QorajdP8q40",
+   "title": "이 대통령 지지자, 중앙대에 항의 전화...\"까마득한 후배가\" [앵커리포트] / YTN",
+   "lead": "이재명 대통령의 모교인 중앙대학교에서도 조희대 대법원장 탄핵소추 규탄 결의안이 채택된 가운데, 일부 대통령 지지자들이 학교 측에 항의전화를 한 ",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-22T23:37:25.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.692827989969135,
+   "outlets": 2
+  }
+ ]
+}
