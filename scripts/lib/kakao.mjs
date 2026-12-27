@@ -10,8 +10,26 @@ const PREVIEW = 3;
 
 const form = (obj) => new URLSearchParams(Object.entries(obj).filter(([, v]) => v !== undefined && v !== '')).toString();
 
+// 연결 단계 오류(fetch failed·시간 초과)만 30초 간격으로 최대 3번 시도한다. 카카오가 답한 오류(4xx·5xx)는 다시 보내지 않는다.
+// 로그에는 요청 주소의 호스트와 오류 원인 코드만 남긴다(헤더·본문에 토큰이 있으므로 남기지 않음).
+const RETRY_TRIES = 3;
+const RETRY_WAIT_MS = 30000;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const reason = (e) => [e.name, e.message, e.cause?.code, e.cause?.message].filter(Boolean).join(' / ');
+
 async function post(url, headers, body) {
-  const res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded;charset=utf-8', ...headers }, body, signal: AbortSignal.timeout(20000) });
+  const host = new URL(url).host;
+  let res;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded;charset=utf-8', ...headers }, body, signal: AbortSignal.timeout(20000) });
+      break;
+    } catch (e) {
+      console.log(`주의: ${host} 연결 실패 (${attempt}/${RETRY_TRIES}) - ${reason(e)}`);
+      if (attempt >= RETRY_TRIES) throw new Error(`${host} 연결 실패 ${RETRY_TRIES}회 - ${reason(e)}`);
+      await sleep(RETRY_WAIT_MS);
+    }
+  }
   const json = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(`카카오 응답 ${res.status}: ${json.error_description ?? json.msg ?? json.error ?? '알 수 없음'}`);
   return json;
