@@ -1,0 +1,410 @@
+{
+ "date": "2026-12-29",
+ "mode": "ai",
+ "items": [
+  {
+   "id": "8b484d4ae5",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73579",
+   "title": "교보생명, 스테이블코인 보험금지급 안전성·내부통제 검증",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "교보생명, 스테이블코인 보험금 지급의 이상거래 탐지 등 안전성·내부통제 검증",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "fa0a58c33b",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34689",
+   "title": "‘목돈 마련’이라더니 종신보험…보험료 버겁자 ‘대출 납입’까지 권했다",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "목돈 원한 사회초년생에 종신보험 권하고 보험계약대출 납입까지 권유",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "ecb0fa5820",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34706",
+   "title": "체감납입 종신 첫선·더블종신 ‘중증치매’ 추가…ABL생명, 새해 종신보험 5종 재편",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "ABL생명, 새해 이율 변경 반영해 체감납입 종신 출시 등 종신보험 5종 재편",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "4fec7aafc2",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111141",
+   "title": "정부, 검체검사 관리 강화…실손보험금 영향은",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "건강보험 검체검사 위·수탁 제도 개편, 실손보험 손해율 관리에 새 변수",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "e83372ca07",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34707",
+   "title": "‘67.6조’ 해약환급금준비금 족쇄 푼다…음의 부채·변액 제외, ‘표준보험부채’ 도입 검토",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "67조원 넘은 해약환급금준비금 산출 기준 손질, 음의 부채·변액 제외 검토",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "f0696eabc6",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111140",
+   "title": "상급종합병원 5곳 교체…보험금 지급에도 영향",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년 상급종합병원 47곳 중 5곳 교체, 입원 보험금 보장범위에도 영향",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "bdf7beebf7",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34698",
+   "title": "대형 GA 내부통제 실태평가 종합 ‘4등급’…양호 8.6%, 보통 17.1%, 취약·위험 74.3%",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "금감원 대형 GA 내부통제 실태평가 종합 4등급, 취약·위험 74.3%",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "611318843c",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111157",
+   "title": "양자컴퓨터 보안 위협…보험권도 암호체계 전환 추진",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "양자컴퓨터 보안 위협에 보험사 등 금융권 암호체계 전환 추진",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "e8d2e2a83f",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111114",
+   "title": "기준금리 더 오르면…내년 신규 보험료 내려갈까",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "기준금리 인상 압력에 예정이율 올려 내년 신규 보험료 내려갈지 주목",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "ea3125a2ed",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111151",
+   "title": "보험사 스타트업 협업…기술 실증 넘어 사업화",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사들, 스타트업 협업으로 AI 등 기술 실증 넘어 실제 사업화 추진",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "72991d8b3c",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94704",
+   "title": "내년 풍수해·지진재해보험 주택 보장한도 25% 상향… 전통시장 적치물도 보상",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년 풍수해·지진재해보험 주택 보장한도 25% 상향, 전통시장 적치물도 보상",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "7c4ae1f8c7",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111135",
+   "title": "해킹 피해는 커지는데 보험료 산출은 해외 통계 의존",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "사이버 침해 피해 커지는데 국내 보험사 보험료 산출은 해외 통계에 의존",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "d650b7d597",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34702",
+   "title": "비행기 3시간 늦어도 보험금은 제각각…해외여행보험 ‘2시간·4시간’의 차이",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "항공편 3시간 지연에도 해외여행보험 '2시간·4시간' 기준 따라 보험금 제각각",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "f0c9c65bf5",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94698",
+   "title": "화재보험협회, AI·데이터 기반 위험관리 강화… 조직개편 단행",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "화재보험협회, AI·데이터 기반 위험관리 강화 위해 조직 개편",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "920ff5a5d6",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111142",
+   "title": "AI 투자에 빚 늘린 빅테크…부도 위험 대비 ‘보험료’ 사상 최고",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AI 투자에 빚 늘린 빅테크, 부도 위험 대비 비용 사상 최고",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "a37e158019",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111145",
+   "title": "금융보안원, AI 보안 위협 대응 조직 확대…GA 전담팀 신설",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "금융보안원, AI 보안 위협 대응 조직 확대하고 GA 전담팀 신설",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "ef4325b23e",
+   "url": "https://www.yna.co.kr/view/AKR20261228122100002",
+   "title": "[경제스냅] 우리금융캐피탈, AI 차량 추천 에이전트 출시",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "우리금융캐피탈, 자체 특허 적용한 'AI 차량 추천 에이전트' 출시",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "db75dd71e5",
+   "url": "https://zdnet.co.kr/view/?no=20261228214327",
+   "title": "AI 비서 앱 주간 사용자 피클 314만 명…버드 2.6배로 90만 명",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "AI 비서 앱 '피클' 주간 사용자 314만 명으로 첫 300만 돌파",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "9a53e991b8",
+   "url": "https://www.yna.co.kr/view/AKR20261228067700530",
+   "title": "국민내일배움카드 AI 캠퍼스 지원인원 2배↑…지방 훈련비 확대",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "정부, 내년 국민내일배움카드 AI 직업훈련 지원인원 2배로 확대",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "f4f79133ba",
+   "url": "https://www.youtube.com/watch?v=WdUWdTPMgPI",
+   "title": "AI 대부의 경고‥\"내년 체르노빌 같은 재앙 가능성\" (2026.12.28/5시뉴스와경제/MBC)",
+   "source": "yt-mbc",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "제프리 힌턴, 내년 체르노빌급 AI 대재앙 발생 가능성 경고",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "881f757f31",
+   "url": "https://www.yna.co.kr/view/AKR20261228135100002",
+   "title": "쿠바 공습에 원/달러 환율 1,340원 돌파",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "미국의 쿠바 공습 소식에 원/달러 환율 1,340원 돌파",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "ae63c80fe3",
+   "url": "https://www.yna.co.kr/view/AKR20261228102200017",
+   "title": "내년 의약품·의료기기 수출 증가폭 '절반'…\"국산화 등 필요\"",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "내년 의약품·의료기기 수출 증가폭 올해의 절반 수준 전망",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "117cdceb33",
+   "url": "https://www.yna.co.kr/view/AKR20261229009800072",
+   "title": "국제유가, 美 쿠바 공격에도 시선은 이란에…WTI 1.3%↓",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "국제유가, 미국 쿠바 공격에도 미-이란 외교 돌파구 기대에 WTI 1.3% 하락",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "cc06000b60",
+   "url": "https://www.youtube.com/watch?v=oeOWsY8fMB4",
+   "title": "오늘 조희대 탄핵심판 첫 준비기일…“재판관 회피 없이 진행” / KBS 2026.12.29.",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "조희대 대법원장 탄핵심판 오늘 첫 변론준비기일, 재판관 회피 없이 진행",
+   "groups": [
+    "family",
+    "me"
+   ]
+  }
+ ],
+ "metrics": {
+  "collected": 17341,
+  "aiInput": 130,
+  "selected": 24,
+  "tokensIn": null,
+  "tokensOut": null
+ }
+}
