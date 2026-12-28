@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
     paths: ['data/daily/**']
+  # 07:15 발송이 카카오 연결 실패로 끝난 날을 위한 평일 07:30(KST) 한 번 더 실행.
+  # 발송 기록(kakao-state)에 오늘 보낸 그룹은 건너뛰고, 오늘 결과 파일이 없으면(휴일) 보내지 않는다.
+  # GitHub 예약 실행은 몇 분에서 수십 분 늦게 시작될 수 있다.
+  schedule:
+    - cron: '30 22 * * 0-4'
   workflow_dispatch:
     inputs:
       reseed:
