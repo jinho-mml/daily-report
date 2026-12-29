@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-30",
+ "mode": "ai",
+ "items": [
+  {
+   "id": "5ca32daa03",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111175",
+   "title": "DB손보 최대주주 측 지분율 30% 돌파…DB Inc.는 지분 매각",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "DB손보 자사주 소각 마무리로 최대주주 측 지분율 30% 돌파, DB Inc.는 지분 매각",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "45e54766d3",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111176",
+   "title": "준비금 완화에도 보험주 희비…메리츠 웃고 현대해상 울고",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "해약환급금준비금 완화에도 보험주 희비, 메리츠 웃고 현대해상 울어",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "29885271a0",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34722",
+   "title": "“간병인 부를까, 직접 돌볼까”…현대해상, 1개 담보로 파견·일당 고르는 ‘하이브리드 간병’",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "현대해상, 1개 담보로 간병인 파견·일당 고르는 '하이브리드 간병' 등 새해 상품 강화",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "69abe071bd",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94711",
+   "title": "DB손보, 이마트 전용 ‘올라! 펫보험’ 온라인 가입 서비스 선보여",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "DB손보, 이마트 몰리스 전용 '올라! 펫보험' 온라인 가입 서비스 개시",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "0fb98b0206",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111177",
+   "title": "변액보험 준비금 부담 해소…생보사 배당 여력 커진다",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "해약환급금준비금 개선으로 변액보험 준비금 부담 해소, 생보사 배당 여력 확대 전망",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "b0880a30e7",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94714",
+   "title": "더 낸 자동차보험료 돌려받을 수 있다… 휴면보험금도 통합 조회",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사기 피해 등으로 더 낸 자동차보험료 환급과 휴면보험금 통합 조회 가능",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "8b156d8434",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111169",
+   "title": "보험금 안 주면 높은 평가?…보험사 ‘부지급률’ 성과지표 없앤다",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사, 보험금 지급심사 임직원 평가에서 부지급률 등 성과지표 사용 못 해",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "4d6eab9298",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73587",
+   "title": "상급종합병원 진단에 보험사 의료자문 원칙적 제한",
+   "source": "insweek",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "2027년 3월부터 보험사, 상급종합병원 진단에 원칙적으로 의료자문 못 해",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "21cb65735b",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94733",
+   "title": "해약환급금준비금 개편, 보험사 자본관리 부담 완화… 신용도 개선은 제한적",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "NICE신평, 해약환급금준비금 개편으로 자본관리 부담 줄지만 신용도 개선은 제한적",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "6acd54d3d8",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111178",
+   "title": "풍수해보험 지급 기준 달라진다…손보사 반증 부담 확대",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년부터 풍수해·지진재해보험 지급 판단에 기상감정 활용, 손보사 반증 부담 확대",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "007c666176",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34737",
+   "title": "보험·은행도 스마트계약·실시간 정산 테스트···내년 1월 블록체인 망분리 빗장 푼다",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년 1월 블록체인 망분리 규제 예외, 보험·은행도 스마트계약·실시간 정산 테스트",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "80e1f448e9",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111171",
+   "title": "보험사 부동산 PF 규제 완화 내년 6월까지 연장",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "보험사 부동산 PF 지급여력비율 위험계수 완화 등 특례 내년 6월까지 연장",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "db778f86aa",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111173",
+   "title": "고용보험 가입 기준 개편…보험료율 2%로 인상",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "내년 고용보험 가입 기준 소득 중심 개편, 실업급여 보험료율 2%로 인상",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "5b0e5ba789",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34736",
+   "title": "1·2세대 실손보험료 줄이는 법…5세대 전환할인·선택형 특약·해외 사전중지 조건 총정리",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "insurance",
+   "summary": "1·2세대 실손보험료 줄이는 5세대 전환할인·선택형 특약·해외 사전중지 정리",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "ae8bab996e",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111174",
+   "title": "메리츠화재, 전속 전용 AI 비서 GA채널 확대 추진",
+   "source": "fins",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "메리츠화재, 전속 설계사용 AI 영업지원 시스템 'MeAI'를 GA채널로 확대 추진",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "5ea8b5b5e0",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34725",
+   "title": "美 감독당국, AI ‘빠른 결과’ 아닌 ‘과정’ 검증… 국내 보험사 시사점",
+   "source": "insjournal",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "美 감독당국, 보험사 AI의 결과보다 과정 검증… 국내 보험사 시사점",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "6c5898948c",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94710",
+   "title": "금융보안원, AI 보안 점검 4배 확대… 에이전트 보안 강화",
+   "source": "insnews",
+   "kind": "news",
+   "topics": [
+    "insurance",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "금융보안원, AI 에이전트 확산에 금융권 AI 보안 점검 4배 확대",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "d84c3492d8",
+   "url": "https://zdnet.co.kr/view/?no=20261229182654",
+   "title": "베일 벗은 카카오 AI 비서 ‘하츠’…베타테스트 순차 진행",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "카카오, AI 에이전트 '하츠' 비공개 베타테스트 순차 진행",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "48fd102cf0",
+   "url": "https://www.hankyung.com/article/202612299392i",
+   "title": "은행 해킹도 무섭지만…재테크 맡긴 AI 에이전트도 위험하다",
+   "source": "hankyung",
+   "kind": "news",
+   "topics": [
+    "economy"
+   ],
+   "category": "ai",
+   "summary": "은행 해킹 우려 속 재테크 맡긴 AI 에이전트도 위험하다는 지적",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "bed0da2969",
+   "url": "https://zdnet.co.kr/view/?no=20261229151835",
+   "title": "'안전한 AI' 내세운 앤트로픽, 개인정보 수집 논란에 기능 삭제",
+   "source": "zdnet",
+   "kind": "news",
+   "topics": [
+    "ai",
+    "insurtech"
+   ],
+   "category": "ai",
+   "summary": "앤트로픽, 클로드 데스크톱 앱의 기기 정보 수집 논란에 해당 기능 삭제",
+   "groups": [
+    "me"
+   ]
+  },
+  {
+   "id": "d92681ee01",
+   "url": "https://www.yna.co.kr/view/AKR20261229163400004",
+   "title": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "서울시, 역세권 주거중심 민간도심복합개발 용적률 500% 이내 운영기준 마련",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "0ebc400685",
+   "url": "https://www.youtube.com/watch?v=Ao92UAU1IRY",
+   "title": "이 대통령, 부동산 투자·중소기업 등 생산적 대출 차등 지시 / 연합뉴스TV (YonhapnewsTV)",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "이 대통령, 부동산 투자와 중소기업 등 생산적 대출의 차등 지원 지시",
+   "groups": [
+    "family",
+    "me"
+   ]
+  },
+  {
+   "id": "ab114624e7",
+   "url": "https://www.yna.co.kr/view/AKR20261229084700002",
+   "title": "11월 은행 주담대 금리 7개월 만에 하락…고정형 비중 40%대",
+   "source": "yonhap",
+   "kind": "news",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "econsoc",
+   "summary": "11월 은행 주담대 금리 7개월 만에 하락, 고정형 비중 40%대",
+   "groups": [
+    "work",
+    "me"
+   ]
+  },
+  {
+   "id": "4d7b554292",
+   "url": "https://www.youtube.com/watch?v=CxX86j39C6g",
+   "title": "[🔴속보] '조희대 탄핵심판' 첫 변론준비기일 종료…다음 달 12일 추가 기일 | 이 시각 헌법재판소 / 연합뉴스TV(YonhapnewsTV)",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "topics": [
+    "society",
+    "economy"
+   ],
+   "category": "hot",
+   "summary": "조희대 대법원장 탄핵심판 첫 변론준비기일 종료, 내달 12일 추가 기일",
+   "groups": [
+    "me"
+   ]
+  }
+ ],
+ "metrics": {
+  "collected": 17376,
+  "aiInput": 125,
+  "selected": 24,
+  "tokensIn": null,
+  "tokensOut": null
+ }
+}
