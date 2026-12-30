@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './store.mjs';
+import { viewOf, byCategory } from '../../js/lib.js';
 
 export const TOKEN_FILE = path.join(ROOT, 'kakao.token');
 export const REDIRECT_URI = 'http://localhost:8080/callback';
@@ -69,8 +70,9 @@ export async function accessToken(env) {
 }
 
 // 그룹 한 곳의 알림 글: 첫 줄은 카톡 글 제목과 같고, 아래에 건수, 버튼은 웹의 전체 복사 화면으로 간다
-export function messageFor(group, day, categories, siteUrl) {
-  const items = day.items.filter((it) => it.groups.includes(group.id));
+export function messageFor(group, day, config, siteUrl) {
+  const { items: found, categories } = viewOf(config, group, day);
+  const items = byCategory(categories, found).flatMap((c) => c.items);
   if (!items.length) return null;
   const d = new Date(`${day.date}T00:00:00`);
   const title = `${d.getMonth() + 1}. ${d.getDate()}(${'일월화수목금토'[d.getDay()]}) 오늘의 ${group.kakao?.label ?? '뉴스/자료'}`;

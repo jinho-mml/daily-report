@@ -54,6 +54,16 @@ export function byCategory(categories, items) {
     .filter((c) => c.items.length);
 }
 
+// 그룹이 보는 자료와 카테고리. 전용 카테고리가 있으면 그 분류를 쓰고, 옛 결과는 공통 분류로 보여 준다.
+export function viewOf(config, group, day) {
+  const ids = [group.id, ...(group.legacy ?? [])];
+  const items = day.items.filter((it) => it.groups.some((g) => ids.includes(g))).map((it) => ({ ...it, category: it.groupCats?.[group.id] ?? it.category }));
+  const own = group.categories ?? config.groups.flatMap((g) => g.categories ?? []);
+  const common = config.categories;
+  const categories = group.categories ? [...own, ...common] : [...common.slice(0, -1), ...own, ...common.slice(-1)];
+  return { items, categories };
+}
+
 // 카톡에 붙일 주소: 추적 파라미터를 지우고, 유튜브는 짧은 주소(youtu.be)로 바꾼다
 export function shortUrl(url) {
   const clean = cleanUrl(url);

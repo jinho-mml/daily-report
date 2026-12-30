@@ -25,8 +25,10 @@ for (const group of groups.filter((g) => g.status !== 'archived' && g.sources.le
   const result = pick(pool, group, { since, sent, cap: group.aiCap });
   summary[group.id] = result.stats;
   // AI 선별 단계가 지켜야 하는 최종 결과 조건
-  const { target, targetMin, youtubeMax, includes, categoryRules, onlyCategories } = group;
-  limits[group.id] = { target, targetMin, youtubeMax, includes, categoryRules, onlyCategories };
+  const { target, targetMin, youtubeMax, includes, categoryRules, onlyCategories, categories: own, guide } = group;
+  // 전용 카테고리가 있으면 카테고리 규칙은 그 목록 한 곳에서 나온다 (관리 화면에서 고치는 값)
+  const rules = own ? Object.fromEntries(own.map((c) => [c.id, { max: c.max, minOutlets: c.minOutlets, guide: c.guide }])) : categoryRules;
+  limits[group.id] = { target, targetMin, youtubeMax, includes, categoryRules: rules, onlyCategories, categories: own, guide };
   for (const c of result.chosen) {
     const entry = unique.get(c.url) ?? { id: c.id, url: c.url, title: c.title, lead: c.lead, source: c.source, kind: c.kind, publishedAt: c.publishedAt, groups: [], score: c.score };
     entry.groups.push(group.id);

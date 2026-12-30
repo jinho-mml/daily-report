@@ -1,0 +1,50 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>뉴스 자료 Report 디자인 시안</title><style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 Pretendard,"Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink)}
+.a{--bg:#f7f4ec;--sf:#eee8da;--ra:#fffcf4;--ink:#22242b;--mu:#635e52;--ac:#23407a;--on:#fff;--a1:#d9d0bb;--a2:#a89f88}
+.b{--bg:#eef1f7;--sf:#fff;--ra:#e6eaf4;--ink:#1b2233;--mu:#58617a;--ac:#4a55c4;--on:#fff;--a1:#cfd6ee;--a2:#96a2d8}
+.c{--bg:#eff4f1;--sf:#fbfdfc;--ra:#e2ece6;--ink:#17302a;--mu:#51665f;--ac:#0f6b57;--on:#fff;--a1:#c5ddd2;--a2:#7fb3a1}
+.a.dk{--bg:#1d1e1b;--sf:#292a25;--ra:#34352f;--ink:#f1ecdf;--mu:#bbb4a2;--ac:#a9c0f2;--on:#141c30;--a1:#3b3c33;--a2:#77765f}
+.b.dk{--bg:#10131c;--sf:#1a1e2b;--ra:#262b3c;--ink:#eef0f8;--mu:#a6adc4;--ac:#a9b1ff;--on:#14172c;--a1:#2b3150;--a2:#5560a0}
+.c.dk{--bg:#101a17;--sf:#1a2622;--ra:#25342f;--ink:#e8f2ee;--mu:#a2b7af;--ac:#7fd4ba;--on:#0c211b;--a1:#24403a;--a2:#4f8a78}
+.pick{display:flex;flex-wrap:wrap;gap:8px;padding:12px 24px;background:var(--ra)}
+button{font:inherit;border:0;border-radius:99px;padding:6px 16px;background:var(--sf);color:var(--ink);cursor:pointer}
+button.on,.go{background:var(--ac);color:var(--on)}
+.app{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:20px 32px 40px 16px;max-width:1240px;margin:auto}
+nav b{display:block;padding:0 12px 16px;font-size:16px}nav a{display:flex;gap:10px;align-items:center;padding:8px 12px;border-radius:12px;color:var(--mu)}
+nav a.on{background:var(--sf);color:var(--ink);font-weight:700}nav a.sep{margin-top:20px}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero{background:var(--sf);border-radius:34px;padding:36px 40px;display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center}
+h1{font-size:clamp(30px,3.4vw,46px);line-height:1.25;letter-spacing:-.05em;margin:8px 0 12px}h1 em{font-style:normal;color:var(--ac)}
+.tag{font-size:13px;color:var(--mu)}.art{width:100%;max-height:230px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--sf);border-radius:22px;padding:18px}.card h2{font-size:17px;margin:0 0 10px;display:flex;justify-content:space-between}
+.card h2 span{font-size:13px;font-weight:400;color:var(--mu)}
+.it{background:var(--ra);border-radius:12px;padding:8px 12px;margin-top:8px;font-size:14px}.it small{display:block;color:var(--mu);font-size:13px}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.steps span{background:var(--ra);border-radius:99px;padding:4px 12px;font-size:13px}
+.b .hero{grid-template-columns:1fr;background:var(--bg);padding:8px 8px 0}.b .art{max-height:170px}.b .row{grid-template-columns:1fr}
+.c .hero{border-radius:30px}.c .row{grid-template-columns:2fr 1fr 1fr}
+@media(max-width:860px){.app{grid-template-columns:1fr;padding:12px}nav{display:flex;flex-wrap:wrap}nav b{width:100%}nav a.sep{margin-top:0}.hero,.row,.c .row{grid-template-columns:1fr;padding-left:0}.hero{padding:22px}}
+</style></head><body class="a"><div class="pick"><button data-v="a">A 아침 신문</button><button data-v="b">B 새벽 창</button><button data-v="c">C 거름망</button><button id="dk">라이트 / 다크</button></div>
+<div class="app"><nav></nav><main></main></div><script>
+const D={"co": [{"c": "insurance", "t": "신속민원 처리 1.1일→0.5일…한화생명, '고객신뢰혁신TF' 1년 성과", "s": "한화생명 고객신뢰혁신TF 1년 성과, 신속민원 처리기간 1.1일에서 0.5일로 단축"}, {"c": "insurance", "t": "종신 보험료 후반 20%로 낮추고 건강·재가요양 넓혔다…NH농협생명 새해 주력 라인", "s": "NH농협생명, 1월부터 종신 후반 보험료 20%로 낮추고 건강·재가요양 보장 확대"}, {"c": "insurance", "t": "새해부터 보험설계사 수수료 4년 분급…계약 유지율 높인다", "s": "새해부터 보험설계사 판매수수료 최대 7년 분급 시행, 계약 유지율 제고 목적"}, {"c": "insurance", "t": "[단독] 내년 1월 4년 분급 수수료테이블 나왔다…지급방식만 6가지, GA별 유불리", "s": "내년 1월 4년 분급 수수료테이블 윤곽, 지급방식 6가지로 GA별 유불리 달라"}], "fa": [{"c": "econsoc", "t": "소매판매 두 달째 감소...\"고물가·고금리, 소비심리 위축\" / YTN", "s": "11월 소매판매 두 달째 감소, 고물가·고금리에 소비심리 위축"}, {"c": "hot", "t": "코스피, 1.16% 내려 5,177로 올해 마감…연간 상승률 22.9%", "s": "코스피, 올해 마지막 거래일 1.16% 내린 5,177로 마감…연간 22.9% 상승"}], "n": {"co": 25, "fa": 10, "all": 35}};
+const ic={Home:'M4 11l8-7 8 7M6 10v10h12V10',회사:'M5 21V5h10v16M15 10h4v11M8 9h4M8 13h4M3 21h18',가족:'M8 11a3 3 0 100-6 3 3 0 000 6zM16 12a2.5 2.5 0 100-5M3 20c0-3 2-5 5-5s5 2 5 5M15 15c3 0 6 1 6 5',종합:'M12 3l9 5-9 5-9-5zM3 13l9 5 9-5','지난 자료':'M4 7h16M4 7v12h16V7M9 11h6',매뉴얼:'M5 4h10a4 4 0 014 4v12H9a4 4 0 01-4-4zM5 16h14',관리:'M4 7h10M18 7h2M4 17h4M12 17h8M16 5v4M10 15v4'};
+const svg=p=>`<svg class="i" viewBox="0 0 24 24"><path d="${p}"/></svg>`;
+const nav=()=>'<b>뉴스 자료 Report</b>'+Object.entries(ic).map(([n,p],i)=>`<a class="${i==0?'on':''} ${n=='매뉴얼'?'sep':''}">${svg(p)}${n}</a>`).join('');
+const art={
+a:`<svg class="art" viewBox="0 0 320 200"><circle cx="232" cy="66" r="44" fill="var(--a1)"/><rect x="40" y="62" width="190" height="124" rx="14" fill="var(--ra)"/><rect x="58" y="80" width="90" height="14" rx="7" fill="var(--ac)"/><g fill="var(--a2)"><rect x="58" y="108" width="70" height="52" rx="8"/><rect x="142" y="108" width="70" height="7" rx="3.5"/><rect x="142" y="124" width="70" height="7" rx="3.5"/><rect x="142" y="140" width="50" height="7" rx="3.5"/></g><path d="M246 140h40v24a20 20 0 01-40 0z" fill="var(--a2)"/><path d="M258 128q-6-8 0-16M274 128q-6-8 0-16" fill="none" stroke="var(--a2)" stroke-width="5" stroke-linecap="round"/></svg>`,
+b:`<svg class="art" viewBox="0 0 900 180"><path d="M330 150a120 120 0 01240 0z" fill="var(--a1)"/><path d="M390 150a60 60 0 01120 0z" fill="var(--a2)"/><rect x="0" y="148" width="900" height="6" rx="3" fill="var(--a2)"/><g fill="var(--sf)"><rect x="90" y="78" width="150" height="56" rx="14"/><rect x="660" y="78" width="150" height="56" rx="14"/></g><g fill="var(--ac)"><rect x="108" y="94" width="80" height="8" rx="4"/><rect x="678" y="94" width="80" height="8" rx="4"/></g><g fill="var(--a1)"><rect x="108" y="112" width="112" height="7" rx="3"/><rect x="678" y="112" width="112" height="7" rx="3"/></g></svg>`,
+c:`<svg class="art" viewBox="0 0 320 220"><g fill="var(--a2)"><rect x="40" y="14" width="34" height="22" rx="6"/><rect x="92" y="4" width="34" height="22" rx="6"/><rect x="146" y="18" width="34" height="22" rx="6"/><rect x="200" y="2" width="34" height="22" rx="6"/><rect x="250" y="20" width="34" height="22" rx="6"/></g><path d="M30 62h260l-96 76v30h-68v-30z" fill="var(--a1)"/><g fill="var(--ac)"><rect x="96" y="180" width="38" height="26" rx="7"/><rect x="142" y="180" width="38" height="26" rx="7"/><rect x="188" y="180" width="38" height="26" rx="7"/></g></svg>`};
+const copy={a:['평일 아침, 8시 전에','오늘 아침에<br><em>읽을 만큼만</em>','보험과 AI, 그리고 생활에 닿는 소식을 골라 한 줄로 드립니다.'],
+b:['2026. 12. 31 (목) 07:15 게시','하루를 열기 전<br><em>먼저 살펴본 소식</em>','최근 24시간의 뉴스와 공공자료에서 골랐습니다.'],
+c:['모으고, 거르고, 남기고','많이 모아<br><em>적게 보여드립니다</em>','홍보성 기사와 한쪽 주장만 담긴 기사는 걸러냅니다.']};
+const it=x=>`<div class="it">${x.t}<small>${x.s}</small></div>`;
+const card=(n,c,l)=>`<section class="card"><h2>${n}<span>${c}</span></h2>${l.map(it).join('')}</section>`;
+const all=[D.co[0],D.co[1],D.fa[0]];
+function show(v){const dk=document.body.classList.contains('dk');document.body.className=v+(dk?' dk':'');
+const [g,h,p]=copy[v];const txt=`<div><span class="tag">${g}</span><h1>${h}</h1><p>${p}</p><button class="go">오늘 자료 보기</button>${v=='c'?'<div class="steps"><span>수집 06:13</span><span>선별 07:13</span><span>8시 전 발송</span></div>':''}</div>`;
+document.querySelector('main').innerHTML=`<div class="hero">${v=='b'?art[v]+txt:txt+art[v]}</div><div class="row">${card('회사',D.n.co+'건 · 공유',D.co.slice(0,v=='b'?3:2))}${card('가족',D.n.fa+'건 안팎',D.fa)}${card('종합',D.n.all+'건 · 나만',all.slice(0,v=='b'?3:2))}</div>`;
+document.querySelectorAll('[data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v==v))}
+document.querySelector('nav').innerHTML=nav();document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>show(b.dataset.v));
+document.querySelector('#dk').onclick=()=>document.body.classList.toggle('dk');show(location.hash.slice(1)||'a');
+</script></body></html>

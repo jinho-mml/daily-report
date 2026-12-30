@@ -73,8 +73,8 @@ async function send() {
   const file = `data/daily/${date}.json`;
   if (!fs.existsSync(path.join(DIR, '..', 'daily', `${date}.json`))) { console.log(`KAKAO: ${date} 결과 파일이 없어 보내지 않습니다.`); return; }
   const day = read(file);
-  const { groups, categories } = read('config/groups.json');
-  const messages = groups.filter((g) => g.status !== 'archived' && g.kakao?.enabled).map((g) => messageFor(g, day, categories, site.url)).filter(Boolean);
+  const config = read('config/groups.json');
+  const messages = config.groups.filter((g) => g.status !== 'archived' && g.kakao?.enabled).map((g) => messageFor(g, day, config, site.url)).filter(Boolean);
   if (!messages.length) { console.log('KAKAO: 보낼 그룹이 없습니다.'); return; }
   if (flag('dry')) { messages.forEach((m) => console.log(`--- ${m.group}\n${m.text}\n(${m.text.length}자) 버튼 → ${m.url}\n`)); return; }
   needKeys();

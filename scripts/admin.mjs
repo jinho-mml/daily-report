@@ -11,10 +11,10 @@ const gitExe = ['git', 'C:\\Program Files\\Git\\cmd\\git.exe'].find((g) => spawn
 const git = (...args) => spawnSync(gitExe, args, { cwd: ROOT, encoding: 'utf8' });
 const openBrowser = () => { if (!flag('no-open')) spawnSync('cmd', ['/c', 'start', '', URL_]); };
 
-// 저장한 설정을 GitHub에도 올려 웹 화면과 맞춘다. 실패해도 파일은 저장되어 09시 작업에 적용된다.
+// 저장한 설정을 GitHub에도 올려 웹 화면과 맞춘다. 실패해도 파일은 저장되어 다음 게시에 적용된다.
 async function publish(rel) {
   if (flag('no-push')) return 'GitHub에는 올리지 않았습니다.';
-  const later = '09시 작업에는 적용되지만 GitHub에는 올리지 못했습니다';
+  const later = '이 노트북에는 저장됐지만 GitHub에는 올리지 못했습니다';
   if (!gitExe) return `${later}(Git 없음).`;
   if (spawnSync(process.execPath, ['scripts/precheck.mjs'], { cwd: ROOT }).status !== 0) return `${later}(올리기 전 점검에서 걸림: node scripts/precheck.mjs).`;
   git('add', rel);

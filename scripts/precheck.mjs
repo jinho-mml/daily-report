@@ -5,6 +5,8 @@ import path from 'node:path';
 import { ROOT } from './lib/store.mjs';
 
 const ignoreFile = fs.readFileSync(path.join(ROOT, '.gitignore'), 'utf8').split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
+// 이 노트북에서만 제외한 파일(.git/info/exclude)도 올라가지 않으므로 검사하지 않는다
+try { ignoreFile.push(...fs.readFileSync(path.join(ROOT, '.git', 'info', 'exclude'), 'utf8').split(/\r?\n/).map((l) => l.trim().replace(/^\//, '')).filter((l) => l && !l.startsWith('#'))); } catch { /* 없음 */ }
 const ignored = (rel) => ignoreFile.some((p) => (p.endsWith('/') ? rel.startsWith(p) || rel.includes(`/${p}`) : rel === p || rel.endsWith(`/${p}`)));
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
   const full = path.join(dir, e.name);
@@ -20,7 +22,7 @@ const rules = [
   ['32자리 16진수(카카오 키 형식)', /\b[0-9a-f]{32}\b/],
   ['이메일 주소', /[\w.+-]+@(?!users\.noreply\.github\.com|example\.)[\w-]+\.[\w.-]+/],
   ['내 PC 경로', /[A-Za-z]:\\(Users|Web)\\/],
-  ['키 이름 뒤에 값이 있음', /(API_KEY|SECRET|TOKEN)\s*=\s*\S{8,}/],
+  ['키 이름 뒤에 값이 있음', /(API_KEY|SECRET|TOKEN)\s*=\s*(?!%s)\S{8,}/],
 ];
 const problems = [];
 for (const rel of walk(ROOT)) {

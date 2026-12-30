@@ -1,10 +1,10 @@
 {
-  "name": "데일리 자료 리포트",
+  "name": "뉴스 자료 Report",
   "short_name": "자료리포트",
   "start_url": "./",
   "display": "browser",
   "background_color": "#ffffff",
-  "theme_color": "#5e6ad2",
+  "theme_color": "#eef1f7",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
