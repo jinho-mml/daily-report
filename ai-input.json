@@ -1,0 +1,1932 @@
+{
+ "inputId": "bd8ff76b1f",
+ "date": "2026-12-31",
+ "since": "2026-12-29T21:45:36.940Z",
+ "categories": [
+  {
+   "id": "insurance",
+   "name": "보험업계",
+   "guide": "보험사·보험상품·보험제도·인슈테크"
+  },
+  {
+   "id": "ai",
+   "name": "AI",
+   "guide": "AI 기술·산업·정책"
+  },
+  {
+   "id": "econsoc",
+   "name": "국내외 경제/사회 등",
+   "guide": "경제·금융·사회, 국내 매체가 보도한 해외 소식"
+  },
+  {
+   "id": "hot",
+   "name": "핫이슈",
+   "guide": "보험·AI가 아니면서 3곳 이상 매체가 함께 다룬 이슈"
+  },
+  {
+   "id": "etc",
+   "name": "기타",
+   "guide": "위에 들지 않는 자료"
+  }
+ ],
+ "limits": {
+  "me": {
+   "target": 25,
+   "targetMin": 10,
+   "youtubeMax": 2,
+   "includes": [
+    "work",
+    "family"
+   ],
+   "categoryRules": {
+    "insurance": {
+     "guide": "빠짐없이 충실히 찾아 넣는다. 생명보험사 소식을 먼저 둔다. 사회공헌·협약 같은 홍보성 소식은 회사와 관계없이 넣지 않는다. 퇴직연금 소식은 넣지 않는다."
+    },
+    "ai": {
+     "guide": "빠짐없이 충실히 찾아 넣는다. 보험사의 AI 도입 기사를 맨 먼저 두고, 생명보험 > 손해보험 순으로 한다."
+    },
+    "econsoc": {
+     "max": 3,
+     "guide": "대화에 필요한 아주 중요한 것만. 없으면 비운다."
+    },
+    "hot": {
+     "max": 2,
+     "guide": "사회적으로 크게 화제인 것만. 없으면 비운다."
+    }
+   }
+  },
+  "work": {
+   "target": 10,
+   "targetMin": 6,
+   "categoryRules": {
+    "insurance": {
+     "max": 6,
+     "guide": "나 그룹과 같은 기준으로 가장 중요한 순서부터. 생명보험사 소식을 먼저 둔다. 사회공헌·협약 같은 홍보성 소식과 퇴직연금 소식은 넣지 않는다."
+    },
+    "ai": {
+     "max": 3,
+     "guide": "나 그룹과 같은 기준으로 가장 중요한 순서부터. 보험사의 AI 도입 기사를 맨 먼저 둔다(생명보험 > 손해보험)."
+    },
+    "econsoc": {
+     "max": 1,
+     "guide": "대화에 필요한 아주 중요한 것만. 없으면 비운다."
+    },
+    "hot": {
+     "max": 1,
+     "guide": "사회적으로 크게 화제인 것만. 없으면 비운다."
+    }
+   }
+  },
+  "family": {
+   "target": 5,
+   "targetMin": 3,
+   "youtubeMax": 1,
+   "categoryRules": {
+    "econsoc": {
+     "guide": "가정과 생활에 영향이 큰 경제·사회 소식만. 여러 매체가 함께 다룬 큰 소식을 먼저. 보험·AI 업계 소식, 연예·스포츠·개별 사건 사고는 넣지 않는다."
+    },
+    "hot": {
+     "max": 1,
+     "guide": "사회적으로 크게 화제인 소식만. 없으면 비운다. 경제/사회 뒤에 이어 붙이며 카테고리 표시는 하지 않는다."
+    }
+   },
+   "onlyCategories": [
+    "econsoc",
+    "hot"
+   ]
+  }
+ },
+ "summary": {
+  "me": {
+   "collected": 8199,
+   "fresh": 1644,
+   "excluded": 280,
+   "duplicates": 13,
+   "aiInput": 80,
+   "withKeyword": 61,
+   "perBucket": {
+    "ai": 30,
+    "insurance": 35,
+    "other": 15
+   },
+   "perSource": {
+    "insjournal": 14,
+    "fins": 9,
+    "fsc": 3,
+    "msit": 10,
+    "insweek": 2,
+    "insnews": 10,
+    "yt-jtbc": 2,
+    "yt-kbs": 8,
+    "yt-sbs": 2,
+    "kbanker": 2,
+    "zdnet": 3,
+    "yt-ytn": 5,
+    "yt-yonhaptv": 4,
+    "hankyung": 3,
+    "yonhap": 2,
+    "etnews": 1
+   }
+  },
+  "work": {
+   "collected": 1812,
+   "fresh": 357,
+   "excluded": 33,
+   "duplicates": 4,
+   "aiInput": 80,
+   "withKeyword": 59,
+   "perBucket": {
+    "ai": 30,
+    "insurance": 35,
+    "other": 15
+   },
+   "perSource": {
+    "insjournal": 14,
+    "fins": 9,
+    "fsc": 3,
+    "msit": 10,
+    "insweek": 2,
+    "insnews": 10,
+    "kbanker": 7,
+    "zdnet": 6,
+    "hankyung": 5,
+    "etnews": 3,
+    "yonhap": 9,
+    "jtbc": 2
+   }
+  },
+  "family": {
+   "collected": 7189,
+   "fresh": 1471,
+   "excluded": 252,
+   "duplicates": 13,
+   "aiInput": 30,
+   "withKeyword": 16,
+   "perSource": {
+    "yt-jtbc": 6,
+    "yt-kbs": 7,
+    "yt-sbs": 1,
+    "yt-mbc": 2,
+    "yt-ytn": 7,
+    "yt-yonhaptv": 6,
+    "yonhap": 1
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "dbca24186b",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34761",
+   "title": "‘행동하는 AI’ 금융권 상륙...내년 1분기 이체·결제부터 여행자보험 추천·가입까지 단계적 실증",
+   "lead": "단순 업무 보조를 넘어 스스로 판단하고 거래까지 실행하는 ‘AI 에이전트’가 내년 1분기부터 국내 금융권에 단계적으로 도입된다. 초기에는 본인계",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T12:28:29.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 10.871034000771605,
+   "focus": 6,
+   "bucket": "ai"
+  },
+  {
+   "id": "4bea3c6611",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111188",
+   "title": "AI가 보험 추천부터 가입까지…내년 하반기 실증 추진",
+   "lead": "금융당국이 인공지능(AI) 에이전트를 활용한 금융상품 추천·가입 실증을 추진하면서 보험업계의 AI 활용 영역도 확대될 전망이다.여행자보험 등 저",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-30T11:16:26.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 10.854355760030863,
+   "focus": 6,
+   "bucket": "ai"
+  },
+  {
+   "id": "14c7a90931",
+   "url": "https://www.fsc.go.kr/no010101/88495",
+   "title": "금융 분야 AI 에이전트의 안전한 도입을 위해 단계적으로 실증하겠습니다. - 「민관합동 금융권 AX 추진단」 제1차 회의 개최",
+   "lead": "",
+   "source": "fsc",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 6.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "89fbc0007a",
+   "url": "https://www.fsc.go.kr/no010101/88497",
+   "title": "보험계약을 장기간 유지할 유인이 강화되도록 ’27.1.1일부터 판매수수료 분급제가 시행됩니다.",
+   "lead": "",
+   "source": "fsc",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5727739699074075,
+   "bucket": "insurance"
+  },
+  {
+   "id": "e9084f30b5",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188175",
+   "title": "(보도참고) 대한민국 프론티어AI 기술 선도 도전 본격화",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "dcb2d0bfc3",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188174",
+   "title": "(보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "dc38cd0f12",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188171",
+   "title": "글로벌 최상위 AI 개발부터 R&D 성과 창출까지, ‘대체불가 대한민국’ 실현에 속도",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "e4227aff65",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188168",
+   "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "3886514f11",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188167",
+   "title": "과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "5eb921db59",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188177",
+   "title": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-30T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.9061073032407407,
+   "bucket": "ai"
+  },
+  {
+   "id": "51f4dc7dd2",
+   "url": "https://www.fsc.go.kr/no010101/88494",
+   "title": "장병내일준비적금, 목돈 마련을 넘어 신용을 쌓는 자산으로 활용됩니다. - 성실납입정보를 활용한 신용가점 부여 추진",
+   "lead": "",
+   "source": "fsc",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5727739699074075,
+   "bucket": "insurance"
+  },
+  {
+   "id": "78e6f4350c",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188176",
+   "title": "딥테크 사업화를 선도하는 우수 기업부설연구소 30개 지정",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "e62618a501",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188170",
+   "title": "과기정통부, 국가 안보ㆍ국민 안전ㆍ혁신 서비스 촉진 등을 위한 ‘27년도 공공용 주파수 34건 공급",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "692cd46473",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188169",
+   "title": "과기정통부, ’26년 하반기 생활제품‧환경 전자파 측정결과 공개",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "198578971b",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188166",
+   "title": "연구실에서 온 양자칩, ‘양자세대’ 기획전에서 만난다",
+   "lead": "",
+   "source": "msit",
+   "kind": "doc",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 0.5727739699074075,
+   "bucket": "ai"
+  },
+  {
+   "id": "b59451b6dc",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73596",
+   "title": "한화생명, ‘고객신뢰혁신TF’ 성과공유회 개최",
+   "lead": "[보험신보 오윤환 기자] 한화생명은 지난 29일 서울 여의도에 위치한 63빌딩에서 ‘고객신뢰혁신TF’ 성과공유회를 열고 1년여간의 개선 내용을 ",
+   "source": "insweek",
+   "kind": "news",
+   "publishedAt": "2026-12-30T15:44:01.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.916296346450617,
+   "outlets": 2,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "2927cb603b",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111198",
+   "title": "현대해상, 운전자보험 가입자 변호사 선택권 확대",
+   "lead": "현대해상은 대한변호사협회와 자동차사고 변호사선임 법률서비스 운영 및 보험소비자 선택권 확대를 위한 업무협약(MOU)을 체결했다고 30일 밝혔다.",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-30T15:26:41.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.912284000771605,
+   "outlets": 2,
+   "prio": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "8a3f6513e6",
+   "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73593",
+   "title": "삼성생명, ‘제43회 전국 초등학교 왕중왕전 탁구대회’ 개최",
+   "lead": "[보험신보 오윤환 기자] 삼성생명은 지난 29일부터 이틀간 ‘삼성생명배 제43회 전국 초등학교 우수선수 초청 왕중왕전 탁구대회’를 경기도 용인시",
+   "source": "insweek",
+   "kind": "news",
+   "publishedAt": "2026-12-30T14:54:33.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.904845729166667,
+   "outlets": 3,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "a3925a747b",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94751",
+   "title": "한화생명, 신속민원 처리기간 절반으로 단축 성과",
+   "lead": "한화생명이 고객 민원 처리 절차를 개선해 신속민원 평균 처리기간을 기존 하루 남짓에서 반나절 수준으로 단축했다. 소비자 의견을 반영한 보험약관 ",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T11:02:52.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.851215327932099,
+   "outlets": 2,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "83413f6767",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94749",
+   "title": "삼성생명, 전국 초등학교 ‘탁구 왕중왕전’ 개최… 유망주 80명 참가",
+   "lead": "삼성생명이 국내 초등학교 탁구 유망주들의 기량을 겨루는 전국 왕중왕전 대회를 개최했다. 1984년 시작된 이 대회는 유승민과 이상수 등 국가대표",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T09:30:59.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.829946037808641,
+   "outlets": 2,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "16ee3e215c",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111184",
+   "title": "한화생명, 신속민원 처리기간 1.1일→0.5일 단축",
+   "lead": "한화생명은 ‘1-Day 신속민원처리’ 제도 시행 이후 신속민원의 평균 처리기간이 기존 1.1일에서 0.5일로 단축됐다고 30일 밝혔다.한화생명은",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-30T09:22:24.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.827959155092593,
+   "outlets": 3,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "be4b288111",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34747",
+   "title": "신속민원 처리 1.1일→0.5일…한화생명, '고객신뢰혁신TF' 1년 성과",
+   "lead": "보험 계약서류나 증명서 관련 민원을 낸 고객이 답을 기다리는 시간이 하루 남짓에서 반나절로 줄었다.한화생명은 '1-Day 신속민원처리' 제도를 ",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T09:21:13.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.827685235339507,
+   "outlets": 3,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "daa2c6f2cc",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34745",
+   "title": "\"한국 탁구 에이스의 등용문\"…삼성생명, 제43회 초등학교 왕중왕전 개최",
+   "lead": "삼성생명은 '삼성생명배 제43회 전국 초등학교 우수선수 초청 왕중왕전 탁구대회(이하 왕중왕전)'를 2026년 12월 29일부터 30일까지 이틀간",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T09:03:57.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 8.82368832175926,
+   "outlets": 2,
+   "prio": 6,
+   "bucket": "insurance"
+  },
+  {
+   "id": "edbfa60cd3",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34775",
+   "title": "[4년 분급 준비 이모저모] 시행 D-2, 수수료·시책도 모르고 새해 영업할 판…보험사·GA 우왕좌왕",
+   "lead": "보험 판매수수료 4년 분급제 시행이 불과 이틀 앞으로 다가왔지만 보험사와 GA(법인보험대리점)은 여전히 수수료·시책 테이블을 놓고 우왕좌왕하고 ",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T15:21:29.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 6.911080297067901,
+   "bucket": "insurance"
+  },
+  {
+   "id": "6b5a6a3efc",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94761",
+   "title": "[2027 달라지는 보험제도 ①] 가입한 특약만 담은 ‘맞춤형 약관’ 확대… 놓친 실손보험금도 찾는다",
+   "lead": "2027년 새해부터 가입한 특약만 담은 맞춤형 보험약관이 확대되고, 최근 3년간 청구하지 않은 실손의료보험금을 앱(App)에서 확인할 수 있게 ",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T15:20:21.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 6.910817951388889,
+   "bucket": "insurance"
+  },
+  {
+   "id": "a72b4b7049",
+   "url": "https://www.youtube.com/watch?v=qBd9HlAjglI",
+   "title": "[풀영상/현장] [속보] 방미통위, 유진 YTN 최다액출자자 변경승인처분 취소 (26.12.30)/ JTBC News",
+   "lead": "방송미디어통신위원회가 30일 제62차 전체회의를 열고 유진이엔티에 대한 YTN 최다액출자자 변경승인 처분을 직권취소하기로 의결했습니다. 지난 2",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T09:34:36.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 6.830783229166666,
+   "outlets": 4,
+   "bucket": "other"
+  },
+  {
+   "id": "8abeb865d3",
+   "url": "https://www.youtube.com/watch?v=RPR71pkzrL0",
+   "title": "[이슈] 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"/2026년 12월 30일(수)/KBS",
+   "lead": "김정은 북한 국무위원장이 도널드 트럼프 미국 대통령에 대해 \"아직도 좋은 감정을 가지고 있다\"면서 \"미국이 대조선 적대시 정책을 철회한다면 미국",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T05:54:04.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 6.779733846450617,
+   "outlets": 4,
+   "bucket": "other"
+  },
+  {
+   "id": "51b5c6800c",
+   "url": "https://www.youtube.com/watch?v=IE-ujJZhcDA",
+   "title": "김정은 \"트럼프엔 좋은 감정..한국은 무조건 배척\" / SBS 12시뉴스",
+   "lead": "〈앵커〉 김정은 북한 국무위원장이 트럼프 미국 대통령에게 여전히 좋은 감정을 갖고 있지만, 대미 강경 기조에는 변함이 없다고 밝혔습니다. 한국은",
+   "source": "yt-sbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T03:15:57.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 6.743132766203704,
+   "outlets": 4,
+   "bucket": "other"
+  },
+  {
+   "id": "5a98f0dbf5",
+   "url": "https://www.youtube.com/watch?v=pLVomu8vg0U",
+   "title": "[속보] 방미통위, 유진이엔티 YTN 최다액출자자 변경승인 직권 취소/2026년 12월 30일(화)/KBS",
+   "lead": "방미통위는 오늘(30일) 경기도 정부과천청사에서 제62차 회의를 열고 유진이엔티의 YTN 최다액출자자 변경승인처분을 취소하기로 의결했다고 밝혔습",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T21:03:07.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.990162087191358,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "1ef2469ffc",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94781",
+   "title": "금융권 AI 에이전트 도입 본격화… 이체·결제부터 단계적 실증",
+   "lead": "금융당국이 고객을 대신해 계좌이체와 결제, 금융상품 추천·가입 등을 수행하는 인공지능 에이전트(AI Agent)의 도입을 본격화한다. 위험도가 ",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T18:27:31.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.95414356867284,
+   "bucket": "ai"
+  },
+  {
+   "id": "752a9ae3c1",
+   "url": "https://www.youtube.com/watch?v=1VpKoZriXtw",
+   "title": "세계 최초 '커피믹스' 개발한 김재명 동서 명예회장 별세…향년 104세｜지금 이 뉴스",
+   "lead": "📢 지금, 이슈의 현장을 실시간으로! ☞JTBC 모바일라이브 시청하기 https://www.youtube.com/@jtbc_news/strea",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T15:31:51.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.913479988425926,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "08998a0a24",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94774",
+   "title": "자동차손해배상진흥원, 공제조합 보험사기 대응 강화",
+   "lead": "자동차손해배상진흥원(이하 자배원)이 자동차 공제조합의 보험사기 대응 역량 강화에 나섰다. 조직화·지능화되는 보험사기에 대응하기 위해 공제조합 간",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T15:21:47.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.911149741512346,
+   "bucket": "insurance"
+  },
+  {
+   "id": "76bd632194",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226806",
+   "title": "BNK금융, 금융권 최초 국산 AI반도체 도입... AX전환 본격화",
+   "lead": "BNK금융그룹(회장 빈대인)은 금융지주 및 은행권 최초로 국산 AI 반도체를 탑재한 서버를 도입하고, 금융 업무 전반에 AI 활용을 확대한다고 ",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-30T14:03:27.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.893017025462963,
+   "bucket": "ai"
+  },
+  {
+   "id": "f9ce65212d",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34770",
+   "title": "종신 보험료 후반 20%로 낮추고 건강·재가요양 넓혔다…NH농협생명 새해 주력 라인업",
+   "lead": "오는 1월부터 NH농협생명의 ‘투스텝NH종신보험’이나 ‘건강채움NH암종신보험’ 스마트페이형에 가입하면 납입 후반부인 제2납입기간에는 초기 월 보",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T14:01:39.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.8926003587962965,
+   "bucket": "insurance"
+  },
+  {
+   "id": "6d4b71a035",
+   "url": "https://zdnet.co.kr/view/?no=20261230224019",
+   "title": "포스코DX-더존비즈온, 피지컬 AI·ERP 결합해 제조 AX 박차",
+   "lead": "[지디넷코리아]포스코DX와 더존비즈온이 피지컬 인공지능(AI)과 에이전틱 AI 기술을 전사적자원관리(ERP) 시스템에 결합해 제조기업 AI 전환",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-30T13:40:30.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.887704525462963,
+   "bucket": "ai"
+  },
+  {
+   "id": "618ec84d7e",
+   "url": "https://www.youtube.com/watch?v=yGeMUGweQwI",
+   "title": "'9천' 찍었던 코스피 5177.8로 마감...연간 상승률 22.9% / YTN",
+   "lead": "[앵커] 코스피가 올해 마지막 거래일에 1% 넘게 하락, 5천177로 마감했습니다. 한때 9천을 돌파하기도 했던 코스피는 고점 대비 40% 넘게",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T13:32:57.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.885956840277778,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "5bf4b367e4",
+   "url": "https://www.youtube.com/watch?v=koufLCMRqX8",
+   "title": "김정은 “트럼프에 좋은 감정…한국은 철저히 배척” [9시 뉴스] / KBS 2026.12.30.",
+   "lead": "김정은 북한 국무위원장이 미국의 쿠바 공습을 강하게 비난하고, 그래서 핵을 가져야 한다는 논리를 펼쳤습니다. 다만, 트럼프 대통령에겐 호감을 갖",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T12:33:22.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.872164402006173,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "39fd4f6a8d",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94744",
+   "title": "글로벌 보험 M&A 건수 줄고 대형화… 국내 보험사 해외진출 전략 재점검",
+   "lead": "글로벌 보험시장의 인수·합병(M&A) 거래 건수는 줄어드는 반면 일부 대형 거래에 자금이 집중되고 있다. 국내 보험사도 해외 보험사 인수와 지분",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T12:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.864440636574074,
+   "bucket": "insurance"
+  },
+  {
+   "id": "426680e069",
+   "url": "https://zdnet.co.kr/view/?no=20261230203239",
+   "title": "SK하이닉스, ASML서 '9.3조' DUV 노광장비 도입",
+   "lead": "[지디넷코리아]SK하이닉스가 네덜란드 ASML로부터 9조 3135억원(65억 3000만 유로) 규모 심자외선(DUV) 노광장비를 도입한다고 30",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-30T11:51:21.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.862438321759259,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "543fd2cf90",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111190",
+   "title": "[단독] 금융당국, 내달 보험사 판매수수료 전수조사",
+   "lead": "금융당국이 보험 판매수수료 분급제 시행에 맞춰 내년 1월 보험사들의 수수료 지급체계에 대한 전수조사에 나선다.제도 시행 전후 보험상품의 예정신계",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-30T11:39:16.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.859641253858024,
+   "bucket": "insurance"
+  },
+  {
+   "id": "20c65df439",
+   "url": "https://www.youtube.com/watch?v=ax6oz0dx8CI",
+   "title": "방미통위, YTN 최다액출자자 변경승인처분 취소 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "방송미디어통신위원회가 윤석열 정부 당시 이뤄진 YTN 최대주주 변경 승인을 약 2년 11개월 만에 직권으로 취소했습니다. 방미통위는 오늘(30일",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T11:04:45.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.851651284722222,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "dd50ebf9cd",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111187",
+   "title": "분급제 앞둔 보험설계사…소득세 완화 ‘작은 위안’",
+   "lead": "내년 보험 판매수수료 분급제 시행으로 보험설계사들의 초기 소득 감소가 우려되는 가운데, 정부의 소득세 부담 완화 방안이 작은 위안이 될 전망이다",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-30T11:00:53.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.8507562229938275,
+   "bucket": "insurance"
+  },
+  {
+   "id": "8750d94f45",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34760",
+   "title": "새해에도 안 풀리는 보험금 한도…도수치료 350만원·50회, ‘보험의 1년’은 따로 있다",
+   "lead": "2026년이 저물고 새해가 다가오지만 보험금의 연간 보장한도까지 새로 적용되는 것은 아니다. 보험약관에서 정한 ‘1년’이 달력상의 1년과 반드시",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T10:58:52.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.850289402006172,
+   "bucket": "insurance"
+  },
+  {
+   "id": "0ae2ba7727",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94747",
+   "title": "NH농협손해보험, 차기 대표이사에 김철회 부사장 최종 추천",
+   "lead": "NH농협손해보험 차기 대표이사 최종후보로 김철회 사업추진1부문 부사장이 추천됐다. 농축협 영업채널 관리 경험과 상호금융·마케팅 분야의 전문성을 ",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T09:29:13.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.829537087191358,
+   "outlets": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "fe518c7414",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34748",
+   "title": "글로벌 보험 M&A ‘초대형 딜’ 재편···“국내 보험사, 지배권 넘어 재보험·제휴 다변화해야”",
+   "lead": "국내 보험시장의 포화로 성장 한계가 뚜렷해지는 가운데, 국내 보험사들의 해외 인수·합병(M&A)과 지분투자가 본격적인 대형화 국면에 접어들었다.",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T09:20:42.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.827565636574074,
+   "bucket": "insurance"
+  },
+  {
+   "id": "0f4ec46e3d",
+   "url": "https://www.youtube.com/watch?v=5sMXpP3HfNY",
+   "title": "“3번 이상 전화하면 즉시 종료”…정부 ‘AI 에이전트 상담’ 가이드라인 발표 / KBS 2026.12.30.",
+   "lead": "각종 공공기관으로 AI 에이전트들이 걸어오는 상담전화가 급증하자 정부가 '긴급 가이드라인'을 발표했습니다. 세 번 이상 반복적으로 전화를 걸거나",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T09:13:48.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 4.825968414351852,
+   "bucket": "ai"
+  },
+  {
+   "id": "ef98bcafe3",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34746",
+   "title": "10대 자살률 4.3명→8.7명…생명보험재단, '희소성' 자살예방 보고서",
+   "lead": "생명보험사회공헌재단(이사장 이장우, 이하 생명보험재단)이 '희소성'의 관점에서 한국 사회의 자살 문제와 예방 전략을 모색한 '제4차 자살예방 라",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T09:10:50.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.82528168595679,
+   "bucket": "insurance"
+  },
+  {
+   "id": "205f8a1efd",
+   "url": "https://www.youtube.com/watch?v=9wspyj7WcxY",
+   "title": "김정은 \"트럼프에 좋은 감정…한국 철저히 배척\" [뉴스ON] 다시보기 2026년 12월 30일 / YTN",
+   "lead": "방송된 기사 내용은 YTN 홈페이지와 모바일 앱에서 확인하실 수 있습니다. ▶ YTN 뉴스보기 https://www.ytn.co.kr/ ▶ YT",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T08:48:42.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.820158229166667,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "ef8b19f4b3",
+   "url": "https://www.hankyung.com/article/2026123018311",
+   "title": "보험설계사 먹튀 방지…수수료 7년간 나눠 지급",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-30T08:29:48.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.815783229166667,
+   "bucket": "insurance"
+  },
+  {
+   "id": "be5dd9ff0a",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111180",
+   "title": "보험사 떠나는 산불 위험…美 캘리포니아의 선택은",
+   "lead": "미국 캘리포니아주에서 민영보험사가 부담해 온 산불위험을 공적 보험기관으로 이전하는 방안이 논의되고 있다.대형 산불에 따른 보험손실 증가로 민영보",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-30T07:06:49.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.796574124228395,
+   "bucket": "insurance"
+  },
+  {
+   "id": "24b8744ebb",
+   "url": "https://www.yna.co.kr/view/AKR20261230133700008",
+   "title": "코스피, 1.16% 내려 5,177로 올해 마감…연간 상승률 22.9%",
+   "lead": "(서울=연합뉴스) 곽윤아 기자 = 코스피가 올해 마지막 거래일인 30일 1% 넘게 하락해 5,100대에서 장을 마감했다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T06:37:02.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 4.7896798341049385,
+   "outlets": 3,
+   "bucket": "other"
+  },
+  {
+   "id": "f787585945",
+   "url": "https://www.etnews.com/20261230000146",
+   "title": "[제조 AX, 산업을 깨우다] 삼성정밀, 불량 찾아내는 AI에서 불량 예방하는 AI로",
+   "lead": "자동차 제동시스템 부품은 작은 조립 오류도 운전자의 안전에 직결된다. 스프링이 제대로 체결됐는지, 좌우 부품이 정확하게 조립됐는지 작업자가 일일",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T05:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.767218414351852,
+   "bucket": "ai"
+  },
+  {
+   "id": "e08e2f1089",
+   "url": "https://www.yna.co.kr/view/AKR20261230093200002",
+   "title": "새해부터 보험설계사 수수료 4년 분급…계약 유지율 높인다",
+   "lead": "(서울=연합뉴스) 강수련 기자 = 새해부터 보험 판매수수료를 설계사들에게 최대 7년에 걸쳐 나눠 지급하는 수수료 분급제가 시행된다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T03:00:01.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 4.739444494598765,
+   "bucket": "insurance"
+  },
+  {
+   "id": "e7e3e778af",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34749",
+   "title": "변호사 추천·직접선택…현대해상, 대한변호사협회와 운전자보험 MOU",
+   "lead": "현대해상(대표이사 이석현)은 2026년 12월 29일 서울 서초구 대한변호사협회 대회의실에서 대한변호사협회(협회장 김정욱)와 '자동차사고 변호사",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T09:28:42.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 3.8294174884259258,
+   "outlets": 2,
+   "prio": 4,
+   "bucket": "insurance"
+  },
+  {
+   "id": "9501b4a852",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111200",
+   "title": "GA 내부통제 평가 문턱 높아졌는데…세부 내역은 ‘깜깜’",
+   "lead": "금융감독원이 법인보험대리점(GA)의 내부통제 실태평가 기준을 대폭 강화한 가운데 평가 결과 통보 방식을 놓고 업계에서 아쉬움의 목소리가 나오고 ",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-31T06:16:41.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 3,
+   "bucket": "insurance"
+  },
+  {
+   "id": "25a7a9140f",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34728",
+   "title": "[보험저널 신년사] 다면적 변화의 파고 앞, 서로의 가치를 존중하며 더 큰 숲을 이룰 때",
+   "lead": "존경하는 보험인 가족 여러분, 그리고 변함없는 성원을 보내주시는 독자 여러분.2027년 정미년(丁未年) 새해 아침이 밝았습니다.먼저 지난 한 해",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-31T06:00:00.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 3,
+   "bucket": "insurance"
+  },
+  {
+   "id": "0a96588071",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34783",
+   "title": "금감원, 생·손보사 30일 긴급소집…내년 1월 ‘전 연령·전 납기’ 수수료·시책 점검 시사",
+   "lead": "4년 분급제 시행을 이틀 앞둔 30일 금융감독원이 생명·손해보험사 임원들을 각각 소집해 수수료·시책 지급 상황을 점검했다. 손보사 회의에서는 연",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-31T01:02:15.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 3,
+   "bucket": "insurance"
+  },
+  {
+   "id": "a484093ff9",
+   "url": "https://www.youtube.com/watch?v=0EHyq5dAkhQ",
+   "title": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능” / KBS 2026.12.31.",
+   "lead": "[앵커] 올해 마지막 미국 연방준비제도의 회의록이 공개됐습니다. 연준위원 대부분은 내년에 추가 금리 인상이 필요하다는데 뜻을 모은 거로 확인됐습",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T21:33:59.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 2.997307148919753,
+   "bucket": "other"
+  },
+  {
+   "id": "5a02a29204",
+   "url": "https://www.youtube.com/watch?v=oX0WNCs95tc",
+   "title": "성큼 다가온 'AI 시대' 속...훈풍 타고 수출 1조까지 / YTN",
+   "lead": "[앵커] 연간 수출이 1조 달러 고지를 넘기는 등, 2026년은 우리나라 경제에 많은 성과가 있던 한 해였습니다. 특히 우리 반도체 기업들이 A",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T21:17:17.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.993441408179012,
+   "bucket": "ai"
+  },
+  {
+   "id": "1c28fd48e5",
+   "url": "https://www.youtube.com/watch?v=1BdPYpdIK3Y",
+   "title": "[🔴이슈] AI 선정 2026년 KBS 10대 뉴스/2026년 12월 31일(목)/KBS",
+   "lead": "2026년 마지막 날인 오늘(31일) 인공지능(AI)이 올 한해 KBS 보도를 토대로 선정한 10대 뉴스를 전해드립니다. 다사다난했던 한 해, ",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T21:00:59.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.9896682600308644,
+   "bucket": "ai"
+  },
+  {
+   "id": "370695b8a5",
+   "url": "https://www.youtube.com/watch?v=ff_6uMtPLb0",
+   "title": "2026년 뒤흔든 'AI 커닝'…시험 공정성 확보 과제로 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "[앵커] 연말을 앞두고 AI를 활용한 시험 부정행위가 큰 사회적 논란이 됐습니다. 자격증 시험부터 수능에 이르기까지 시험 공정성에 대한 불신이 ",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T20:46:54.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.986408229166667,
+   "bucket": "ai"
+  },
+  {
+   "id": "ba6c2b2d30",
+   "url": "https://www.youtube.com/watch?v=FyMp_l7qqFk",
+   "title": "서울대 시험서 또 AI 부정행위…1개월 정학 처분 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "서울대가 올해 2학기 중간고사에서 인공지능(AI)을 활용해 부정행위를 한 컴퓨터공학부 소속 학생에게 1개월 유기정학 처분을 내렸습니다. 다만 대",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T20:19:05.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.97996918595679,
+   "bucket": "ai"
+  },
+  {
+   "id": "4131e3c684",
+   "url": "https://www.youtube.com/watch?v=P-4RpPebFbw",
+   "title": "방미통위, 유진 YTN 최대주주자격 취소...\"법적 대응\" / YTN",
+   "lead": "[앵커] 방송미디어통신위원회가 유진그룹의 YTN 최대주주 자격을 취소했습니다. 대주주인 유진 측은 즉각 가처분 소송을 내겠다고 밝혔고 언론노조 ",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T20:17:49.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 2.979675976080247,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "461d2ad198",
+   "url": "https://www.youtube.com/watch?v=LVgKc-su8xc",
+   "title": "소매판매 두 달째 감소...\"고물가·고금리, 소비심리 위축\" / YTN",
+   "lead": "[앵커] 지난달 산업생산이 한 달 만에 증가로 돌아섰지만 소매판매는 두 달째 감소세가 이어졌습니다. 대표적인 내수업종인 숙박음식점업은 부진한 흐",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T18:42:03.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 2.9575077662037037,
+   "bucket": "other"
+  },
+  {
+   "id": "14b2cca26a",
+   "url": "https://zdnet.co.kr/view/?no=20261231031003",
+   "title": "테스트뮤 AI, Linux와 macOS에서 GitHub Actions 워크플로 실행하는 TestMu Embody Runners 출시",
+   "lead": "[지디넷코리아] 호스트된 러너를 통해 워크플로 파일 한 줄만 변경하면 개발팀과 코딩 에이전트가 모든 커밋 테스트 가능 샌프란시스코 및 인도 노이",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-30T18:10:03.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.950100358796296,
+   "bucket": "ai"
+  },
+  {
+   "id": "8079c94f46",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111202",
+   "title": "북미 보험대리점 M&A 둔화…투자 잣대도 달라졌다",
+   "lead": "북미 보험대리점 인수·합병(M&A) 시장이 둔화하는 가운데 투자자들의 관심이 판매조직의 외형 확대에서 영업 성장의 질과 기술 역량으로 옮겨가고 ",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-30T17:11:59.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.9366590007716047,
+   "bucket": "insurance"
+  },
+  {
+   "id": "35102978a8",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34778",
+   "title": "보험저널 뉴스레터 [2026년 12월 30일]",
+   "lead": "보험저널 뉴스레터 [2026년 12월 30일]'카톡'으로 받아보려면 아래↓링크로 무료 회원 가입https://www.insjournal.co.k",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T16:04:32.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.921045574845679,
+   "bucket": "insurance"
+  },
+  {
+   "id": "9b64db854e",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226811",
+   "title": "보험 판매수수료, 내년부터 계약 유지 따라 나눠 준다",
+   "lead": "■ 핵심 한 줄내년부터 보험설계사 판매수수료 일부가 계약 유지기간에 따라 나눠 지급된다.계약 초기에 집중됐던 수수료 지급방식을 바꿔 보험계약을 ",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-30T15:53:49.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.918564864969136,
+   "bucket": "insurance"
+  },
+  {
+   "id": "4ae8bb17aa",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94766",
+   "title": "[2027 달라지는 보험제도 ②] 판매수수료 일부 4년 분급… 기본자본비율 규제 도입",
+   "lead": "2027년 새해부터 보험설계사 판매수수료 일부를 보험계약 유지 기간에 나눠 지급하는 분급제가 시행된다. 보험사기 전력자 등의 모집종사자 등록 제",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T15:21:16.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.9110301427469136,
+   "bucket": "insurance"
+  },
+  {
+   "id": "fa3463423d",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34772",
+   "title": "NH농협손보 차기 대표에 김철회 부사장 내정···‘내부 승진’으로 영업력·조직 안정 방점",
+   "lead": "NH농협손해보험 차기 대표이사 최종 후보에 김철회 사업추진1부문 부사장이 내정됐다. 현직 부사장의 내부 승진을 통해 조직의 연속성과 안정을 다지",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T14:41:17.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.901774741512346,
+   "outlets": 3,
+   "bucket": "insurance"
+  },
+  {
+   "id": "f421f83132",
+   "url": "https://www.youtube.com/watch?v=8bbxbaxLrJg",
+   "title": "공소청, '부당 유상증자' 최윤범 고려아연 회장 불기소 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "공소청이 경영권 분쟁 과정에서 부당 유상증자 혐의로 고발된 고려아연 최윤범 회장을 불기소 처분했습니다. 서울남부지방공소청은 오늘(30일) 최 회",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T14:09:37.000Z",
+   "groups": [
+    "me",
+    "family"
+   ],
+   "score": 2.8944444945987655,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "d6c9c2688c",
+   "url": "https://www.youtube.com/watch?v=57PxLHAxm-I",
+   "title": "또 'AI 부정행위' 적발..1개월 정학 처분 받은 서울대생 / SBS / 모아보는 뉴스",
+   "lead": "00:00 수강생 절반 넘게 AI 부정행위 하더니…서울대 컴공서 결국 정학 처분까지 01:30 '필기합격률 6.5%' 시험서 걸렸는데…아내 충격",
+   "source": "yt-sbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T14:00:03.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.892229988425926,
+   "bucket": "ai"
+  },
+  {
+   "id": "f861b19f7f",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94758",
+   "title": "하나금융, 지속가능성 공시 확대… AI·자연자본 리스크 관리 강화",
+   "lead": "하나금융그룹이 기후변화 중심의 지속가능성 공시 영역을 인공지능(AI) 거버넌스와 자연자본, 생물다양성 분야로 확대했다. 지속가능성 공시 의무화에",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T13:45:39.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.8888966550925925,
+   "bucket": "ai"
+  },
+  {
+   "id": "2f4c80b3d0",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34769",
+   "title": "[단독] 내년 1월 4년 분급 수수료테이블 나왔다…지급방식만 6가지, GA별 유불리 달라",
+   "lead": "내년 1월 보험 판매수수료 4년 분급제 시행을 앞두고 보험사들의 새로운 수수료테이블이 윤곽을 드러내고 있다. 4년간 지급하는 수수료 총량은 같지",
+   "source": "insjournal",
+   "kind": "news",
+   "publishedAt": "2026-12-30T13:35:25.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.886527827932099,
+   "bucket": "insurance"
+  },
+  {
+   "id": "db6db17a20",
+   "url": "https://www.hankyung.com/article/202612302195i",
+   "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-30T13:30:10.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.885312550154321,
+   "bucket": "ai"
+  },
+  {
+   "id": "c956a1efa8",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111194",
+   "title": "자동차보험 도수치료 집중심사 대상에…진료비 관리 강화",
+   "lead": "내년부터 자동차보험 도수치료가 건강보험심사평가원의 선별집중심사 대상에 포함된다. 건강보험에서 관리급여로 전환된 도수치료가 자동차보험에서도 집중적",
+   "source": "fins",
+   "kind": "news",
+   "publishedAt": "2026-12-30T13:08:25.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.880277827932099,
+   "outlets": 2,
+   "bucket": "insurance"
+  },
+  {
+   "id": "20d5383a79",
+   "url": "https://www.youtube.com/watch?v=YRGROo7D7Ak",
+   "title": "지칠 때까지 거는 AI비서 “끊어도 됩니다”…정부 지침 보니 [9시 뉴스] / KBS 2026.12.30.",
+   "lead": "인공지능 비서의 전화 공세는 공공기관도 마찬가지입니다. 그래서 정부도 상담원들이 어떻게 대응할지 급하게 지침을 내놨습니다. 이승재 기자입니다. ",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T12:59:34.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.8782292168209875,
+   "bucket": "ai"
+  },
+  {
+   "id": "dc7ddbb8db",
+   "url": "https://www.youtube.com/watch?v=jHJ0EMT_V1I",
+   "title": "“환자 보기도 바쁜데”…AI비서 전화에 병원 ‘몸살’ [9시 뉴스] / KBS 2026.12.30.",
+   "lead": "사람 대신 전화해서 예약도 하고 상담도 하는 인공지능 비서가 등장하면서, 병원과 약국에도 AI비서 전화가 쏟아지고 있습니다. 민감한 건강 관련 ",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T12:56:38.000Z",
+   "groups": [
+    "me"
+   ],
+   "score": 2.8775502044753085,
+   "bucket": "ai"
+  },
+  {
+   "id": "2e42573cf1",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94762",
+   "title": "우리금융, AI로 내부통제 취약점 찾는다… 통합관리 플랫폼 가동",
+   "lead": "우리금융그룹이 인공지능(AI)을 활용해 그룹사별 내부통제 취약점을 파악하고 점검과 개선조치까지 통합 관리하는 체계를 구축했다. 금융권 제재 사례",
+   "source": "insnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T12:06:50.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.8660224266975307,
+   "bucket": "ai"
+  },
+  {
+   "id": "e50753bd68",
+   "url": "https://www.hankyung.com/article/202612302184i",
+   "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-30T11:54:46.000Z",
+   "groups": [
+    "me",
+    "work"
+   ],
+   "score": 2.8632292168209874,
+   "bucket": "ai"
+  },
+  {
+   "id": "230255fd1c",
+   "url": "https://news.jtbc.co.kr/article/NB12335591",
+   "title": "세계 최초 '커피믹스' 개발한 김재명 동서 명예회장 별세...향년 104세",
+   "lead": "세계 최초 '커피믹스'를 개발해 국내 커피 산업을 이끈 김재명 ㈜동서·동서식품 명예회장이 향년 104세로 별세했습니다. 동서식품은 오늘(30일)",
+   "source": "jtbc",
+   "kind": "news",
+   "publishedAt": "2026-12-30T13:33:16.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8860234683641974,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "d4fa067d75",
+   "url": "https://news.jtbc.co.kr/article/NB12335582",
+   "title": "하나은행 해킹?…해외법인서 14억원 '비정상 이체' 공시",
+   "lead": "하나은행이 인도네시아 현지법인에서 뱅킹시스템 관련 14억원의 비정상 자금이체가 발생했다고 30일 공시했습니다. 하나은행은 지난 13일 비대면 뱅",
+   "source": "jtbc",
+   "kind": "news",
+   "publishedAt": "2026-12-30T10:22:45.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.841922388117284,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "1dc013d74c",
+   "url": "https://www.yna.co.kr/view/AKR20261230166300002",
+   "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
+   "lead": "(서울=연합뉴스) 채새롬 기자 = 하나은행은 인도네시아 현지법인에서 뱅킹시스템 관련 14억원의 비정상 자금이체가 발생했다고 30일 공시했다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T09:08:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.824619147376543,
+   "outlets": 2,
+   "bucket": "other"
+  },
+  {
+   "id": "71cb3990fd",
+   "url": "https://www.hankyung.com/article/2026123019071",
+   "title": "'AI 직원'에 사번까지 준 동원",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-30T08:58:17.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8223699189814813,
+   "bucket": "ai"
+  },
+  {
+   "id": "a51e63a3b0",
+   "url": "https://www.etnews.com/20261230000444",
+   "title": "“AI·반도체에 미련, 이번엔 다를 줄 알았다”…코스피 헛 짚은 증권사의 자책",
+   "lead": "올해 인공지능(AI)과 반도체 호황에 대한 낙관론을 고수했던 신영증권이 연말을 맞아 자신들의 시장 전망과 투자 판단을 되돌아보는 반성문을 내놨다",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T08:34:56.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.816964826388889,
+   "bucket": "ai"
+  },
+  {
+   "id": "06901fc2ef",
+   "url": "https://zdnet.co.kr/view/?no=20261230173005",
+   "title": "2030년 '세계 최고 AI민주정부' 목표…행안부,민원·행정업무 전반 AI 도입",
+   "lead": "[지디넷코리아]정부가 2030년까지 국민이 신청하지 않아도 인공지능(AI)이 필요한 복지 혜택을 찾아 제공하고 공무원의 반복적인 행정업무를 대신",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-30T08:32:04.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8163012461419754,
+   "bucket": "ai"
+  },
+  {
+   "id": "0b83495d79",
+   "url": "https://www.etnews.com/20261230000303",
+   "title": "테크엘, 156억원에 디지티 경영권 인수 추진…AI 가전 부품 공략",
+   "lead": "테크엘이 글로벌 인공지능(AI) 가전 부품 시장을 공략하기 위해 가전용 디스플레이 및 핵심 부품 전문 업체인 디지티를 인수한다. 기존 반도체 패",
+   "source": "etnews",
+   "kind": "news",
+   "publishedAt": "2026-12-30T08:31:05.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8160736226851855,
+   "bucket": "ai"
+  },
+  {
+   "id": "1357750023",
+   "url": "https://www.hankyung.com/article/2026123018271",
+   "title": "금융도 'AI 비서' 시대 열린다…사람 대신 카드결제·계좌이체",
+   "lead": "",
+   "source": "hankyung",
+   "kind": "news",
+   "publishedAt": "2026-12-30T08:30:07.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8158498572530863,
+   "bucket": "ai"
+  },
+  {
+   "id": "d37ada8174",
+   "url": "https://www.yna.co.kr/view/AKR20261230154500002",
+   "title": "산은, AI·반도체 등에 4조원 특별자금…지역 성장도 지원",
+   "lead": "(서울=연합뉴스) 김지연 기자 = 한국산업은행이 인공지능(AI) 산업 육성을 위해 4조원 규모의 특별자금을 마련하고 비수도권 전략산업에 대한 금",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T08:18:10.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.813083653549383,
+   "bucket": "ai"
+  },
+  {
+   "id": "568a350a09",
+   "url": "https://zdnet.co.kr/view/?no=20261230165814",
+   "title": "법제처, AI 법률 검색 오류 줄인다…판례·법조문 연계 데이터 77만 건 개방",
+   "lead": "[지디넷코리아]법제처가 인공지능(AI) 기반 법률 검색 서비스의 정확도를 높이기 위해 판례와 판결 당시 적용된 법조문을 연결한 데이터를 개방했다",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-30T07:58:14.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8084694560185186,
+   "bucket": "ai"
+  },
+  {
+   "id": "f9bb56eb75",
+   "url": "https://zdnet.co.kr/view/?no=20261230165341",
+   "title": "행안부, 1527억 차세대 지방행정시스템 구축 착수…지자체 AI 민주정부 실현 지원",
+   "lead": "[지디넷코리아]행정안전부가 전국 지방정부의 행정시스템을 인공지능(AI)과 클라우드 기반으로 전환한다. 공무원이 행정 현장에 필요한 AI 서비스를",
+   "source": "zdnet",
+   "kind": "news",
+   "publishedAt": "2026-12-30T07:53:50.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 2.8074509375,
+   "bucket": "ai"
+  },
+  {
+   "id": "b86f70fdea",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226808",
+   "title": "[2027 금융입법 전망] 신산업에 질서, 금융사에 책임…내년 과제는",
+   "lead": "올해 국회 문턱을 넘지 못한 주요 금융법안들이 내년 핵심 입법과제로 떠오를 전망이다.디지털자산기본법 제정부터 금융회사 해킹 사고에 대한 제재 강",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-31T06:10:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 1,
+   "bucket": "other"
+  },
+  {
+   "id": "a9c074138b",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226807",
+   "title": "[2026 금융입법 결산] 혁신에 길 열고 불법에 빗장…올해 성과는",
+   "lead": "올해 금융입법은 ‘새로운 금융산업의 제도권 편입’과 ‘금융소비자 보호 강화’라는 두 축을 중심으로 이뤄졌다.토큰증권(STO)의 발행·유통을 위한",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-31T06:00:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 1,
+   "bucket": "other"
+  },
+  {
+   "id": "7508d20e4e",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226812",
+   "title": "[거버넌스 워치독] 의결권은 지주에, 책임은 자회사가",
+   "lead": "거버넌스 워치독은 금융회사 이사회 운영과 지배구조의 사각지대를 추적하고, 제도와 공시 이면에 가려진 의사결정 과정과 이해관계를 점검하는 기획 연",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-31T05:50:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 1,
+   "bucket": "other"
+  },
+  {
+   "id": "46ed199d49",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226813",
+   "title": "파킹형 ETF, 머니마켓이 CD금리 추월",
+   "lead": "단기 여유자금을 굴리는 파킹형 상장지수펀드(ETF) 시장의 판도가 바뀌었다. 머니마켓 ETF 순자산이 연초 대비 80% 넘게 불어나면서 그간 시",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-31T05:40:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 1,
+   "bucket": "other"
+  },
+  {
+   "id": "62d7d4ae77",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226814",
+   "title": "지방이전 불똥, 선생님 퇴직 목돈으로 튀나",
+   "lead": "한국교직원공제회의 전북 이전이 회원들의 퇴직 목돈에도 영향을 미칠 수 있다는 우려가 나온다. 핵심 운용인력 이탈로 자산운용 수익률이 떨어지면 회",
+   "source": "kbanker",
+   "kind": "news",
+   "publishedAt": "2026-12-31T05:30:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 1,
+   "bucket": "other"
+  },
+  {
+   "id": "2c3fe7933a",
+   "url": "https://www.yna.co.kr/view/AKR20261230156100030",
+   "title": "[반려동물] 온천부터 미식·독채 별장까지…새해 '펫캉스' 차별화 경쟁",
+   "lead": "(서울=연합뉴스) 김세린 기자 = 새해를 앞두고 숙박업계가 반려동물과 함께 휴가를 보내는 이른바 '펫캉스'(펫+바캉스) 수요를 겨냥해 다양한 겨",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T21:30:01.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9963822646604938,
+   "bucket": "other"
+  },
+  {
+   "id": "1bf9c113fc",
+   "url": "https://www.yna.co.kr/view/AKR20261230170800002",
+   "title": "[코인프리즘] 코인베이스 유출 USDC, 불과 1시간 만에 96% 전환",
+   "lead": "(서울=연합뉴스) 유동현 기자 = 미국 가상자산 거래소 코인베이스에서 유출된 달러 스테이블코인 USDC의 96%가 첫 출금 후 1시간 만에 발행",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T21:13:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9924432214506173,
+   "bucket": "other"
+  },
+  {
+   "id": "c210290aa8",
+   "url": "https://www.yna.co.kr/view/AKR20261230165900002",
+   "title": "청년층 주식·펀드 투자도 양극화…상·하위층 보유액 51배 차이",
+   "lead": "(세종=연합뉴스) 안채원 기자 = 청년층에서도 보유 자산 규모에 따른 주식·펀드 투자 격차가 뚜렷한 것으로 나타났다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T21:03:00.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9901284066358025,
+   "bucket": "other"
+  },
+  {
+   "id": "0ed84677c5",
+   "url": "https://www.yna.co.kr/view/AKR20261231008000072",
+   "title": "국제유가, 중동긴장에도 美재고 급증에 3%안팎 급락",
+   "lead": "(뉴욕=연합뉴스) 김연숙 특파원 = 30일(현지시간) 국제유가가 급락했다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T21:02:05.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9899162152777777,
+   "bucket": "other"
+  },
+  {
+   "id": "5bb0cf9ad3",
+   "url": "https://www.yna.co.kr/view/AKR20261230114400003",
+   "title": "토지적성평가 프로그램 내년부터 무료화…분석시간도 8→1시간",
+   "lead": "(세종=연합뉴스) 오진송 기자 = 내년부터 토지의 개발·보전 적합성을 판단하는 데 사용하는 평가 프로그램이 무료화되고 8시간 이상 소요되던 작업",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T21:00:11.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9894764004629629,
+   "bucket": "other"
+  },
+  {
+   "id": "e9164d2644",
+   "url": "https://www.yna.co.kr/view/AKR20261230154800003",
+   "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
+   "lead": "(세종=연합뉴스) 오진송 기자 = 지난달 서울 임대차 거래 중 월세가 차지하는 비중이 70%를 넘어섰다.",
+   "source": "yonhap",
+   "kind": "news",
+   "publishedAt": "2026-12-30T21:00:06.000Z",
+   "groups": [
+    "work"
+   ],
+   "score": 0.9894571103395061,
+   "bucket": "other"
+  },
+  {
+   "id": "d22de2dc49",
+   "url": "https://www.youtube.com/watch?v=wM-LA0jo0Zs",
+   "title": "이 대통령 부부, 발달장애인복지관 방문...장애인 일자리 현장 체험·합창 공연 관람 - [현장PLAY] MBC뉴스 2026년 12월 30일",
+   "lead": "이재명 대통령이 오늘(30일) 발달장애인 복지관 현장을 방문했습니다. 이 대통령은 장애인 일자리 프로그램 진행 현장을 둘러보고 직접 참여하기도 ",
+   "source": "yt-mbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T14:25:50.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.898191176697531
+  },
+  {
+   "id": "f3a3530f0e",
+   "url": "https://www.youtube.com/watch?v=7F-qi16ZNa0",
+   "title": "이 대통령, 검찰총장 후보에 이정현 지명...공석 1년반 만 / YTN",
+   "lead": "[앵커] 이재명 대통령이 초대 공소청을 이끌 검찰총장 후보자로 이정현 현 검찰총장 직무대행을 지명했습니다. 이번 검찰총장 지명은 전임 심우정 총",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T13:27:27.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.884676516203704,
+   "outlets": 2
+  },
+  {
+   "id": "3ff80238e7",
+   "url": "https://www.youtube.com/watch?v=bKWmS6lCKhk",
+   "title": "[풀영상/현장] 이재명 대통령, 연말 장애인 일자리 현장 방문 (26.12.30) / JTBC News",
+   "lead": "이재명 대통령이 오늘(30일) 발달장애인 복지관 현장을 방문했습니다. 이 대통령은 장애인 일자리 프로그램 진행 현장을 둘러보고 직접 참여하기도 ",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T12:32:06.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.871864016203704,
+   "outlets": 2
+  },
+  {
+   "id": "392c2fa621",
+   "url": "https://www.youtube.com/watch?v=L258zDoYkmg",
+   "title": "이 대통령, 검찰총장 후보에 이정현 대행 지명 (2026.12.30/5시뉴스와경제/MBC)",
+   "lead": "이재명 대통령이 공소청 출범 이후 첫 검찰총장 후보자로 이정현 공소청 차장검사를 지명했습니다. 김성완 청와대 대변인은 오늘 브리핑에서 \"이 후보",
+   "source": "yt-mbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T08:08:54.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.810938090277778,
+   "outlets": 2
+  },
+  {
+   "id": "2a923d8eab",
+   "url": "https://www.youtube.com/watch?v=PVZ58FeNDRI",
+   "title": "헌재, 국회에 탄핵 사유 '보완' 지시...조희대 측에 '이 대통령 재판' 예외 소명 요구 [이슈PLAY] / JTBC News",
+   "lead": "헌법재판소가 조희대 대법원장 탄핵심판 첫 변론준비기일에서 탄핵소추 6가지 사유에 대해 구체적인 취지를 밝힐 것을 국회 측에 요구했습니다. 또한 ",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T07:22:55.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.800293800154321
+  },
+  {
+   "id": "970dbe73a9",
+   "url": "https://www.youtube.com/watch?v=nP5iOHU86-s",
+   "title": "[현장영상] 이 대통령, 연말 장애인 일자리 현장 방문 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "이재명 대통령이 오늘(30일) 발달장애인 복지관 현장을 방문했습니다. 이 대통령은 장애인 일자리 프로그램 진행 현장을 둘러보고 직접 참여하기도 ",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T07:12:30.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.7978825347222225,
+   "outlets": 2
+  },
+  {
+   "id": "1e366aaa3c",
+   "url": "https://www.youtube.com/watch?v=Vhy3Ah7nkk0",
+   "title": "[풀영상/현장] [속보] 이 대통령, 신임 검찰총장 후보에 이정현 현 직무대행 지명 (26.12.30) / JTBC News",
+   "lead": "이재명 대통령은 30일 공소청을 처음으로 이끌 검찰총장 후보자로 이정현(58·사법연수원 27기) 공소청 차장검사를 지명했습니다. 김성완 청와대 ",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T06:32:39.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 4.788657997685185,
+   "outlets": 2
+  },
+  {
+   "id": "dc0aba969a",
+   "url": "https://www.youtube.com/watch?v=q1FtTQcHmTI",
+   "title": "쿠바 대통령 \"미 제국 앞에 무릎 꿇지 않겠다\" / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "미겔 디아스카넬 쿠바 대통령이 \"미국이라는 제국 앞에 무릎 꿇지 않겠다\"며 강경 대응 의지를 밝혔습니다. 디아스카넬 대통령은 현지시간 30일 국",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T20:22:13.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 2.9806873186728398
+  },
+  {
+   "id": "4767cc1507",
+   "url": "https://www.youtube.com/watch?v=okLlnVv3lgU",
+   "title": "[풀영상/현장] 국회 본회의 (26.12.30) / JTBC News",
+   "lead": "지방세 기본법에 대한 국회 본회의 필리버스터(국회법상 합법적 의사진행 방해를 위한 무제한토론)가 어제(29일) 개시됐습니다. 앞서 국민의힘은 조",
+   "source": "yt-jtbc",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T20:20:12.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 2.980220497685185
+  },
+  {
+   "id": "d83120f470",
+   "url": "https://www.youtube.com/watch?v=Ne-9urQd41w",
+   "title": "이 대통령 '돌멩이' 소환 이유는?...국정 돌파구 될까 / YTN",
+   "lead": "[앵커] 이재명 대통령이 국정 과제 추진의 장애물을 넘겠다며 '돌멩이'를 다시 꺼내 들었습니다. 10년 전 자신을 빗댔던 말로 지지층과 국민에 ",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T19:37:14.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 2.970274510030864
+  },
+  {
+   "id": "636f290a16",
+   "url": "https://www.youtube.com/watch?v=fUJhKT56Mf0",
+   "title": "'제야의 종'에 안전요원 1,800명 투입...새벽 2시까지 운행 / YTN",
+   "lead": "33번의 타종…시민대표·서울시장 등 17명 안전인력 1,800여 명…한파쉼터·의료부스 운영 밤 11시부터 지하철 1호선 종각역 무정차 통과 지하",
+   "source": "yt-ytn",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T14:46:38.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 2.9030059915123454
+  },
+  {
+   "id": "3f3d2873be",
+   "url": "https://www.youtube.com/watch?v=fv0o4iNyFxM",
+   "title": "중수청·경찰청·관세청 등 범정부 '마약제로 합수본' 출범 / 연합뉴스TV (YonhapnewsTV)",
+   "lead": "중대범죄수사청과 경찰청, 관세청 등 10여개 기관에서 210명이 참여하는 범정부 합동수사본부가 출범했습니다. 정부는 오늘(30일) 서울지방중수청",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T14:08:59.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 2.894290713734568,
+   "outlets": 2
+  },
+  {
+   "id": "156eba3318",
+   "url": "https://www.youtube.com/watch?v=3X4wN_pGc4o",
+   "title": "[현장] 이재명 대통령 합창 공연 관람/2026년 12월 30일(수)/KBS",
+   "lead": "오늘(30일) 이재명 대통령이 합창 공연을 관람했습니다. 자세한 내용, 영상으로 전해드립니다. #이재명 #대통령 #합창 #공연 #관람 #청와대 ",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T13:36:55.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 2.886867874228395
+  },
+  {
+   "id": "dfefb1fa5c",
+   "url": "https://www.youtube.com/watch?v=d6P9MDkSvd8",
+   "title": "올해 하루 남았는데 끝나지 않은 국회 대치…일몰법 발목 잡는 필리버스터!? [이슈ZIP]/ 연합뉴스TV(YonhapnewsTV)",
+   "lead": "올해가 지나면 효력이 만료되는 일몰법안 처리를 놓고 여야가 좀처럼 입장차를 좁히지 못하고 있습니다. 필리버스터 대치가 이어지면서 남은 5개 일몰",
+   "source": "yt-yonhaptv",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T13:36:42.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 2.886817719907407
+  },
+  {
+   "id": "f1d7bd9fea",
+   "url": "https://www.youtube.com/watch?v=xWRAyVk0m1E",
+   "title": "중고 가전 매장서 큰불…요양병원 환자 180명 대피 [9시 뉴스] / KBS 2026.12.30.",
+   "lead": "새해를 이틀 앞두고 대전의 중고 가전제품 매장에서 큰불이 났습니다. 불이 난 건물 바로 옆에 요양병원이 있었는데, 모두 신속히 대피해 인명피해는",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T13:05:46.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 2.879657226080247,
+   "outlets": 2
+  },
+  {
+   "id": "d601178fa9",
+   "url": "https://www.youtube.com/watch?v=gaq4a-72aJM",
+   "title": "[풀영상] 뉴스9 : ‘탄핵심판’ 첫 재판 뒤 난타전…“회피와 은폐 전략”·“국회가 입증하라” – 2026년 12월 30일(수) / KBS",
+   "lead": "KBS1, KBS2TV에서 선별된 뉴스, 시사, 다큐멘터리 프로그램들을 365일 24시간 실시간으로 전해드립니다. ▣ 실시간 편성정보(Sched",
+   "source": "yt-kbs",
+   "kind": "youtube",
+   "publishedAt": "2026-12-30T13:01:31.000Z",
+   "groups": [
+    "family"
+   ],
+   "score": 2.8786734297839507
+  }
+ ]
+}
